@@ -1,0 +1,36 @@
+[2026-04-30T21:46:43.798+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-30T21:46:43.906+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: prueba_1046a_extractos_hsbc_standalone.list_input_files manual__2026-04-30T21:46:42.057233+00:00 [queued]>
+[2026-04-30T21:46:43.935+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: prueba_1046a_extractos_hsbc_standalone.list_input_files manual__2026-04-30T21:46:42.057233+00:00 [queued]>
+[2026-04-30T21:46:43.937+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-30T21:46:43.979+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): list_input_files> on 2026-04-30 21:46:42.057233+00:00
+[2026-04-30T21:46:43.993+0000] {standard_task_runner.py:64} INFO - Started process 86594 to run task
+[2026-04-30T21:46:44.000+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'prueba_1046a_extractos_hsbc_standalone', 'list_input_files', 'manual__2026-04-30T21:46:42.057233+00:00', '--job-id', '1107', '--raw', '--subdir', 'DAGS_FOLDER/hsbc_extractos_local_dag.py', '--cfg-path', '/tmp/tmp3ah3slce']
+[2026-04-30T21:46:44.002+0000] {standard_task_runner.py:91} INFO - Job 1107: Subtask list_input_files
+[2026-04-30T21:46:44.184+0000] {task_command.py:426} INFO - Running <TaskInstance: prueba_1046a_extractos_hsbc_standalone.list_input_files manual__2026-04-30T21:46:42.057233+00:00 [running]> on host f03351dc15fe
+[2026-04-30T21:46:44.460+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='prueba_1046a_extractos_hsbc_standalone' AIRFLOW_CTX_TASK_ID='list_input_files' AIRFLOW_CTX_EXECUTION_DATE='2026-04-30T21:46:42.057233+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-30T21:46:42.057233+00:00'
+[2026-04-30T21:46:44.462+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-30T21:46:44.480+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-30T21:46:44.481+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/decorators/base.py", line 265, in execute
+    return_value = super().execute(context)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/hsbc_extractos_local_dag.py", line 419, in list_input_files
+    raise FileNotFoundError(f"No hay archivos para procesar en: {INPUT_DIR}")
+FileNotFoundError: No hay archivos para procesar en: /opt/airflow/data/input
+[2026-04-30T21:46:44.523+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=prueba_1046a_extractos_hsbc_standalone, task_id=list_input_files, run_id=manual__2026-04-30T21:46:42.057233+00:00, execution_date=20260430T214642, start_date=20260430T214643, end_date=20260430T214644
+[2026-04-30T21:46:44.554+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 1107 for task list_input_files (No hay archivos para procesar en: /opt/airflow/data/input; 86594)
+[2026-04-30T21:46:44.576+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-04-30T21:46:44.652+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-30T21:46:44.664+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

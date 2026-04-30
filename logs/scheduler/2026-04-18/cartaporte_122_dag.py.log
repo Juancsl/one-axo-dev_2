@@ -1,0 +1,14 @@
+[2026-04-18T05:08:33.724+0000] {processor.py:161} INFO - Started process (PID=24462) to work on /opt/airflow/dags/cartaporte_122_dag.py
+[2026-04-18T05:08:33.740+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/cartaporte_122_dag.py for tasks to queue
+[2026-04-18T05:08:33.745+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:33.744+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/cartaporte_122_dag.py
+[2026-04-18T05:08:35.091+0000] {processor.py:840} INFO - DAG(s) 'cartaporte_122_dag' retrieved from /opt/airflow/dags/cartaporte_122_dag.py
+[2026-04-18T05:08:37.733+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:37.732+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-18T05:08:37.861+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:37.861+0000] {dag.py:3947} INFO - Setting next_dagrun for cartaporte_122_dag to None, run_after=None
+[2026-04-18T05:08:38.376+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/cartaporte_122_dag.py took 4.731 seconds
+[2026-04-18T05:09:08.843+0000] {processor.py:161} INFO - Started process (PID=24529) to work on /opt/airflow/dags/cartaporte_122_dag.py
+[2026-04-18T05:09:08.845+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/cartaporte_122_dag.py for tasks to queue
+[2026-04-18T05:09:08.848+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:09:08.847+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/cartaporte_122_dag.py
+[2026-04-18T05:09:09.131+0000] {processor.py:840} INFO - DAG(s) 'cartaporte_122_dag' retrieved from /opt/airflow/dags/cartaporte_122_dag.py
+[2026-04-18T05:09:09.282+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:09:09.281+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-18T05:09:09.324+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:09:09.323+0000] {dag.py:3947} INFO - Setting next_dagrun for cartaporte_122_dag to None, run_after=None
+[2026-04-18T05:09:10.004+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/cartaporte_122_dag.py took 1.177 seconds

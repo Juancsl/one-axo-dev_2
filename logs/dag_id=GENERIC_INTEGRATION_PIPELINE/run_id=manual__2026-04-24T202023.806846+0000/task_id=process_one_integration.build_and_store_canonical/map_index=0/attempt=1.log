@@ -1,0 +1,70 @@
+[2026-04-24T20:20:33.722+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-24T20:20:33.799+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_canonical manual__2026-04-24T20:20:23.806846+00:00 map_index=0 [queued]>
+[2026-04-24T20:20:33.831+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_canonical manual__2026-04-24T20:20:23.806846+00:00 map_index=0 [queued]>
+[2026-04-24T20:20:33.833+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-24T20:20:33.867+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): process_one_integration.build_and_store_canonical> on 2026-04-24 20:20:23.806846+00:00
+[2026-04-24T20:20:33.880+0000] {standard_task_runner.py:64} INFO - Started process 1228 to run task
+[2026-04-24T20:20:33.887+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'GENERIC_INTEGRATION_PIPELINE', 'process_one_integration.build_and_store_canonical', 'manual__2026-04-24T20:20:23.806846+00:00', '--job-id', '552', '--raw', '--subdir', 'DAGS_FOLDER/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py', '--cfg-path', '/tmp/tmps9ycgy8j', '--map-index', '0']
+[2026-04-24T20:20:33.889+0000] {standard_task_runner.py:91} INFO - Job 552: Subtask process_one_integration.build_and_store_canonical
+[2026-04-24T20:20:34.094+0000] {task_command.py:426} INFO - Running <TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_canonical manual__2026-04-24T20:20:23.806846+00:00 map_index=0 [running]> on host 33f1dbc98888
+[2026-04-24T20:20:34.528+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='GENERIC_INTEGRATION_PIPELINE' AIRFLOW_CTX_TASK_ID='process_one_integration.build_and_store_canonical' AIRFLOW_CTX_EXECUTION_DATE='2026-04-24T20:20:23.806846+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-24T20:20:23.806846+00:00'
+[2026-04-24T20:20:34.530+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-24T20:20:34.572+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-24T20:20:34.602+0000] {sql.py:495} INFO - Running statement: 
+        SELECT
+            c.integration_id,
+            c.source_format,
+            c.target_format,
+            c.engine_mode,
+            c.handler_module_path,
+            c.handler_class,
+            c.parser_config,
+            c.entities_config,
+            c.models_config,
+            c.outputs_config,
+            c.business_rules_config,
+            c.canonical_filename_prefix,
+            c.output_filename_prefix,
+            c.delivery_group,
+            c.delivery_order,
+            -- Campos de la tabla de endpoints de destino
+            t.config as target_config
+        FROM scm.int_config_ctl c
+        -- Hacemos JOIN para obtener la configuración del endpoint de destino
+        LEFT JOIN ctrlplane.tbl_cfg_endpoints_airflow t
+          ON c.target_endpoint_id = t.endpoint_id
+        WHERE c.integration_id = %s
+          AND c.active = true
+        LIMIT 1
+    , parameters: ('R092B_NOMERCH',)
+[2026-04-24T20:20:34.610+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-24T20:20:34.655+0000] {base.py:84} INFO - Using connection ID 'one_axo_s3' for task execution.
+[2026-04-24T20:20:34.657+0000] {connection_wrapper.py:384} INFO - AWS Connection (conn_id='one_axo_s3', conn_type='aws') credentials retrieved from login and password.
+[2026-04-24T20:20:35.728+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-24T20:20:35.755+0000] {sql.py:495} INFO - Running statement: 
+        INSERT INTO ctrlplane.tbl_integration_log_scm (
+            dag_id,
+            run_id,
+            task_id,
+            integration_id,
+            phase,
+            status,
+            source_file,
+            raw_s3_key,
+            canonical_s3_key,
+            out_s3_key,
+            message,
+            error_message,
+            send_details
+        )
+        VALUES (
+            %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s
+        )
+    , parameters: ('GENERIC_INTEGRATION_PIPELINE', 'manual__2026-04-24T20:20:23.806846+00:00', 'process_one_integration.build_and_store_canonical', 'R092B_NOMERCH', 'CANONICAL', 'SUCCESS', '/data/R092B_NOMERCH/in/CartaPorte NOMERCH.xlsx', 'staged/LOCAL_SFTP_R092B_NOMERCH_SOURCE/20260424_202030_CartaPorte NOMERCH.xlsx', 'R092B_NOMERCH/canonical/R092B_NOMERCH_CartaPorte_NOMERCH_20260424_202030.json', None, 'Canonical generado y guardado en S3', None, None)
+[2026-04-24T20:20:35.762+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-24T20:20:35.769+0000] {python.py:237} INFO - Done. Returned value was: {'endpoint_id': 20, 'integration_id': 'R092B_NOMERCH', 'source_file': '/data/R092B_NOMERCH/in/CartaPorte NOMERCH.xlsx', 'filename': 'CartaPorte NOMERCH.xlsx', 'raw_s3_key': 'staged/LOCAL_SFTP_R092B_NOMERCH_SOURCE/20260424_202030_CartaPorte NOMERCH.xlsx', 'timestamp': '20260424_202030', 'safe_filename': 'CartaPorte_NOMERCH', 'runtime_config': {'integration_id': 'R092B_NOMERCH', 'source_format': 'xlsx', 'target_format': 'xml', 'engine_mode': 'generic', 'handler_module_path': None, 'handler_class': None, 'parser_config': {'header_row': 1, 'sheet_name': 'Hoja1'}, 'entities_config': [{'model_key': 'ExcelRow', 'entity_key': 'ExcelRow', 'entity_kind': 'repeat', 'source_path': '.', 'relative_to_entity_key': None}], 'models_config': {'ExcelRow': {'fields': [{'name': 'Transportista', 'type': 'str', 'default': '', 'required': True}, {'name': 'IdOrigen', 'type': 'str', 'default': '', 'required': True}, {'name': 'FechaHoraSalida', 'type': 'str', 'default': '', 'required': True}, {'name': 'IdDestino', 'type': 'str', 'default': '', 'required': True}, {'name': 'Producto', 'type': 'str', 'default': '', 'required': False}, {'name': 'BienesTransp', 'type': 'str', 'default': '', 'required': True}, {'name': 'Pedimento', 'type': 'str', 'default': '', 'required': False}, {'name': 'Cantidad', 'type': 'decimal', 'default': 0, 'required': True}, {'name': 'ValorMercancia', 'type': 'decimal', 'default': 0, 'required': True}, {'name': 'Unidad', 'type': 'str', 'default': '', 'required': True}, {'name': 'PesoEnKg', 'type': 'decimal', 'default': 0, 'required': True}]}, 'canonical_line': {'fields': [{'name': 'NumeroTransporte', 'type': 'str', 'default': '', 'required': False}, {'name': 'NumeroTransporte_GD', 'type': 'str', 'default': '', 'required': False}, {'name': 'Transportista', 'type': 'str', 'default': '', 'required': False}, {'name': 'Idorigen', 'type': 'str', 'default': '', 'required': False}, {'name': 'FechaHoraSalida', 'type': 'str', 'default': '', 'required': False}, {'name': 'IDDestino', 'type': 'str', 'default': '', 'required': False}, {'name': 'NumPedimento', 'type': 'str', 'default': '', 'required': False}, {'name': 'BienesTransp', 'type': 'str', 'default': '', 'required': False}, {'name': 'ClaveUnidad', 'type': 'str', 'default': '', 'required': False}, {'name': 'Unidad', 'type': 'str', 'default': '', 'required': False}, {'name': 'PesoEnKg', 'type': 'decimal', 'default': 0, 'required': False}, {'name': 'Cantidad', 'type': 'decimal', 'default': 0, 'required': False}, {'name': 'ValorMercancia', 'type': 'decimal', 'default': 0, 'required': False}, {'name': 'Moneda', 'type': 'str', 'default': '', 'required': False}]}}, 'outputs_config': {'final_outputs': [{'output_key': 'DetalleTransporte', 'output_model_key': 'DetalleTransporte', 'source_output_key': 'canonical_line', 'output_handler_class': 'CartaPorteNoMerchPayloadBuilder', 'output_handler_module': 'GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.handlers.cartaporte_nomerch'}], 'canonical_outputs': [{'mappings': [{'required': True, 'source_path': 'ExcelRow.Transportista', 'target_field': 'Transportista', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.IdOrigen', 'target_field': 'Idorigen', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.FechaHoraSalida', 'target_field': 'FechaHoraSalida', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.IdDestino', 'target_field': 'IDDestino', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': False, 'source_path': 'ExcelRow.Pedimento', 'target_field': 'NumPedimento', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.BienesTransp', 'target_field': 'BienesTransp', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.Unidad', 'target_field': 'Unidad', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.PesoEnKg', 'target_field': 'PesoEnKg', 'default_value': 0, 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.Cantidad', 'target_field': 'Cantidad', 'default_value': 0, 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.ValorMercancia', 'target_field': 'ValorMercancia', 'default_value': 0, 'transform_rule': 'identity', 'transform_params': {}}], 'output_key': 'canonical_line', 'output_model_key': 'canonical_line', 'iteration_entity_key': 'ExcelRow'}]}, 'business_rules_config': {'enrichments': [], 'validations': [], 'validation_behavior': {'on_error': 'reject_record', 'on_warning': 'reject_record'}}, 'canonical_filename_prefix': 'R092B_NOMERCH', 'output_filename_prefix': 'R092B_NOMERCH', 'delivery_group': None, 'delivery_order': 100, 'target_config': {'sftp_conn_id': 'oneaxo_local_sftp', 'handler_class': 'CartaPorteNoMerchSender', 'handler_module': 'GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.senders.cartaporte_nomerch_sender', 'sftp_output_path': '/data/R092B_NOMERCH/out/'}}, 'canonical_s3_key': 'R092B_NOMERCH/canonical/R092B_NOMERCH_CartaPorte_NOMERCH_20260424_202030.json'}
+[2026-04-24T20:20:35.774+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-24T20:20:35.998+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=GENERIC_INTEGRATION_PIPELINE, task_id=process_one_integration.build_and_store_canonical, run_id=manual__2026-04-24T20:20:23.806846+00:00, map_index=0, execution_date=20260424T202023, start_date=20260424T202033, end_date=20260424T202035
+[2026-04-24T20:20:36.070+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-04-24T20:20:36.207+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-24T20:20:36.223+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

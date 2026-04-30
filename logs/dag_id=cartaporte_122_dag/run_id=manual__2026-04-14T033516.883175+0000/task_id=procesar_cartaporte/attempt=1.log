@@ -1,0 +1,33 @@
+[2026-04-14T03:35:18.643+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-14T03:35:18.699+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: cartaporte_122_dag.procesar_cartaporte manual__2026-04-14T03:35:16.883175+00:00 [queued]>
+[2026-04-14T03:35:18.717+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: cartaporte_122_dag.procesar_cartaporte manual__2026-04-14T03:35:16.883175+00:00 [queued]>
+[2026-04-14T03:35:18.718+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-14T03:35:18.744+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): procesar_cartaporte> on 2026-04-14 03:35:16.883175+00:00
+[2026-04-14T03:35:18.749+0000] {standard_task_runner.py:64} INFO - Started process 1527 to run task
+[2026-04-14T03:35:18.755+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'cartaporte_122_dag', 'procesar_cartaporte', 'manual__2026-04-14T03:35:16.883175+00:00', '--job-id', '12', '--raw', '--subdir', 'DAGS_FOLDER/cartaporte_122_dag.py', '--cfg-path', '/tmp/tmpt6jgyq6m']
+[2026-04-14T03:35:18.759+0000] {standard_task_runner.py:91} INFO - Job 12: Subtask procesar_cartaporte
+[2026-04-14T03:35:18.898+0000] {task_command.py:426} INFO - Running <TaskInstance: cartaporte_122_dag.procesar_cartaporte manual__2026-04-14T03:35:16.883175+00:00 [running]> on host a7a08b6a0125
+[2026-04-14T03:35:19.115+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='cartaporte_122_dag' AIRFLOW_CTX_TASK_ID='procesar_cartaporte' AIRFLOW_CTX_EXECUTION_DATE='2026-04-14T03:35:16.883175+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-14T03:35:16.883175+00:00'
+[2026-04-14T03:35:19.116+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-14T03:35:19.131+0000] {logging_mixin.py:188} INFO - ==== INICIO PROCESO CARTAPORTE 122 ====
+[2026-04-14T03:35:19.138+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-14T03:35:19.139+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/cartaporte_122_dag.py", line 168, in procesar_cartaporte
+    raise ValueError(f"Transportista {transportista} no encontrado")
+ValueError: Transportista 3000072 no encontrado
+[2026-04-14T03:35:19.174+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=cartaporte_122_dag, task_id=procesar_cartaporte, run_id=manual__2026-04-14T03:35:16.883175+00:00, execution_date=20260414T033516, start_date=20260414T033518, end_date=20260414T033519
+[2026-04-14T03:35:19.202+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 12 for task procesar_cartaporte (Transportista 3000072 no encontrado; 1527)
+[2026-04-14T03:35:19.250+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-04-14T03:35:19.292+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-14T03:35:19.298+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

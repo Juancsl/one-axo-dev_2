@@ -1,0 +1,116 @@
+[2026-04-24T20:14:23.309+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-24T20:14:23.386+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_out manual__2026-04-24T20:14:09.739367+00:00 map_index=0 [queued]>
+[2026-04-24T20:14:23.429+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_out manual__2026-04-24T20:14:09.739367+00:00 map_index=0 [queued]>
+[2026-04-24T20:14:23.430+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-24T20:14:23.461+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): process_one_integration.build_and_store_out> on 2026-04-24 20:14:09.739367+00:00
+[2026-04-24T20:14:23.472+0000] {standard_task_runner.py:64} INFO - Started process 324 to run task
+[2026-04-24T20:14:23.483+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'GENERIC_INTEGRATION_PIPELINE', 'process_one_integration.build_and_store_out', 'manual__2026-04-24T20:14:09.739367+00:00', '--job-id', '541', '--raw', '--subdir', 'DAGS_FOLDER/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py', '--cfg-path', '/tmp/tmp09isrwmb', '--map-index', '0']
+[2026-04-24T20:14:23.487+0000] {standard_task_runner.py:91} INFO - Job 541: Subtask process_one_integration.build_and_store_out
+[2026-04-24T20:14:23.703+0000] {task_command.py:426} INFO - Running <TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_out manual__2026-04-24T20:14:09.739367+00:00 map_index=0 [running]> on host 33f1dbc98888
+[2026-04-24T20:14:24.035+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='GENERIC_INTEGRATION_PIPELINE' AIRFLOW_CTX_TASK_ID='process_one_integration.build_and_store_out' AIRFLOW_CTX_EXECUTION_DATE='2026-04-24T20:14:09.739367+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-24T20:14:09.739367+00:00'
+[2026-04-24T20:14:24.037+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-24T20:14:24.077+0000] {base.py:84} INFO - Using connection ID 'one_axo_s3' for task execution.
+[2026-04-24T20:14:24.080+0000] {connection_wrapper.py:384} INFO - AWS Connection (conn_id='one_axo_s3', conn_type='aws') credentials retrieved from login and password.
+[2026-04-24T20:14:24.989+0000] {logging_mixin.py:188} INFO - Usando handler de salida personalizado: CartaPorteNoMerchPayloadBuilder
+[2026-04-24T20:14:25.613+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-24T20:14:25.638+0000] {sql.py:495} INFO - Running statement: 
+        INSERT INTO ctrlplane.tbl_integration_log_scm (
+            dag_id,
+            run_id,
+            task_id,
+            integration_id,
+            phase,
+            status,
+            source_file,
+            raw_s3_key,
+            canonical_s3_key,
+            out_s3_key,
+            message,
+            error_message,
+            send_details
+        )
+        VALUES (
+            %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s
+        )
+    , parameters: ('GENERIC_INTEGRATION_PIPELINE', 'manual__2026-04-24T20:14:09.739367+00:00', 'process_one_integration.build_and_store_out', 'R092B_NOMERCH', 'OUT', 'FAILED', '/data/R092B_NOMERCH/in/CartaPorte NOMERCH.xlsx', None, 'R092B_NOMERCH/canonical/R092B_NOMERCH_CartaPorte_NOMERCH_20260424_201415.json', None, 'Error en fase OUT', 'HTTPSConnectionPool(host=\'apix-dev.axxon.com.mx\', port=443): Max retries exceeded with url: /oauth/token (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7037c2308c70>: Failed to resolve \'apix-dev.axxon.com.mx\' ([Errno -2] Name or service not known)"))', None)
+[2026-04-24T20:14:25.644+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-24T20:14:25.653+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-24T20:14:25.654+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/urllib3/connection.py", line 203, in _new_conn
+    sock = connection.create_connection(
+  File "/home/airflow/.local/lib/python3.10/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/usr/local/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno -2] Name or service not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 791, in urlopen
+    response = self._make_request(
+  File "/home/airflow/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 492, in _make_request
+    raise new_e
+  File "/home/airflow/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 468, in _make_request
+    self._validate_conn(conn)
+  File "/home/airflow/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1097, in _validate_conn
+    conn.connect()
+  File "/home/airflow/.local/lib/python3.10/site-packages/urllib3/connection.py", line 611, in connect
+    self.sock = sock = self._new_conn()
+  File "/home/airflow/.local/lib/python3.10/site-packages/urllib3/connection.py", line 210, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x7037c2308c70>: Failed to resolve 'apix-dev.axxon.com.mx' ([Errno -2] Name or service not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/requests/adapters.py", line 486, in send
+    resp = conn.urlopen(
+  File "/home/airflow/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 845, in urlopen
+    retries = retries.increment(
+  File "/home/airflow/.local/lib/python3.10/site-packages/urllib3/util/retry.py", line 515, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='apix-dev.axxon.com.mx', port=443): Max retries exceeded with url: /oauth/token (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7037c2308c70>: Failed to resolve 'apix-dev.axxon.com.mx' ([Errno -2] Name or service not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/decorators/base.py", line 265, in execute
+    return_value = super().execute(context)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py", line 258, in build_and_store_out
+    final_payload = build_final_payloads_from_canonical(
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 105, in build_final_payloads_from_canonical
+    return handler.build(canonical_payloads, integration_config)
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/handlers/cartaporte_nomerch.py", line 471, in build
+    token = get_token()
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/handlers/cartaporte_nomerch.py", line 175, in get_token
+    response = requests.post(TOKEN_URL, data=payload, headers=headers, timeout=60)
+  File "/home/airflow/.local/lib/python3.10/site-packages/requests/api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/requests/adapters.py", line 519, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='apix-dev.axxon.com.mx', port=443): Max retries exceeded with url: /oauth/token (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7037c2308c70>: Failed to resolve 'apix-dev.axxon.com.mx' ([Errno -2] Name or service not known)"))
+[2026-04-24T20:14:25.710+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=GENERIC_INTEGRATION_PIPELINE, task_id=process_one_integration.build_and_store_out, run_id=manual__2026-04-24T20:14:09.739367+00:00, map_index=0, execution_date=20260424T201409, start_date=20260424T201423, end_date=20260424T201425
+[2026-04-24T20:14:25.740+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 541 for task process_one_integration.build_and_store_out (HTTPSConnectionPool(host='apix-dev.axxon.com.mx', port=443): Max retries exceeded with url: /oauth/token (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7037c2308c70>: Failed to resolve 'apix-dev.axxon.com.mx' ([Errno -2] Name or service not known)")); 324)
+[2026-04-24T20:14:25.784+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-04-24T20:14:25.887+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-24T20:14:25.907+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

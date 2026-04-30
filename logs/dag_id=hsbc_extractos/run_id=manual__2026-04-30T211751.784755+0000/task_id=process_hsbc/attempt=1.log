@@ -1,0 +1,40 @@
+[2026-04-30T21:17:54.523+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-30T21:17:54.612+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: hsbc_extractos.process_hsbc manual__2026-04-30T21:17:51.784755+00:00 [queued]>
+[2026-04-30T21:17:54.635+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: hsbc_extractos.process_hsbc manual__2026-04-30T21:17:51.784755+00:00 [queued]>
+[2026-04-30T21:17:54.637+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-30T21:17:54.670+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): process_hsbc> on 2026-04-30 21:17:51.784755+00:00
+[2026-04-30T21:17:54.680+0000] {standard_task_runner.py:64} INFO - Started process 82011 to run task
+[2026-04-30T21:17:54.686+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'hsbc_extractos', 'process_hsbc', 'manual__2026-04-30T21:17:51.784755+00:00', '--job-id', '1102', '--raw', '--subdir', 'DAGS_FOLDER/hsbc_extractos_local_dag.py', '--cfg-path', '/tmp/tmp7vb8xsl6']
+[2026-04-30T21:17:54.689+0000] {standard_task_runner.py:91} INFO - Job 1102: Subtask process_hsbc
+[2026-04-30T21:17:54.861+0000] {task_command.py:426} INFO - Running <TaskInstance: hsbc_extractos.process_hsbc manual__2026-04-30T21:17:51.784755+00:00 [running]> on host f03351dc15fe
+[2026-04-30T21:17:55.149+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hsbc_extractos' AIRFLOW_CTX_TASK_ID='process_hsbc' AIRFLOW_CTX_EXECUTION_DATE='2026-04-30T21:17:51.784755+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-30T21:17:51.784755+00:00'
+[2026-04-30T21:17:55.152+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-30T21:17:55.195+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-30T21:17:55.196+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/hsbc_extractos_local_dag.py", line 52, in process_hsbc
+    df = pd.read_excel(CATALOG_PATH)
+  File "/home/airflow/.local/lib/python3.10/site-packages/pandas/io/excel/_base.py", line 504, in read_excel
+    io = ExcelFile(
+  File "/home/airflow/.local/lib/python3.10/site-packages/pandas/io/excel/_base.py", line 1563, in __init__
+    ext = inspect_excel_format(
+  File "/home/airflow/.local/lib/python3.10/site-packages/pandas/io/excel/_base.py", line 1419, in inspect_excel_format
+    with get_handle(
+  File "/home/airflow/.local/lib/python3.10/site-packages/pandas/io/common.py", line 872, in get_handle
+    handle = open(handle, ioargs.mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/catalogs/hsbc.xlsx'
+[2026-04-30T21:17:55.243+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=hsbc_extractos, task_id=process_hsbc, run_id=manual__2026-04-30T21:17:51.784755+00:00, execution_date=20260430T211751, start_date=20260430T211754, end_date=20260430T211755
+[2026-04-30T21:17:55.281+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 1102 for task process_hsbc ([Errno 2] No such file or directory: '/catalogs/hsbc.xlsx'; 82011)
+[2026-04-30T21:17:55.302+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-04-30T21:17:55.356+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-30T21:17:55.363+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

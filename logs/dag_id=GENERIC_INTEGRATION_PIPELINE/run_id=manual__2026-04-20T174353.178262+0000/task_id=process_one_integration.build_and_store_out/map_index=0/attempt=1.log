@@ -1,0 +1,65 @@
+[2026-04-20T17:44:37.674+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-20T17:44:37.785+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_out manual__2026-04-20T17:43:53.178262+00:00 map_index=0 [queued]>
+[2026-04-20T17:44:37.839+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_out manual__2026-04-20T17:43:53.178262+00:00 map_index=0 [queued]>
+[2026-04-20T17:44:37.841+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-20T17:44:37.889+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): process_one_integration.build_and_store_out> on 2026-04-20 17:43:53.178262+00:00
+[2026-04-20T17:44:37.910+0000] {standard_task_runner.py:64} INFO - Started process 8878 to run task
+[2026-04-20T17:44:37.946+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'GENERIC_INTEGRATION_PIPELINE', 'process_one_integration.build_and_store_out', 'manual__2026-04-20T17:43:53.178262+00:00', '--job-id', '84', '--raw', '--subdir', 'DAGS_FOLDER/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py', '--cfg-path', '/tmp/tmp4wdub3fs', '--map-index', '0']
+[2026-04-20T17:44:37.951+0000] {standard_task_runner.py:91} INFO - Job 84: Subtask process_one_integration.build_and_store_out
+[2026-04-20T17:44:38.332+0000] {task_command.py:426} INFO - Running <TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_out manual__2026-04-20T17:43:53.178262+00:00 map_index=0 [running]> on host 1cac5c33f022
+[2026-04-20T17:44:39.023+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='GENERIC_INTEGRATION_PIPELINE' AIRFLOW_CTX_TASK_ID='process_one_integration.build_and_store_out' AIRFLOW_CTX_EXECUTION_DATE='2026-04-20T17:43:53.178262+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-20T17:43:53.178262+00:00'
+[2026-04-20T17:44:39.039+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-20T17:44:39.293+0000] {base.py:84} INFO - Using connection ID 'one_axo_s3' for task execution.
+[2026-04-20T17:44:39.302+0000] {connection_wrapper.py:384} INFO - AWS Connection (conn_id='one_axo_s3', conn_type='aws') credentials retrieved from login and password.
+[2026-04-20T17:44:41.073+0000] {logging_mixin.py:188} INFO - Usando handler de salida personalizado: CartaPortePayloadBuilder
+[2026-04-20T17:44:41.721+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-20T17:44:41.762+0000] {sql.py:495} INFO - Running statement: 
+        INSERT INTO ctrlplane.tbl_integration_log_scm (
+            dag_id,
+            run_id,
+            task_id,
+            integration_id,
+            phase,
+            status,
+            source_file,
+            raw_s3_key,
+            canonical_s3_key,
+            out_s3_key,
+            message,
+            error_message,
+            send_details
+        )
+        VALUES (
+            %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s
+        )
+    , parameters: ('GENERIC_INTEGRATION_PIPELINE', 'manual__2026-04-20T17:43:53.178262+00:00', 'process_one_integration.build_and_store_out', 'R092B', 'OUT', 'FAILED', '/data/R092B/122_outbound.xml', None, 'R092B/canonical/R092B_122_outbound_20260420_174401.json', None, 'Error en fase OUT', "local variable 'integration_id' referenced before assignment", None)
+[2026-04-20T17:44:41.775+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-20T17:44:41.785+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-20T17:44:41.787+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/decorators/base.py", line 265, in execute
+    return_value = super().execute(context)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py", line 258, in build_and_store_out
+    final_payload = build_final_payloads_from_canonical(
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 105, in build_final_payloads_from_canonical
+    return handler.build(canonical_payloads, integration_config)
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/handlers/cartaporte.py", line 154, in build
+    xml_out_s3_key = f"{integration_id}/out/xml/{base_filename}.xml"
+UnboundLocalError: local variable 'integration_id' referenced before assignment
+[2026-04-20T17:44:41.877+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=GENERIC_INTEGRATION_PIPELINE, task_id=process_one_integration.build_and_store_out, run_id=manual__2026-04-20T17:43:53.178262+00:00, map_index=0, execution_date=20260420T174353, start_date=20260420T174437, end_date=20260420T174441
+[2026-04-20T17:44:41.919+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 84 for task process_one_integration.build_and_store_out (local variable 'integration_id' referenced before assignment; 8878)
+[2026-04-20T17:44:41.967+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-04-20T17:44:42.108+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-20T17:44:42.123+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

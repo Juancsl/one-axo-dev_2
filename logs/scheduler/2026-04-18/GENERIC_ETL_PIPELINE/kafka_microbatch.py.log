@@ -1,0 +1,48 @@
+[2026-04-18T05:08:04.277+0000] {processor.py:161} INFO - Started process (PID=24414) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py
+[2026-04-18T05:08:04.280+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py for tasks to queue
+[2026-04-18T05:08:04.282+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:04.281+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py
+[2026-04-18T05:08:04.526+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:04.525+0000] {kafka_microbatch.py:80} INFO - La conexión 'kafka_default_programmatic' no existe. Creándola desde la variable 'kafka_connection_config'...
+[2026-04-18T05:08:04.544+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:04.543+0000] {kafka_microbatch.py:86} ERROR - No se pudo leer o deserializar la Variable de Airflow 'kafka_connection_config'. Error: 'Variable kafka_connection_config does not exist'
+[2026-04-18T05:08:04.572+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:04.546+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py", line 130, in <module>
+    kafka_to_s3_microbatch_dag()
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py", line 116, in kafka_to_s3_microbatch_dag
+    create_kafka_connection_from_variable(KAFKA_CONN_ID, KAFKA_CONFIG_VAR_NAME)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/utils/session.py", line 79, in wrapper
+    return func(*args, session=session, **kwargs)
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py", line 84, in create_kafka_connection_from_variable
+    kafka_config_dict = Variable.get(var_name, deserialize_json=True)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable kafka_connection_config does not exist'
+[2026-04-18T05:08:04.584+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py
+[2026-04-18T05:08:04.652+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py took 0.390 seconds
+[2026-04-18T05:08:39.513+0000] {processor.py:161} INFO - Started process (PID=24482) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py
+[2026-04-18T05:08:39.516+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py for tasks to queue
+[2026-04-18T05:08:39.527+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:39.527+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py
+[2026-04-18T05:08:39.793+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:39.792+0000] {kafka_microbatch.py:80} INFO - La conexión 'kafka_default_programmatic' no existe. Creándola desde la variable 'kafka_connection_config'...
+[2026-04-18T05:08:39.829+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:39.826+0000] {kafka_microbatch.py:86} ERROR - No se pudo leer o deserializar la Variable de Airflow 'kafka_connection_config'. Error: 'Variable kafka_connection_config does not exist'
+[2026-04-18T05:08:39.850+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:39.831+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py", line 130, in <module>
+    kafka_to_s3_microbatch_dag()
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py", line 116, in kafka_to_s3_microbatch_dag
+    create_kafka_connection_from_variable(KAFKA_CONN_ID, KAFKA_CONFIG_VAR_NAME)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/utils/session.py", line 79, in wrapper
+    return func(*args, session=session, **kwargs)
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py", line 84, in create_kafka_connection_from_variable
+    kafka_config_dict = Variable.get(var_name, deserialize_json=True)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable kafka_connection_config does not exist'
+[2026-04-18T05:08:39.854+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py
+[2026-04-18T05:08:39.927+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_microbatch.py took 0.447 seconds

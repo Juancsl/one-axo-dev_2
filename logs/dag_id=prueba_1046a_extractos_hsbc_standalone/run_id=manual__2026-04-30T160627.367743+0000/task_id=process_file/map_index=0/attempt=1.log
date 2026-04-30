@@ -1,0 +1,17 @@
+[2026-04-30T16:06:33.681+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-30T16:06:33.818+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: prueba_1046a_extractos_hsbc_standalone.process_file manual__2026-04-30T16:06:27.367743+00:00 map_index=0 [queued]>
+[2026-04-30T16:06:33.868+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: prueba_1046a_extractos_hsbc_standalone.process_file manual__2026-04-30T16:06:27.367743+00:00 map_index=0 [queued]>
+[2026-04-30T16:06:33.871+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-30T16:06:33.915+0000] {taskinstance.py:2330} INFO - Executing <Mapped(_PythonDecoratedOperator): process_file> on 2026-04-30 16:06:27.367743+00:00
+[2026-04-30T16:06:33.925+0000] {standard_task_runner.py:64} INFO - Started process 35984 to run task
+[2026-04-30T16:06:33.934+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'prueba_1046a_extractos_hsbc_standalone', 'process_file', 'manual__2026-04-30T16:06:27.367743+00:00', '--job-id', '1100', '--raw', '--subdir', 'DAGS_FOLDER/hsbc_extractos_local_dag.py', '--cfg-path', '/tmp/tmpctqa9zus', '--map-index', '0']
+[2026-04-30T16:06:33.938+0000] {standard_task_runner.py:91} INFO - Job 1100: Subtask process_file
+[2026-04-30T16:06:34.177+0000] {task_command.py:426} INFO - Running <TaskInstance: prueba_1046a_extractos_hsbc_standalone.process_file manual__2026-04-30T16:06:27.367743+00:00 map_index=0 [running]> on host f03351dc15fe
+[2026-04-30T16:06:34.588+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='prueba_1046a_extractos_hsbc_standalone' AIRFLOW_CTX_TASK_ID='process_file' AIRFLOW_CTX_EXECUTION_DATE='2026-04-30T16:06:27.367743+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-30T16:06:27.367743+00:00'
+[2026-04-30T16:06:34.592+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-30T16:06:34.787+0000] {python.py:237} INFO - Done. Returned value was: {'source_file': '/opt/airflow/data/input/MT940.txt', 'statement_type': 'UNKNOWN', 'catalog_accounts_loaded': 46, 'total_blocks': 47, 'counts_by_system': {'S4H': 2, 'ECC': 35, 'NOSAP': 0, 'UNMATCHED': 10}, 'created_files': ['/opt/airflow/data/output/S4H/UNKNOWN/MT940.txt', '/opt/airflow/data/output/ECC/UNKNOWN/MT940.txt', '/opt/airflow/data/output/UNMATCHED/UNKNOWN/MT940.txt', '/opt/airflow/data/output/_reports/MT940.txt.classification_report.csv']}
+[2026-04-30T16:06:34.789+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-30T16:06:35.027+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=prueba_1046a_extractos_hsbc_standalone, task_id=process_file, run_id=manual__2026-04-30T16:06:27.367743+00:00, map_index=0, execution_date=20260430T160627, start_date=20260430T160633, end_date=20260430T160635
+[2026-04-30T16:06:35.114+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-04-30T16:06:35.212+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-30T16:06:35.224+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

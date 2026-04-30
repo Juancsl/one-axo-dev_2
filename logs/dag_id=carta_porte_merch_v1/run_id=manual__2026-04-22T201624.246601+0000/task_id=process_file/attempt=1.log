@@ -1,0 +1,418 @@
+[2026-04-22T20:16:26.608+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-22T20:16:26.685+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: carta_porte_merch_v1.process_file manual__2026-04-22T20:16:24.246601+00:00 [queued]>
+[2026-04-22T20:16:26.706+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: carta_porte_merch_v1.process_file manual__2026-04-22T20:16:24.246601+00:00 [queued]>
+[2026-04-22T20:16:26.707+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-22T20:16:26.738+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): process_file> on 2026-04-22 20:16:24.246601+00:00
+[2026-04-22T20:16:26.747+0000] {standard_task_runner.py:64} INFO - Started process 14650 to run task
+[2026-04-22T20:16:26.754+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'carta_porte_merch_v1', 'process_file', 'manual__2026-04-22T20:16:24.246601+00:00', '--job-id', '478', '--raw', '--subdir', 'DAGS_FOLDER/carta_porte_merch_v1_hardcoded.py', '--cfg-path', '/tmp/tmpkiudsc8d']
+[2026-04-22T20:16:26.758+0000] {standard_task_runner.py:91} INFO - Job 478: Subtask process_file
+[2026-04-22T20:16:26.911+0000] {task_command.py:426} INFO - Running <TaskInstance: carta_porte_merch_v1.process_file manual__2026-04-22T20:16:24.246601+00:00 [running]> on host e9f420fbd611
+[2026-04-22T20:16:27.170+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='axo' AIRFLOW_CTX_DAG_ID='carta_porte_merch_v1' AIRFLOW_CTX_TASK_ID='process_file' AIRFLOW_CTX_EXECUTION_DATE='2026-04-22T20:16:24.246601+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-22T20:16:24.246601+00:00'
+[2026-04-22T20:16:27.172+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-22T20:16:27.191+0000] {logging_mixin.py:188} INFO - INPUT FILE: /opt/airflow/data/input/CartaPorte NOMERCH.xlsx
+[2026-04-22T20:16:27.561+0000] {logging_mixin.py:188} INFO - COLUMNAS: ['Transportista', 'IdOrigen', 'FechaHoraSalida', 'IdDestino', 'Producto', 'BienesTransp', 'Pedimento', 'Cantidad', 'ValorMercancia', 'Unidad', 'PesoEnKg', 'Unnamed: 11']
+[2026-04-22T20:16:27.562+0000] {logging_mixin.py:188} INFO - REGISTROS: 11
+[2026-04-22T20:16:28.749+0000] {logging_mixin.py:188} INFO - TOKEN STATUS: 200
+[2026-04-22T20:16:28.751+0000] {logging_mixin.py:188} INFO - TOKEN RESPONSE: {"access_token":"eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJ6cjl6MGRySDJaQmUwZjdXVWhxNkhzekVMR1U3NVNvNzc4b09wVXB2WFNFIn0.eyJleHAiOjE3NzY4ODkyODksImlhdCI6MTc3Njg4ODk4OSwianRpIjoiNWM3OWExOTAtZTI3OS00YThlLWFkM2ItYTRkYjMwN2JlNGQwIiwiaXNzIjoiaHR0cDovL2tleWNsb2FrLXN2LWhzOjgwODAvcmVhbG1zL2F4by9yZWFsbXMvYXhvIiwiYXVkIjoiYWNjb3VudCIsInN1YiI6ImM1ZGE4NGY0LWU5YTMtNGNjMS1iODBlLTNiYjJjZTIwZTZhMiIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhcC1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiNjkxOTA2MTMtYzIwZC00NDAxLTk4MzUtMzdiYjMzYTA2ZDQyIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyIvKiJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsiZGVmYXVsdC1yb2xlcy1heG8iLCJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIl19LCJyZXNvdXJjZV9hY2Nlc3MiOnsiYWNjb3VudCI6eyJyb2xlcyI6WyJtYW5hZ2UtYWNjb3VudCIsIm1hbmFnZS1hY2NvdW50LWxpbmtzIiwidmlldy1wcm9maWxlIl19fSwic2NvcGUiOiJlbWFpbCBwcm9maWxlIiwic2lkIjoiNjkxOTA2MTMtYzIwZC00NDAxLTk4MzUtMzdiYjMzYTA2ZDQyIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsIm5hbWUiOiJsb2dpcyBsb2dpcyIsInByZWZlcnJlZF91c2VybmFtZSI6ImxvZ2lzdGljcyIsImdpdmVuX25hbWUiOiJsb2dpcyIsImZhbWlseV9uYW1lIjoibG9naXMiLCJlbWFpbCI6ImxvZ2lzdGljc0BnbWFpbC5jb20ifQ.noq29a7iYnuATIvlEJ3275JNKxbKBidYeNWULNu2GmQ-JR9hKDViH_PM3W7VkXyy2TaOVz_Bx05CkFWKVxah_ySjSIeSzO4qITHWjzRvF9dGEJ4yfOmHrH5l3d9_6yaiwAsdFF2m288Q9OYB7GyXO9xXAECQvuca1gCEWyLFcN-s01ksKeC27dfN1S6-fQdm5Jny-AzF4ILSkmWFnSe1xstcoH3B2J_chqeApt7UqLCXgrIN7VfjBh-yik0xyosP9wdDi2Lt2ZoLIB6V-tul8_5OT46vDQnb3RoxKV-6WzAdqbi44g-gz61HLXAy9AS1oYrOPZaSJbPvIpIgs-JPhQ","expires_in":300,"refresh_expires_in":1800,"refresh_token":"eyJhbGciOiJIUzUxMiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICI3OGEzNzA5ZS1hZTEzLTQ5NDYtYWM3Mi1iNGZkMjM2NTJlMDYifQ.eyJleHAiOjE3NzY4OTA3ODksImlhdCI6MTc3Njg4ODk4OSwianRpIjoiNGI4ODY5MzEtMDE0Mi00NmY5LTkxNTAtNTdiOWY3MWZjNzNhIiwiaXNzIjoiaHR0cDovL2tleWNsb2FrLXN2LWhzOjgwODAvcmVhbG1zL2F4by9yZWFsbXMvYXhvIiwiYXVkIjoiaHR0cDovL2tleWNsb2FrLXN2LWhzOjgwODAvcmVhbG1zL2F4by9yZWFsbXMvYXhvIiwic3ViIjoiYzVkYTg0ZjQtZTlhMy00Y2MxLWI4MGUtM2JiMmNlMjBlNmEyIiwidHlwIjoiUmVmcmVzaCIsImF6cCI6InNhcC1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiNjkxOTA2MTMtYzIwZC00NDAxLTk4MzUtMzdiYjMzYTA2ZDQyIiwic2NvcGUiOiJlbWFpbCBwcm9maWxlIiwic2lkIjoiNjkxOTA2MTMtYzIwZC00NDAxLTk4MzUtMzdiYjMzYTA2ZDQyIn0.rrnaoFFhlNf0vokogZP5GkAZ9q3uNGhjgeWNiSpa1LMHReLV29qzOyg7sJpj0qZb0BWLQS2cIQnHUuJca2IYvQ","token_type":"Bearer","not-before-policy":0,"session_state":"69190613-c20d-4401-9835-37bb33a06d42","scope":"email profile"}
+[2026-04-22T20:16:28.756+0000] {logging_mixin.py:188} INFO - Procesando fila 1
+[2026-04-22T20:16:29.063+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:29.065+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:29.068+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:29.073+0000] {logging_mixin.py:188} INFO - WERKS: C900
+[2026-04-22T20:16:29.075+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:29.335+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:29.336+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:29.337+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:29.340+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:29.341+0000] {logging_mixin.py:188} INFO - BUKRS_ORIGEN_FINAL: M033
+[2026-04-22T20:16:29.604+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:29.605+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:29.607+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:29.611+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:30.069+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:16:30.069+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:16:30.070+0000] {logging_mixin.py:188} INFO - T001 RAW: [{'name': 'BUTXT', 'value': 'Ulta Beauty SAPI de CV'}]
+[2026-04-22T20:16:30.072+0000] {logging_mixin.py:188} INFO - ID_DESTINO: 9003
+[2026-04-22T20:16:30.341+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:30.344+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:30.346+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:30.353+0000] {logging_mixin.py:188} INFO - WERKS: 9003
+[2026-04-22T20:16:30.356+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:30.659+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:30.661+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:30.663+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:30.670+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:30.982+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:30.983+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:30.984+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:30.986+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:30.987+0000] {logging_mixin.py:188} INFO - BUSINESSPARTNER NOMBRE DEST: 0000009003
+[2026-04-22T20:16:31.299+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:16:31.300+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:16:31.301+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RAW: [{'name': 'BUSINESSPARTNERNAME', 'value': 'Ulta Beauty Satelite'}]
+[2026-04-22T20:16:31.303+0000] {logging_mixin.py:188} INFO - Procesando fila 2
+[2026-04-22T20:16:31.560+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:31.560+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:31.561+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:31.562+0000] {logging_mixin.py:188} INFO - WERKS: C900
+[2026-04-22T20:16:31.563+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:31.831+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:31.832+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:31.834+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:31.836+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:31.837+0000] {logging_mixin.py:188} INFO - BUKRS_ORIGEN_FINAL: M033
+[2026-04-22T20:16:32.118+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:32.119+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:32.119+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:32.121+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:32.387+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:16:32.389+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:16:32.391+0000] {logging_mixin.py:188} INFO - T001 RAW: [{'name': 'BUTXT', 'value': 'Ulta Beauty SAPI de CV'}]
+[2026-04-22T20:16:32.397+0000] {logging_mixin.py:188} INFO - ID_DESTINO: 9003
+[2026-04-22T20:16:32.648+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:32.650+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:32.652+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:32.655+0000] {logging_mixin.py:188} INFO - WERKS: 9003
+[2026-04-22T20:16:32.656+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:32.981+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:32.982+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:32.983+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:32.985+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:33.254+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:33.255+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:33.256+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:33.258+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:33.259+0000] {logging_mixin.py:188} INFO - BUSINESSPARTNER NOMBRE DEST: 0000009003
+[2026-04-22T20:16:33.541+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:16:33.541+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:16:33.542+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RAW: [{'name': 'BUSINESSPARTNERNAME', 'value': 'Ulta Beauty Satelite'}]
+[2026-04-22T20:16:33.543+0000] {logging_mixin.py:188} INFO - Procesando fila 3
+[2026-04-22T20:16:33.770+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:33.771+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:33.772+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:33.774+0000] {logging_mixin.py:188} INFO - WERKS: C900
+[2026-04-22T20:16:33.775+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:34.011+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:34.012+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:34.013+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:34.014+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:34.016+0000] {logging_mixin.py:188} INFO - BUKRS_ORIGEN_FINAL: M033
+[2026-04-22T20:16:34.245+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:34.248+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:34.251+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:34.257+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:34.517+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:16:34.518+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:16:34.518+0000] {logging_mixin.py:188} INFO - T001 RAW: [{'name': 'BUTXT', 'value': 'Ulta Beauty SAPI de CV'}]
+[2026-04-22T20:16:34.521+0000] {logging_mixin.py:188} INFO - ID_DESTINO: 9003
+[2026-04-22T20:16:34.828+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:34.830+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:34.833+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:34.838+0000] {logging_mixin.py:188} INFO - WERKS: 9003
+[2026-04-22T20:16:34.841+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:35.088+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:35.091+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:35.093+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:35.098+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:35.349+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:35.352+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:35.354+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:35.359+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:35.362+0000] {logging_mixin.py:188} INFO - BUSINESSPARTNER NOMBRE DEST: 0000009003
+[2026-04-22T20:16:35.612+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:16:35.613+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:16:35.613+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RAW: [{'name': 'BUSINESSPARTNERNAME', 'value': 'Ulta Beauty Satelite'}]
+[2026-04-22T20:16:35.615+0000] {logging_mixin.py:188} INFO - Procesando fila 4
+[2026-04-22T20:16:35.903+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:35.904+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:35.904+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:35.906+0000] {logging_mixin.py:188} INFO - WERKS: C900
+[2026-04-22T20:16:35.907+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:36.155+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:36.157+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:36.158+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:36.161+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:36.163+0000] {logging_mixin.py:188} INFO - BUKRS_ORIGEN_FINAL: M033
+[2026-04-22T20:16:36.390+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:36.392+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:36.393+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:36.398+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:36.668+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:16:36.669+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:16:36.669+0000] {logging_mixin.py:188} INFO - T001 RAW: [{'name': 'BUTXT', 'value': 'Ulta Beauty SAPI de CV'}]
+[2026-04-22T20:16:36.671+0000] {logging_mixin.py:188} INFO - ID_DESTINO: 9003
+[2026-04-22T20:16:36.896+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:36.897+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:36.898+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:36.901+0000] {logging_mixin.py:188} INFO - WERKS: 9003
+[2026-04-22T20:16:36.902+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:37.215+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:37.218+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:37.220+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:37.224+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:37.448+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:37.449+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:37.450+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:37.453+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:37.454+0000] {logging_mixin.py:188} INFO - BUSINESSPARTNER NOMBRE DEST: 0000009003
+[2026-04-22T20:16:37.757+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:16:37.758+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:16:37.759+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RAW: [{'name': 'BUSINESSPARTNERNAME', 'value': 'Ulta Beauty Satelite'}]
+[2026-04-22T20:16:37.761+0000] {logging_mixin.py:188} INFO - Procesando fila 5
+[2026-04-22T20:16:37.996+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:37.997+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:37.998+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:38.002+0000] {logging_mixin.py:188} INFO - WERKS: C900
+[2026-04-22T20:16:38.003+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:38.254+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:38.256+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:38.258+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:38.263+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:38.268+0000] {logging_mixin.py:188} INFO - BUKRS_ORIGEN_FINAL: M033
+[2026-04-22T20:16:38.475+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:38.477+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:38.479+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:38.481+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:38.706+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:16:38.708+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:16:38.709+0000] {logging_mixin.py:188} INFO - T001 RAW: [{'name': 'BUTXT', 'value': 'Ulta Beauty SAPI de CV'}]
+[2026-04-22T20:16:38.712+0000] {logging_mixin.py:188} INFO - ID_DESTINO: 9003
+[2026-04-22T20:16:38.942+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:38.944+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:38.946+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:38.951+0000] {logging_mixin.py:188} INFO - WERKS: 9003
+[2026-04-22T20:16:38.954+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:39.181+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:39.182+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:39.183+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:39.184+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:39.394+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:39.395+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:39.397+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:39.401+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:39.403+0000] {logging_mixin.py:188} INFO - BUSINESSPARTNER NOMBRE DEST: 0000009003
+[2026-04-22T20:16:39.702+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:16:39.705+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:16:39.707+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RAW: [{'name': 'BUSINESSPARTNERNAME', 'value': 'Ulta Beauty Satelite'}]
+[2026-04-22T20:16:39.713+0000] {logging_mixin.py:188} INFO - Procesando fila 6
+[2026-04-22T20:16:39.934+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:39.936+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:39.938+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:39.941+0000] {logging_mixin.py:188} INFO - WERKS: C900
+[2026-04-22T20:16:39.943+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:40.200+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:40.201+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:40.201+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:40.203+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:40.204+0000] {logging_mixin.py:188} INFO - BUKRS_ORIGEN_FINAL: M033
+[2026-04-22T20:16:40.454+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:40.455+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:40.456+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:40.457+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:40.733+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:16:40.734+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:16:40.734+0000] {logging_mixin.py:188} INFO - T001 RAW: [{'name': 'BUTXT', 'value': 'Ulta Beauty SAPI de CV'}]
+[2026-04-22T20:16:40.736+0000] {logging_mixin.py:188} INFO - ID_DESTINO: 9003
+[2026-04-22T20:16:41.151+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:41.153+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:41.155+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:41.162+0000] {logging_mixin.py:188} INFO - WERKS: 9003
+[2026-04-22T20:16:41.166+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:41.488+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:41.489+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:41.490+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:41.491+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:41.775+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:41.776+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:41.777+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:41.781+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:41.783+0000] {logging_mixin.py:188} INFO - BUSINESSPARTNER NOMBRE DEST: 0000009003
+[2026-04-22T20:16:42.075+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:16:42.075+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:16:42.076+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RAW: [{'name': 'BUSINESSPARTNERNAME', 'value': 'Ulta Beauty Satelite'}]
+[2026-04-22T20:16:42.079+0000] {logging_mixin.py:188} INFO - Procesando fila 7
+[2026-04-22T20:16:42.342+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:42.344+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:42.346+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:42.351+0000] {logging_mixin.py:188} INFO - WERKS: C900
+[2026-04-22T20:16:42.354+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:42.635+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:42.637+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:42.640+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:42.646+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:42.649+0000] {logging_mixin.py:188} INFO - BUKRS_ORIGEN_FINAL: M033
+[2026-04-22T20:16:42.906+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:42.907+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:42.908+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:42.910+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:43.188+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:16:43.189+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:16:43.189+0000] {logging_mixin.py:188} INFO - T001 RAW: [{'name': 'BUTXT', 'value': 'Ulta Beauty SAPI de CV'}]
+[2026-04-22T20:16:43.191+0000] {logging_mixin.py:188} INFO - ID_DESTINO: 9003
+[2026-04-22T20:16:43.582+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:43.583+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:43.583+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:43.586+0000] {logging_mixin.py:188} INFO - WERKS: 9003
+[2026-04-22T20:16:43.587+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:43.934+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:43.935+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:43.935+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:43.937+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:44.379+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:44.379+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:44.380+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:44.381+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:44.382+0000] {logging_mixin.py:188} INFO - BUSINESSPARTNER NOMBRE DEST: 0000009003
+[2026-04-22T20:16:44.659+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:16:44.660+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:16:44.661+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RAW: [{'name': 'BUSINESSPARTNERNAME', 'value': 'Ulta Beauty Satelite'}]
+[2026-04-22T20:16:44.663+0000] {logging_mixin.py:188} INFO - Procesando fila 8
+[2026-04-22T20:16:44.908+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:44.909+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:44.910+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:44.913+0000] {logging_mixin.py:188} INFO - WERKS: C900
+[2026-04-22T20:16:44.913+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:45.185+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:45.186+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:45.186+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:45.188+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:45.190+0000] {logging_mixin.py:188} INFO - BUKRS_ORIGEN_FINAL: M033
+[2026-04-22T20:16:45.441+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:45.442+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:45.443+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:45.446+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:45.712+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:16:45.713+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:16:45.714+0000] {logging_mixin.py:188} INFO - T001 RAW: [{'name': 'BUTXT', 'value': 'Ulta Beauty SAPI de CV'}]
+[2026-04-22T20:16:45.715+0000] {logging_mixin.py:188} INFO - ID_DESTINO: 9003
+[2026-04-22T20:16:46.008+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:46.009+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:46.010+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:46.013+0000] {logging_mixin.py:188} INFO - WERKS: 9003
+[2026-04-22T20:16:46.014+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:46.348+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:46.349+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:46.350+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:46.351+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:46.688+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:46.690+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:46.692+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:46.698+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:46.701+0000] {logging_mixin.py:188} INFO - BUSINESSPARTNER NOMBRE DEST: 0000009003
+[2026-04-22T20:16:47.053+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:16:47.054+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:16:47.054+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RAW: [{'name': 'BUSINESSPARTNERNAME', 'value': 'Ulta Beauty Satelite'}]
+[2026-04-22T20:16:47.057+0000] {logging_mixin.py:188} INFO - Procesando fila 9
+[2026-04-22T20:16:47.308+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:47.309+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:47.310+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:47.312+0000] {logging_mixin.py:188} INFO - WERKS: C900
+[2026-04-22T20:16:47.313+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:47.532+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:47.533+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:47.534+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:47.537+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:47.539+0000] {logging_mixin.py:188} INFO - BUKRS_ORIGEN_FINAL: M033
+[2026-04-22T20:16:47.766+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:47.767+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:47.768+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:47.769+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:48.033+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:16:48.034+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:16:48.035+0000] {logging_mixin.py:188} INFO - T001 RAW: [{'name': 'BUTXT', 'value': 'Ulta Beauty SAPI de CV'}]
+[2026-04-22T20:16:48.039+0000] {logging_mixin.py:188} INFO - ID_DESTINO: 9003
+[2026-04-22T20:16:48.298+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:48.299+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:48.301+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:48.304+0000] {logging_mixin.py:188} INFO - WERKS: 9003
+[2026-04-22T20:16:48.305+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:48.528+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:48.529+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:48.531+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:48.533+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:48.769+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:48.771+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:48.772+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:48.775+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:48.777+0000] {logging_mixin.py:188} INFO - BUSINESSPARTNER NOMBRE DEST: 0000009003
+[2026-04-22T20:16:49.029+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:16:49.031+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:16:49.033+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RAW: [{'name': 'BUSINESSPARTNERNAME', 'value': 'Ulta Beauty Satelite'}]
+[2026-04-22T20:16:49.037+0000] {logging_mixin.py:188} INFO - Procesando fila 10
+[2026-04-22T20:16:49.318+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:49.319+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:49.320+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:49.321+0000] {logging_mixin.py:188} INFO - WERKS: C900
+[2026-04-22T20:16:49.322+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:49.525+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:49.526+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:49.527+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:49.529+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:49.530+0000] {logging_mixin.py:188} INFO - BUKRS_ORIGEN_FINAL: M033
+[2026-04-22T20:16:49.766+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:49.767+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:49.767+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:49.769+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:50.064+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:16:50.065+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:16:50.069+0000] {logging_mixin.py:188} INFO - T001 RAW: [{'name': 'BUTXT', 'value': 'Ulta Beauty SAPI de CV'}]
+[2026-04-22T20:16:50.072+0000] {logging_mixin.py:188} INFO - ID_DESTINO: 9003
+[2026-04-22T20:16:50.400+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:50.401+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:50.401+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:50.403+0000] {logging_mixin.py:188} INFO - WERKS: 9003
+[2026-04-22T20:16:50.405+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:50.639+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:50.641+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:50.642+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:50.646+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:50.874+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:50.876+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:50.878+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:50.883+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:50.886+0000] {logging_mixin.py:188} INFO - BUSINESSPARTNER NOMBRE DEST: 0000009003
+[2026-04-22T20:16:51.182+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:16:51.184+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:16:51.186+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RAW: [{'name': 'BUSINESSPARTNERNAME', 'value': 'Ulta Beauty Satelite'}]
+[2026-04-22T20:16:51.190+0000] {logging_mixin.py:188} INFO - Procesando fila 11
+[2026-04-22T20:16:51.568+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:51.569+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:51.570+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:51.571+0000] {logging_mixin.py:188} INFO - WERKS: C900
+[2026-04-22T20:16:51.572+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:51.815+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:51.816+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:51.816+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:51.818+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:51.819+0000] {logging_mixin.py:188} INFO - BUKRS_ORIGEN_FINAL: M033
+[2026-04-22T20:16:52.047+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:52.048+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:52.048+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:52.051+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:52.274+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:16:52.275+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:16:52.275+0000] {logging_mixin.py:188} INFO - T001 RAW: [{'name': 'BUTXT', 'value': 'Ulta Beauty SAPI de CV'}]
+[2026-04-22T20:16:52.278+0000] {logging_mixin.py:188} INFO - ID_DESTINO: 9003
+[2026-04-22T20:16:52.504+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:16:52.506+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"}]]}}
+[2026-04-22T20:16:52.507+0000] {logging_mixin.py:188} INFO - T001W RAW: [{'name': 'EKORG', 'value': 'M033'}]
+[2026-04-22T20:16:52.511+0000] {logging_mixin.py:188} INFO - WERKS: 9003
+[2026-04-22T20:16:52.513+0000] {logging_mixin.py:188} INFO - EKORG: M033
+[2026-04-22T20:16:52.732+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:16:52.734+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:16:52.735+0000] {logging_mixin.py:188} INFO - T024E RAW: [{'name': 'BUKRS', 'value': 'M033'}]
+[2026-04-22T20:16:52.740+0000] {logging_mixin.py:188} INFO - BUKRS: M033
+[2026-04-22T20:16:52.976+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:16:52.977+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:16:52.978+0000] {logging_mixin.py:188} INFO - T001Z RAW: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:52.980+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: [{'name': 'PAVAL', 'value': 'X'}, {'name': 'PARTY', 'value': 'CFDINA'}, {'name': 'PAVAL', 'value': '601'}, {'name': 'PARTY', 'value': 'CFDITR'}, {'name': 'PAVAL', 'value': 'UBE240126GIA'}, {'name': 'PARTY', 'value': 'MX_RFC'}]
+[2026-04-22T20:16:52.981+0000] {logging_mixin.py:188} INFO - BUSINESSPARTNER NOMBRE DEST: 0000009003
+[2026-04-22T20:16:53.313+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:16:53.315+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:16:53.316+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RAW: [{'name': 'BUSINESSPARTNERNAME', 'value': 'Ulta Beauty Satelite'}]
+[2026-04-22T20:16:53.346+0000] {logging_mixin.py:188} INFO - XML generado en: /opt/airflow/data/output/output_test.xml
+[2026-04-22T20:16:53.346+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-22T20:16:53.347+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-22T20:16:53.379+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=carta_porte_merch_v1, task_id=process_file, run_id=manual__2026-04-22T20:16:24.246601+00:00, execution_date=20260422T201624, start_date=20260422T201626, end_date=20260422T201653
+[2026-04-22T20:16:53.445+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-04-22T20:16:53.477+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,30 @@
+[2026-04-28T22:40:02.177+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-28T22:40:02.242+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.discover_and_stage_files scheduled__2026-04-28T22:35:00+00:00 [queued]>
+[2026-04-28T22:40:02.268+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.discover_and_stage_files scheduled__2026-04-28T22:35:00+00:00 [queued]>
+[2026-04-28T22:40:02.270+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-28T22:40:02.313+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): discover_and_stage_files> on 2026-04-28 22:35:00+00:00
+[2026-04-28T22:40:02.323+0000] {standard_task_runner.py:64} INFO - Started process 38009 to run task
+[2026-04-28T22:40:02.332+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'GENERIC_INTEGRATION_PIPELINE', 'discover_and_stage_files', 'scheduled__2026-04-28T22:35:00+00:00', '--job-id', '779', '--raw', '--subdir', 'DAGS_FOLDER/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py', '--cfg-path', '/tmp/tmp52urjrbv']
+[2026-04-28T22:40:02.334+0000] {standard_task_runner.py:91} INFO - Job 779: Subtask discover_and_stage_files
+[2026-04-28T22:40:02.552+0000] {task_command.py:426} INFO - Running <TaskInstance: GENERIC_INTEGRATION_PIPELINE.discover_and_stage_files scheduled__2026-04-28T22:35:00+00:00 [running]> on host f03351dc15fe
+[2026-04-28T22:40:02.882+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='GENERIC_INTEGRATION_PIPELINE' AIRFLOW_CTX_TASK_ID='discover_and_stage_files' AIRFLOW_CTX_EXECUTION_DATE='2026-04-28T22:35:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-04-28T22:35:00+00:00'
+[2026-04-28T22:40:02.886+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-28T22:40:02.889+0000] {integration_loader.py:18} INFO - Ejecutando con filtro de integraciones desde constante: ['R092B_NOMERCH']
+[2026-04-28T22:40:02.931+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-28T22:40:02.959+0000] {sql.py:495} INFO - Running statement: SELECT DISTINCT source_endpoint_id FROM scm.int_config_ctl WHERE integration_id IN %s, parameters: (('R092B_NOMERCH',),)
+[2026-04-28T22:40:02.969+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-28T22:40:03.016+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-28T22:40:03.049+0000] {sql.py:495} INFO - Running statement: SELECT endpoint_id, endpoint_name, config FROM ctrlplane.tbl_cfg_endpoints_airflow WHERE endpoint_id IN %s AND active = true AND endpoint_type = 'source', parameters: ((20,),)
+[2026-04-28T22:40:03.058+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-28T22:40:03.556+0000] {base.py:84} INFO - Using connection ID '***_local_sftp' for task execution.
+[2026-04-28T22:40:03.557+0000] {ssh.py:302} WARNING - No Host Key Verification. This won't protect against Man-In-The-Middle attacks
+[2026-04-28T22:40:03.581+0000] {transport.py:1909} INFO - Connected (version 2.0, client OpenSSH_8.4p1)
+[2026-04-28T22:40:03.644+0000] {transport.py:1909} INFO - Authentication (password) successful!
+[2026-04-28T22:40:05.760+0000] {sftp.py:169} INFO - [chan 0] Opened sftp connection (server version 3)
+[2026-04-28T22:40:05.775+0000] {python.py:237} INFO - Done. Returned value was: []
+[2026-04-28T22:40:05.775+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-28T22:40:05.880+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=GENERIC_INTEGRATION_PIPELINE, task_id=discover_and_stage_files, run_id=scheduled__2026-04-28T22:35:00+00:00, execution_date=20260428T223500, start_date=20260428T224002, end_date=20260428T224005
+[2026-04-28T22:40:05.961+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-04-28T22:40:06.059+0000] {abstractoperator.py:588} INFO - Marking <TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_canonical scheduled__2026-04-28T22:35:00+00:00 [None]> as SKIPPED since the map has 0 values to expand
+[2026-04-28T22:40:06.142+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-28T22:40:06.170+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

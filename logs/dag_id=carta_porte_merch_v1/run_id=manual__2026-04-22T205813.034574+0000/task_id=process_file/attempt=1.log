@@ -1,0 +1,284 @@
+[2026-04-22T20:58:14.960+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-22T20:58:15.029+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: carta_porte_merch_v1.process_file manual__2026-04-22T20:58:13.034574+00:00 [queued]>
+[2026-04-22T20:58:15.050+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: carta_porte_merch_v1.process_file manual__2026-04-22T20:58:13.034574+00:00 [queued]>
+[2026-04-22T20:58:15.052+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-22T20:58:15.084+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): process_file> on 2026-04-22 20:58:13.034574+00:00
+[2026-04-22T20:58:15.094+0000] {standard_task_runner.py:64} INFO - Started process 20453 to run task
+[2026-04-22T20:58:15.101+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'carta_porte_merch_v1', 'process_file', 'manual__2026-04-22T20:58:13.034574+00:00', '--job-id', '480', '--raw', '--subdir', 'DAGS_FOLDER/carta_porte_merch_v1_hardcoded.py', '--cfg-path', '/tmp/tmp__940nwy']
+[2026-04-22T20:58:15.106+0000] {standard_task_runner.py:91} INFO - Job 480: Subtask process_file
+[2026-04-22T20:58:15.288+0000] {task_command.py:426} INFO - Running <TaskInstance: carta_porte_merch_v1.process_file manual__2026-04-22T20:58:13.034574+00:00 [running]> on host e9f420fbd611
+[2026-04-22T20:58:15.587+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='axo' AIRFLOW_CTX_DAG_ID='carta_porte_merch_v1' AIRFLOW_CTX_TASK_ID='process_file' AIRFLOW_CTX_EXECUTION_DATE='2026-04-22T20:58:13.034574+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-22T20:58:13.034574+00:00'
+[2026-04-22T20:58:15.589+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-22T20:58:15.608+0000] {logging_mixin.py:188} INFO - INPUT FILE: /opt/airflow/data/input/CartaPorte NOMERCH.xlsx
+[2026-04-22T20:58:17.185+0000] {logging_mixin.py:188} INFO - TOKEN STATUS: 200
+[2026-04-22T20:58:17.186+0000] {logging_mixin.py:188} INFO - TOKEN RESPONSE: {"access_token":"eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJ6cjl6MGRySDJaQmUwZjdXVWhxNkhzekVMR1U3NVNvNzc4b09wVXB2WFNFIn0.eyJleHAiOjE3NzY4OTE3OTgsImlhdCI6MTc3Njg5MTQ5OCwianRpIjoiMzA2Nzk3ODEtYmZkMy00NmVmLWEyNDQtNzJlY2Q1ZjIyNWNjIiwiaXNzIjoiaHR0cDovL2tleWNsb2FrLXN2LWhzOjgwODAvcmVhbG1zL2F4by9yZWFsbXMvYXhvIiwiYXVkIjoiYWNjb3VudCIsInN1YiI6ImM1ZGE4NGY0LWU5YTMtNGNjMS1iODBlLTNiYjJjZTIwZTZhMiIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhcC1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiM2ZjMGYxMTUtMDJlYy00MDVjLThiOTUtODA3ODBiNzBmODI4IiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyIvKiJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsiZGVmYXVsdC1yb2xlcy1heG8iLCJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIl19LCJyZXNvdXJjZV9hY2Nlc3MiOnsiYWNjb3VudCI6eyJyb2xlcyI6WyJtYW5hZ2UtYWNjb3VudCIsIm1hbmFnZS1hY2NvdW50LWxpbmtzIiwidmlldy1wcm9maWxlIl19fSwic2NvcGUiOiJlbWFpbCBwcm9maWxlIiwic2lkIjoiM2ZjMGYxMTUtMDJlYy00MDVjLThiOTUtODA3ODBiNzBmODI4IiwiZW1haWxfdmVyaWZpZWQiOnRydWUsIm5hbWUiOiJsb2dpcyBsb2dpcyIsInByZWZlcnJlZF91c2VybmFtZSI6ImxvZ2lzdGljcyIsImdpdmVuX25hbWUiOiJsb2dpcyIsImZhbWlseV9uYW1lIjoibG9naXMiLCJlbWFpbCI6ImxvZ2lzdGljc0BnbWFpbC5jb20ifQ.XRuEJ8e9nKLr7n8K2LeHW_ODxoe0d8qXAzi_GYdBPY4BEXvekLjAlAjauWxqnsP0IQFr9vKdES70zcB1ZJ3_Hwri3wUUnlYJbb0UBFagygR9JYY45R8y_pa79EgPdQQsXSC5GEg2GmOj781CMuB1Qp5yMq7v8e6GxPjSLejQgEB_YQcRKEk9V2Mi7QFCTBDAXIggoBc42OMglC2vyjrQXUj-4tTKl_at2SKSB7we5haFAPNMVfXzLLtG2rploEZYBslCrAwnYFkT-G-ilBh5AgD-rd478i7ca5NEvar2wlZ4tG7rSUWFh9hy3yNxt0DIsgB0r_gAwzKmfNrEmWLm3w","expires_in":300,"refresh_expires_in":1800,"refresh_token":"eyJhbGciOiJIUzUxMiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICI3OGEzNzA5ZS1hZTEzLTQ5NDYtYWM3Mi1iNGZkMjM2NTJlMDYifQ.eyJleHAiOjE3NzY4OTMyOTgsImlhdCI6MTc3Njg5MTQ5OCwianRpIjoiZGM3NzU4ZDEtOWFlYy00NDExLTg5MDctYmM3ZDAxNTdhMzRhIiwiaXNzIjoiaHR0cDovL2tleWNsb2FrLXN2LWhzOjgwODAvcmVhbG1zL2F4by9yZWFsbXMvYXhvIiwiYXVkIjoiaHR0cDovL2tleWNsb2FrLXN2LWhzOjgwODAvcmVhbG1zL2F4by9yZWFsbXMvYXhvIiwic3ViIjoiYzVkYTg0ZjQtZTlhMy00Y2MxLWI4MGUtM2JiMmNlMjBlNmEyIiwidHlwIjoiUmVmcmVzaCIsImF6cCI6InNhcC1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiM2ZjMGYxMTUtMDJlYy00MDVjLThiOTUtODA3ODBiNzBmODI4Iiwic2NvcGUiOiJlbWFpbCBwcm9maWxlIiwic2lkIjoiM2ZjMGYxMTUtMDJlYy00MDVjLThiOTUtODA3ODBiNzBmODI4In0.66vKl3wdn7tHA70NPCk5TgSdeg14bQKsiOZkTrWWX4YeZuBczPO2NmFpEax0H1Y4cFhM_qEsuR1rvDulAXvRAA","token_type":"Bearer","not-before-policy":0,"session_state":"3fc0f115-02ec-405c-8b95-80780b70f828","scope":"email profile"}
+[2026-04-22T20:58:17.489+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:17.489+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000328"}]]}}
+[2026-04-22T20:58:17.724+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:17.727+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:17.969+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:17.971+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:18.205+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:58:18.206+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:58:18.443+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:18.444+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000328"},{"name":"NAME1","value":"ULTA CEDIS"},{"name":"STREET","value":"Carretera Libramiento Sur No. 6"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"Edif. 1"},{"name":"MC_CITY1","value":"TEPOTZOTLÁN"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"54605"},{"name":"CITY1","value":"Tepotzotlán"},{"name":"CITY2","value":"Estado de México"},{"name":"MC_STREET","value":"CARRETERA LIBRAMIENTO SUR"}]]}}
+[2026-04-22T20:58:18.656+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:18.658+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:18.893+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:18.895+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:19.127+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:19.128+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:19.404+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:19.405+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:19.627+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:19.627+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:19.889+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:58:19.890+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:58:20.127+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:20.129+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000324"},{"name":"NAME1","value":"Ulta Beauty Satelite"},{"name":"STREET","value":"Circuito Centro Comercial 2251"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"C116"},{"name":"MC_CITY1","value":"FRACCIONAMIENTO DE CD. SA"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"53100"},{"name":"CITY1","value":"Fraccionamiento de Cd. Satélite"},{"name":"CITY2","value":"NAUCALPAN"},{"name":"MC_STREET","value":"CIRCUITO CENTRO COMERCIAL"}]]}}
+[2026-04-22T20:58:20.442+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:20.445+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000328"}]]}}
+[2026-04-22T20:58:20.710+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:20.712+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:20.960+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:20.960+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:21.211+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:58:21.213+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:58:21.463+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:21.464+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000328"},{"name":"NAME1","value":"ULTA CEDIS"},{"name":"STREET","value":"Carretera Libramiento Sur No. 6"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"Edif. 1"},{"name":"MC_CITY1","value":"TEPOTZOTLÁN"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"54605"},{"name":"CITY1","value":"Tepotzotlán"},{"name":"CITY2","value":"Estado de México"},{"name":"MC_STREET","value":"CARRETERA LIBRAMIENTO SUR"}]]}}
+[2026-04-22T20:58:21.696+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:21.697+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:21.914+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:21.915+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:22.170+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:22.171+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:22.436+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:22.437+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:22.683+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:22.685+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:22.969+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:58:22.970+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:58:23.243+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:23.244+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000324"},{"name":"NAME1","value":"Ulta Beauty Satelite"},{"name":"STREET","value":"Circuito Centro Comercial 2251"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"C116"},{"name":"MC_CITY1","value":"FRACCIONAMIENTO DE CD. SA"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"53100"},{"name":"CITY1","value":"Fraccionamiento de Cd. Satélite"},{"name":"CITY2","value":"NAUCALPAN"},{"name":"MC_STREET","value":"CIRCUITO CENTRO COMERCIAL"}]]}}
+[2026-04-22T20:58:23.497+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:23.497+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000328"}]]}}
+[2026-04-22T20:58:23.737+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:23.738+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:23.996+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:23.996+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:24.243+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:58:24.243+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:58:24.485+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:24.487+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000328"},{"name":"NAME1","value":"ULTA CEDIS"},{"name":"STREET","value":"Carretera Libramiento Sur No. 6"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"Edif. 1"},{"name":"MC_CITY1","value":"TEPOTZOTLÁN"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"54605"},{"name":"CITY1","value":"Tepotzotlán"},{"name":"CITY2","value":"Estado de México"},{"name":"MC_STREET","value":"CARRETERA LIBRAMIENTO SUR"}]]}}
+[2026-04-22T20:58:24.891+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:24.891+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:25.189+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:25.189+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:25.447+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:25.448+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:25.676+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:25.678+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:25.968+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:25.969+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:26.247+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:58:26.248+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:58:26.499+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:26.500+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000324"},{"name":"NAME1","value":"Ulta Beauty Satelite"},{"name":"STREET","value":"Circuito Centro Comercial 2251"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"C116"},{"name":"MC_CITY1","value":"FRACCIONAMIENTO DE CD. SA"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"53100"},{"name":"CITY1","value":"Fraccionamiento de Cd. Satélite"},{"name":"CITY2","value":"NAUCALPAN"},{"name":"MC_STREET","value":"CIRCUITO CENTRO COMERCIAL"}]]}}
+[2026-04-22T20:58:26.805+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:26.807+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000328"}]]}}
+[2026-04-22T20:58:27.047+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:27.049+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:27.314+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:27.315+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:27.563+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:58:27.564+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:58:27.846+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:27.847+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000328"},{"name":"NAME1","value":"ULTA CEDIS"},{"name":"STREET","value":"Carretera Libramiento Sur No. 6"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"Edif. 1"},{"name":"MC_CITY1","value":"TEPOTZOTLÁN"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"54605"},{"name":"CITY1","value":"Tepotzotlán"},{"name":"CITY2","value":"Estado de México"},{"name":"MC_STREET","value":"CARRETERA LIBRAMIENTO SUR"}]]}}
+[2026-04-22T20:58:28.073+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:28.075+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:28.366+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:28.367+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:28.635+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:28.637+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:28.930+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:28.931+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:29.202+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:29.202+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:29.449+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:58:29.449+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:58:29.756+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:29.756+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000324"},{"name":"NAME1","value":"Ulta Beauty Satelite"},{"name":"STREET","value":"Circuito Centro Comercial 2251"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"C116"},{"name":"MC_CITY1","value":"FRACCIONAMIENTO DE CD. SA"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"53100"},{"name":"CITY1","value":"Fraccionamiento de Cd. Satélite"},{"name":"CITY2","value":"NAUCALPAN"},{"name":"MC_STREET","value":"CIRCUITO CENTRO COMERCIAL"}]]}}
+[2026-04-22T20:58:30.000+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:30.001+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000328"}]]}}
+[2026-04-22T20:58:30.242+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:30.242+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:30.454+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:30.455+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:30.682+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:58:30.683+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:58:30.928+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:30.929+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000328"},{"name":"NAME1","value":"ULTA CEDIS"},{"name":"STREET","value":"Carretera Libramiento Sur No. 6"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"Edif. 1"},{"name":"MC_CITY1","value":"TEPOTZOTLÁN"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"54605"},{"name":"CITY1","value":"Tepotzotlán"},{"name":"CITY2","value":"Estado de México"},{"name":"MC_STREET","value":"CARRETERA LIBRAMIENTO SUR"}]]}}
+[2026-04-22T20:58:31.139+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:31.141+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:31.413+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:31.416+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:31.640+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:31.642+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:31.886+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:31.889+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:32.153+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:32.154+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:32.427+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:58:32.429+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:58:32.701+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:32.702+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000324"},{"name":"NAME1","value":"Ulta Beauty Satelite"},{"name":"STREET","value":"Circuito Centro Comercial 2251"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"C116"},{"name":"MC_CITY1","value":"FRACCIONAMIENTO DE CD. SA"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"53100"},{"name":"CITY1","value":"Fraccionamiento de Cd. Satélite"},{"name":"CITY2","value":"NAUCALPAN"},{"name":"MC_STREET","value":"CIRCUITO CENTRO COMERCIAL"}]]}}
+[2026-04-22T20:58:32.952+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:32.954+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000328"}]]}}
+[2026-04-22T20:58:33.247+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:33.248+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:33.510+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:33.511+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:33.795+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:58:33.796+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:58:34.050+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:34.051+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000328"},{"name":"NAME1","value":"ULTA CEDIS"},{"name":"STREET","value":"Carretera Libramiento Sur No. 6"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"Edif. 1"},{"name":"MC_CITY1","value":"TEPOTZOTLÁN"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"54605"},{"name":"CITY1","value":"Tepotzotlán"},{"name":"CITY2","value":"Estado de México"},{"name":"MC_STREET","value":"CARRETERA LIBRAMIENTO SUR"}]]}}
+[2026-04-22T20:58:34.342+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:34.343+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:34.567+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:34.569+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:34.829+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:34.831+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:35.069+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:35.069+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:35.279+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:35.279+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:35.496+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:58:35.497+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:58:35.737+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:35.738+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000324"},{"name":"NAME1","value":"Ulta Beauty Satelite"},{"name":"STREET","value":"Circuito Centro Comercial 2251"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"C116"},{"name":"MC_CITY1","value":"FRACCIONAMIENTO DE CD. SA"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"53100"},{"name":"CITY1","value":"Fraccionamiento de Cd. Satélite"},{"name":"CITY2","value":"NAUCALPAN"},{"name":"MC_STREET","value":"CIRCUITO CENTRO COMERCIAL"}]]}}
+[2026-04-22T20:58:36.008+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:36.009+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000328"}]]}}
+[2026-04-22T20:58:36.251+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:36.254+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:36.479+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:36.481+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:36.728+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:58:36.730+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:58:37.010+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:37.010+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000328"},{"name":"NAME1","value":"ULTA CEDIS"},{"name":"STREET","value":"Carretera Libramiento Sur No. 6"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"Edif. 1"},{"name":"MC_CITY1","value":"TEPOTZOTLÁN"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"54605"},{"name":"CITY1","value":"Tepotzotlán"},{"name":"CITY2","value":"Estado de México"},{"name":"MC_STREET","value":"CARRETERA LIBRAMIENTO SUR"}]]}}
+[2026-04-22T20:58:37.262+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:37.265+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:37.557+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:37.559+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:37.793+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:37.794+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:38.123+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:38.125+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:38.448+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:38.450+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:38.723+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:58:38.724+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:58:38.989+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:38.991+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000324"},{"name":"NAME1","value":"Ulta Beauty Satelite"},{"name":"STREET","value":"Circuito Centro Comercial 2251"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"C116"},{"name":"MC_CITY1","value":"FRACCIONAMIENTO DE CD. SA"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"53100"},{"name":"CITY1","value":"Fraccionamiento de Cd. Satélite"},{"name":"CITY2","value":"NAUCALPAN"},{"name":"MC_STREET","value":"CIRCUITO CENTRO COMERCIAL"}]]}}
+[2026-04-22T20:58:39.278+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:39.281+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000328"}]]}}
+[2026-04-22T20:58:39.546+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:39.547+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:39.833+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:39.834+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:40.084+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:58:40.085+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:58:40.363+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:40.365+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000328"},{"name":"NAME1","value":"ULTA CEDIS"},{"name":"STREET","value":"Carretera Libramiento Sur No. 6"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"Edif. 1"},{"name":"MC_CITY1","value":"TEPOTZOTLÁN"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"54605"},{"name":"CITY1","value":"Tepotzotlán"},{"name":"CITY2","value":"Estado de México"},{"name":"MC_STREET","value":"CARRETERA LIBRAMIENTO SUR"}]]}}
+[2026-04-22T20:58:40.690+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:40.699+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:41.055+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:41.055+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:41.263+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:41.264+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:41.511+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:41.512+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:41.750+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:41.751+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:42.064+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:58:42.065+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:58:42.304+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:42.305+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000324"},{"name":"NAME1","value":"Ulta Beauty Satelite"},{"name":"STREET","value":"Circuito Centro Comercial 2251"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"C116"},{"name":"MC_CITY1","value":"FRACCIONAMIENTO DE CD. SA"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"53100"},{"name":"CITY1","value":"Fraccionamiento de Cd. Satélite"},{"name":"CITY2","value":"NAUCALPAN"},{"name":"MC_STREET","value":"CIRCUITO CENTRO COMERCIAL"}]]}}
+[2026-04-22T20:58:42.585+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:42.587+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000328"}]]}}
+[2026-04-22T20:58:42.882+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:42.885+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:43.159+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:43.160+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:43.425+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:58:43.425+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:58:43.766+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:43.768+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000328"},{"name":"NAME1","value":"ULTA CEDIS"},{"name":"STREET","value":"Carretera Libramiento Sur No. 6"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"Edif. 1"},{"name":"MC_CITY1","value":"TEPOTZOTLÁN"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"54605"},{"name":"CITY1","value":"Tepotzotlán"},{"name":"CITY2","value":"Estado de México"},{"name":"MC_STREET","value":"CARRETERA LIBRAMIENTO SUR"}]]}}
+[2026-04-22T20:58:44.140+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:44.141+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:44.463+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:44.464+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:44.835+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:44.837+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:45.144+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:45.146+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:45.430+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:45.431+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:45.703+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:58:45.705+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:58:46.026+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:46.027+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000324"},{"name":"NAME1","value":"Ulta Beauty Satelite"},{"name":"STREET","value":"Circuito Centro Comercial 2251"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"C116"},{"name":"MC_CITY1","value":"FRACCIONAMIENTO DE CD. SA"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"53100"},{"name":"CITY1","value":"Fraccionamiento de Cd. Satélite"},{"name":"CITY2","value":"NAUCALPAN"},{"name":"MC_STREET","value":"CIRCUITO CENTRO COMERCIAL"}]]}}
+[2026-04-22T20:58:46.338+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:46.339+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000328"}]]}}
+[2026-04-22T20:58:46.574+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:46.576+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:46.872+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:46.874+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:47.240+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:58:47.241+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:58:47.510+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:47.511+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000328"},{"name":"NAME1","value":"ULTA CEDIS"},{"name":"STREET","value":"Carretera Libramiento Sur No. 6"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"Edif. 1"},{"name":"MC_CITY1","value":"TEPOTZOTLÁN"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"54605"},{"name":"CITY1","value":"Tepotzotlán"},{"name":"CITY2","value":"Estado de México"},{"name":"MC_STREET","value":"CARRETERA LIBRAMIENTO SUR"}]]}}
+[2026-04-22T20:58:47.723+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:47.724+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:47.951+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:47.953+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:48.219+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:48.221+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:48.463+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:48.464+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:48.728+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:48.729+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:49.154+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:58:49.155+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:58:49.526+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:49.526+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000324"},{"name":"NAME1","value":"Ulta Beauty Satelite"},{"name":"STREET","value":"Circuito Centro Comercial 2251"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"C116"},{"name":"MC_CITY1","value":"FRACCIONAMIENTO DE CD. SA"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"53100"},{"name":"CITY1","value":"Fraccionamiento de Cd. Satélite"},{"name":"CITY2","value":"NAUCALPAN"},{"name":"MC_STREET","value":"CIRCUITO CENTRO COMERCIAL"}]]}}
+[2026-04-22T20:58:49.792+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:49.794+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000328"}]]}}
+[2026-04-22T20:58:50.100+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:50.101+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:50.351+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:50.352+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:50.668+0000] {logging_mixin.py:188} INFO - T001 STATUS: 200
+[2026-04-22T20:58:50.669+0000] {logging_mixin.py:188} INFO - T001 RESPONSE: {"data":{"sapQuery":[[{"name":"BUTXT","value":"Ulta Beauty SAPI de CV"}]]}}
+[2026-04-22T20:58:50.923+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:50.924+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000328"},{"name":"NAME1","value":"ULTA CEDIS"},{"name":"STREET","value":"Carretera Libramiento Sur No. 6"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"Edif. 1"},{"name":"MC_CITY1","value":"TEPOTZOTLÁN"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"54605"},{"name":"CITY1","value":"Tepotzotlán"},{"name":"CITY2","value":"Estado de México"},{"name":"MC_STREET","value":"CARRETERA LIBRAMIENTO SUR"}]]}}
+[2026-04-22T20:58:51.162+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:51.162+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:51.459+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:51.461+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:51.724+0000] {logging_mixin.py:188} INFO - T001W STATUS: 200
+[2026-04-22T20:58:51.725+0000] {logging_mixin.py:188} INFO - T001W RESPONSE: {"data":{"sapQuery":[[{"name":"EKORG","value":"M033"},{"name":"ADRNR","value":"0000000324"}]]}}
+[2026-04-22T20:58:51.950+0000] {logging_mixin.py:188} INFO - T024E STATUS: 200
+[2026-04-22T20:58:51.951+0000] {logging_mixin.py:188} INFO - T024E RESPONSE: {"data":{"sapQuery":[[{"name":"BUKRS","value":"M033"}]]}}
+[2026-04-22T20:58:52.178+0000] {logging_mixin.py:188} INFO - T001Z STATUS: 200
+[2026-04-22T20:58:52.179+0000] {logging_mixin.py:188} INFO - T001Z RESPONSE: {"data":{"sapQuery":[[{"name":"PAVAL","value":"X"},{"name":"PARTY","value":"CFDINA"}],[{"name":"PAVAL","value":"601"},{"name":"PARTY","value":"CFDITR"}],[{"name":"PAVAL","value":"UBE240126GIA"},{"name":"PARTY","value":"MX_RFC"}]]}}
+[2026-04-22T20:58:52.410+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER STATUS: 200
+[2026-04-22T20:58:52.411+0000] {logging_mixin.py:188} INFO - A_BUSINESSPARTNER RESPONSE: {"data":{"sapQuery":[[{"name":"BUSINESSPARTNERNAME","value":"Ulta Beauty Satelite"}]]}}
+[2026-04-22T20:58:52.667+0000] {logging_mixin.py:188} INFO - ADRC STATUS: 200
+[2026-04-22T20:58:52.669+0000] {logging_mixin.py:188} INFO - ADRC RESPONSE: {"data":{"sapQuery":[[{"name":"ADDRNUMBER","value":"0000000324"},{"name":"NAME1","value":"Ulta Beauty Satelite"},{"name":"STREET","value":"Circuito Centro Comercial 2251"},{"name":"STREETCODE","value":""},{"name":"HOUSE_NUM1","value":"C116"},{"name":"MC_CITY1","value":"FRACCIONAMIENTO DE CD. SA"},{"name":"COUNTRY","value":"MX"},{"name":"REGION","value":"MEX"},{"name":"POST_CODE1","value":"53100"},{"name":"CITY1","value":"Fraccionamiento de Cd. Satélite"},{"name":"CITY2","value":"NAUCALPAN"},{"name":"MC_STREET","value":"CIRCUITO CENTRO COMERCIAL"}]]}}
+[2026-04-22T20:58:52.724+0000] {logging_mixin.py:188} INFO - XML generado en: /opt/airflow/data/output/output.xml
+[2026-04-22T20:58:52.726+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-22T20:58:52.727+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-22T20:58:52.778+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=carta_porte_merch_v1, task_id=process_file, run_id=manual__2026-04-22T20:58:13.034574+00:00, execution_date=20260422T205813, start_date=20260422T205815, end_date=20260422T205852
+[2026-04-22T20:58:52.857+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-04-22T20:58:52.885+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

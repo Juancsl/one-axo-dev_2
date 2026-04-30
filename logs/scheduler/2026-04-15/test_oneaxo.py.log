@@ -1,0 +1,1281 @@
+[2026-04-15T00:00:16.047+0000] {processor.py:161} INFO - Started process (PID=16324) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:00:16.049+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:00:16.052+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:00:16.051+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:00:16.082+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:00:16.145+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:00:16.145+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:00:16.176+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:00:16.175+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:00:16.227+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.191 seconds
+[2026-04-15T00:00:46.927+0000] {processor.py:161} INFO - Started process (PID=16376) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:00:46.929+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:00:46.931+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:00:46.931+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:00:46.960+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:00:47.028+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:00:47.028+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:00:47.059+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:00:47.059+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:00:47.133+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.214 seconds
+[2026-04-15T00:01:17.680+0000] {processor.py:161} INFO - Started process (PID=16424) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:01:17.682+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:01:17.685+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:01:17.684+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:01:17.713+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:01:17.777+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:01:17.777+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:01:17.814+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:01:17.814+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:01:17.872+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.202 seconds
+[2026-04-15T00:01:48.221+0000] {processor.py:161} INFO - Started process (PID=16471) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:01:48.222+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:01:48.225+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:01:48.224+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:01:48.254+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:01:48.323+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:01:48.323+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:01:48.355+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:01:48.355+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:01:48.421+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.208 seconds
+[2026-04-15T00:02:18.798+0000] {processor.py:161} INFO - Started process (PID=16521) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:02:18.800+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:02:18.803+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:02:18.802+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:02:18.834+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:02:18.906+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:02:18.905+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:02:18.940+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:02:18.940+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:02:19.021+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.231 seconds
+[2026-04-15T00:02:49.232+0000] {processor.py:161} INFO - Started process (PID=16571) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:02:49.233+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:02:49.236+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:02:49.236+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:02:49.267+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:02:49.334+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:02:49.333+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:02:49.366+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:02:49.365+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:02:49.424+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.201 seconds
+[2026-04-15T00:03:19.898+0000] {processor.py:161} INFO - Started process (PID=16621) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:03:19.900+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:03:19.902+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:03:19.902+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:03:19.929+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:03:19.997+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:03:19.997+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:03:20.027+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:03:20.027+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:03:20.095+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.205 seconds
+[2026-04-15T00:03:50.862+0000] {processor.py:161} INFO - Started process (PID=16671) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:03:50.864+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:03:50.866+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:03:50.866+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:03:50.896+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:03:50.963+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:03:50.963+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:03:50.995+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:03:50.995+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:03:51.075+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.221 seconds
+[2026-04-15T00:04:21.769+0000] {processor.py:161} INFO - Started process (PID=16721) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:04:21.771+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:04:21.773+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:04:21.773+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:04:21.803+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:04:21.864+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:04:21.864+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:04:21.896+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:04:21.895+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:04:21.955+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.194 seconds
+[2026-04-15T00:04:52.525+0000] {processor.py:161} INFO - Started process (PID=16771) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:04:52.526+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:04:52.529+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:04:52.529+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:04:52.561+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:04:52.625+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:04:52.625+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:04:52.659+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:04:52.658+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:04:52.729+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.213 seconds
+[2026-04-15T00:05:23.452+0000] {processor.py:161} INFO - Started process (PID=16821) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:05:23.454+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:05:23.457+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:05:23.456+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:05:23.491+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:05:23.561+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:05:23.561+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:05:23.594+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:05:23.593+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:05:23.656+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.213 seconds
+[2026-04-15T00:05:53.767+0000] {processor.py:161} INFO - Started process (PID=16871) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:05:53.769+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:05:53.771+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:05:53.771+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:05:53.801+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:05:53.867+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:05:53.867+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:05:53.898+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:05:53.898+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:05:53.961+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.202 seconds
+[2026-04-15T00:06:24.641+0000] {processor.py:161} INFO - Started process (PID=16921) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:06:24.642+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:06:24.645+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:06:24.645+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:06:24.678+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:06:24.747+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:06:24.747+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:06:24.786+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:06:24.785+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:06:24.847+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.216 seconds
+[2026-04-15T00:06:55.087+0000] {processor.py:161} INFO - Started process (PID=16971) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:06:55.088+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:06:55.091+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:06:55.091+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:06:55.122+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:06:55.196+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:06:55.195+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:06:55.231+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:06:55.230+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:06:55.310+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.233 seconds
+[2026-04-15T00:07:25.971+0000] {processor.py:161} INFO - Started process (PID=17021) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:07:25.973+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:07:25.976+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:07:25.976+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:07:26.007+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:07:26.246+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:07:26.246+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:07:26.279+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:07:26.279+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:07:26.344+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.384 seconds
+[2026-04-15T00:07:56.584+0000] {processor.py:161} INFO - Started process (PID=17071) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:07:56.585+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:07:56.588+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:07:56.588+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:07:56.616+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:07:56.684+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:07:56.684+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:07:56.717+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:07:56.717+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:07:56.790+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.214 seconds
+[2026-04-15T00:08:27.153+0000] {processor.py:161} INFO - Started process (PID=17121) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:08:27.154+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:08:27.157+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:08:27.157+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:08:27.189+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:08:27.256+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:08:27.256+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:08:27.286+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:08:27.286+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:08:27.345+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.203 seconds
+[2026-04-15T00:08:57.712+0000] {processor.py:161} INFO - Started process (PID=17171) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:08:57.713+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:08:57.716+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:08:57.715+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:08:57.748+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:08:57.816+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:08:57.815+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:08:57.848+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:08:57.848+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:08:57.909+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.206 seconds
+[2026-04-15T00:09:28.371+0000] {processor.py:161} INFO - Started process (PID=17221) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:09:28.373+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:09:28.375+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:09:28.375+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:09:28.406+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:09:28.475+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:09:28.475+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:09:28.505+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:09:28.504+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:09:28.568+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.205 seconds
+[2026-04-15T00:09:58.931+0000] {processor.py:161} INFO - Started process (PID=17271) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:09:58.932+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:09:58.935+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:09:58.935+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:09:58.961+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:09:59.030+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:09:59.030+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:09:59.061+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:09:59.061+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:09:59.125+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.203 seconds
+[2026-04-15T00:10:29.409+0000] {processor.py:161} INFO - Started process (PID=17321) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:10:29.410+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:10:29.413+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:10:29.412+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:10:29.442+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:10:29.508+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:10:29.508+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:10:29.540+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:10:29.540+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:10:29.608+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.208 seconds
+[2026-04-15T00:11:00.067+0000] {processor.py:161} INFO - Started process (PID=17371) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:11:00.068+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:11:00.071+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:11:00.070+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:11:00.101+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:11:00.168+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:11:00.168+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:11:00.201+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:11:00.200+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:11:00.258+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.199 seconds
+[2026-04-15T00:11:30.618+0000] {processor.py:161} INFO - Started process (PID=17421) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:11:30.620+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:11:30.622+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:11:30.622+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:11:30.652+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:11:30.718+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:11:30.718+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:11:30.754+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:11:30.754+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:11:30.818+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.208 seconds
+[2026-04-15T00:12:01.107+0000] {processor.py:161} INFO - Started process (PID=17471) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:12:01.109+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:12:01.112+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:12:01.112+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:12:01.139+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:12:01.206+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:12:01.205+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:12:01.238+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:12:01.238+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:12:01.299+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.200 seconds
+[2026-04-15T00:12:31.718+0000] {processor.py:161} INFO - Started process (PID=17521) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:12:31.719+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:12:31.722+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:12:31.721+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:12:31.755+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:12:31.823+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:12:31.822+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:12:31.857+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:12:31.857+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:12:31.916+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.207 seconds
+[2026-04-15T00:13:02.158+0000] {processor.py:161} INFO - Started process (PID=17571) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:13:02.159+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:13:02.162+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:13:02.161+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:13:02.189+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:13:02.255+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:13:02.255+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:13:02.284+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:13:02.283+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:13:02.347+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.200 seconds
+[2026-04-15T00:13:32.850+0000] {processor.py:161} INFO - Started process (PID=17621) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:13:32.852+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:13:32.855+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:13:32.854+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:13:32.883+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:13:32.951+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:13:32.951+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:13:32.986+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:13:32.985+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:13:33.039+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.197 seconds
+[2026-04-15T00:14:03.315+0000] {processor.py:161} INFO - Started process (PID=17671) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:14:03.316+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:14:03.319+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:14:03.318+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:14:03.348+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:14:03.414+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:14:03.414+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:14:03.445+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:14:03.444+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:14:03.508+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.202 seconds
+[2026-04-15T00:14:33.814+0000] {processor.py:161} INFO - Started process (PID=17721) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:14:33.816+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:14:33.818+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:14:33.818+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:14:33.850+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:14:33.921+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:14:33.921+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:14:33.954+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:14:33.953+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:14:34.041+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.236 seconds
+[2026-04-15T00:15:04.423+0000] {processor.py:161} INFO - Started process (PID=17769) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:15:04.424+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:15:04.427+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:15:04.426+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:15:04.453+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:15:04.516+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:15:04.516+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:15:04.549+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:15:04.548+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:15:04.599+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.186 seconds
+[2026-04-15T00:15:34.822+0000] {processor.py:161} INFO - Started process (PID=17819) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:15:34.824+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:15:34.827+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:15:34.827+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:15:34.858+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:15:34.921+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:15:34.921+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:15:34.958+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:15:34.958+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:15:35.009+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.198 seconds
+[2026-04-15T00:16:05.302+0000] {processor.py:161} INFO - Started process (PID=17869) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:16:05.303+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:16:05.306+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:16:05.306+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:16:05.335+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:16:05.404+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:16:05.404+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:16:05.436+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:16:05.436+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:16:05.490+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.196 seconds
+[2026-04-15T00:16:35.946+0000] {processor.py:161} INFO - Started process (PID=17921) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:16:35.948+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:16:35.951+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:16:35.950+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:16:35.980+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:16:36.045+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:16:36.044+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:16:36.078+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:16:36.078+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:16:36.144+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.205 seconds
+[2026-04-15T00:17:06.506+0000] {processor.py:161} INFO - Started process (PID=17971) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:17:06.508+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:17:06.511+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:17:06.510+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:17:06.539+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:17:06.605+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:17:06.604+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:17:06.635+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:17:06.635+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:17:06.706+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.208 seconds
+[2026-04-15T00:17:37.017+0000] {processor.py:161} INFO - Started process (PID=18021) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:17:37.018+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:17:37.021+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:17:37.020+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:17:37.050+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:17:37.115+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:17:37.115+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:17:37.145+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:17:37.145+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:17:37.207+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.198 seconds
+[2026-04-15T00:18:07.392+0000] {processor.py:161} INFO - Started process (PID=18069) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:18:07.393+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:18:07.396+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:18:07.396+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:18:07.424+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:18:07.501+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:18:07.501+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:18:07.539+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:18:07.539+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:18:07.593+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.212 seconds
+[2026-04-15T00:18:37.938+0000] {processor.py:161} INFO - Started process (PID=18119) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:18:37.939+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:18:37.942+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:18:37.941+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:18:37.974+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:18:38.044+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:18:38.044+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:18:38.083+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:18:38.083+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:18:38.138+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.210 seconds
+[2026-04-15T00:19:08.447+0000] {processor.py:161} INFO - Started process (PID=18169) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:19:08.448+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:19:08.451+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:19:08.451+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:19:08.486+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:19:08.548+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:19:08.547+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:19:08.581+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:19:08.580+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:19:08.633+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.197 seconds
+[2026-04-15T00:19:39.068+0000] {processor.py:161} INFO - Started process (PID=18219) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:19:39.070+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:19:39.072+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:19:39.072+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:19:39.099+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:19:39.161+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:19:39.161+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:19:39.192+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:19:39.192+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:19:39.246+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.186 seconds
+[2026-04-15T00:20:09.624+0000] {processor.py:161} INFO - Started process (PID=18269) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:20:09.626+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:20:09.628+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:20:09.628+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:20:09.655+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:20:09.716+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:20:09.716+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:20:09.749+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:20:09.749+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:20:09.802+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.187 seconds
+[2026-04-15T00:20:40.247+0000] {processor.py:161} INFO - Started process (PID=18319) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:20:40.248+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:20:40.251+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:20:40.250+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:20:40.281+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:20:40.349+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:20:40.348+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:20:40.381+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:20:40.381+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:20:40.435+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.198 seconds
+[2026-04-15T00:21:10.788+0000] {processor.py:161} INFO - Started process (PID=18369) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:21:10.789+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:21:10.792+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:21:10.791+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:21:10.817+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:21:10.878+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:21:10.878+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:21:10.910+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:21:10.910+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:21:10.957+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.178 seconds
+[2026-04-15T00:21:41.266+0000] {processor.py:161} INFO - Started process (PID=18419) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:21:41.267+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:21:41.270+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:21:41.270+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:21:41.297+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:21:41.367+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:21:41.366+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:21:41.426+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:21:41.425+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:21:41.498+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.242 seconds
+[2026-04-15T00:22:11.812+0000] {processor.py:161} INFO - Started process (PID=18469) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:22:11.813+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:22:11.816+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:22:11.815+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:22:11.845+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:22:11.913+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:22:11.912+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:22:11.949+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:22:11.949+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:22:11.999+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.198 seconds
+[2026-04-15T00:22:42.439+0000] {processor.py:161} INFO - Started process (PID=18519) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:22:42.441+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:22:42.444+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:22:42.443+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:22:42.471+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:22:42.534+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:22:42.533+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:22:42.564+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:22:42.564+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:22:42.625+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.197 seconds
+[2026-04-15T00:23:12.971+0000] {processor.py:161} INFO - Started process (PID=18569) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:23:12.972+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:23:12.975+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:23:12.974+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:23:13.002+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:23:13.068+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:23:13.068+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:23:13.100+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:23:13.100+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:23:13.152+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.191 seconds
+[2026-04-15T00:23:43.503+0000] {processor.py:161} INFO - Started process (PID=18619) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:23:43.504+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:23:43.507+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:23:43.507+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:23:43.545+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:23:43.614+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:23:43.613+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:23:43.666+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:23:43.666+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:23:43.718+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.224 seconds
+[2026-04-15T00:24:14.045+0000] {processor.py:161} INFO - Started process (PID=18669) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:24:14.047+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:24:14.050+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:24:14.050+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:24:14.077+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:24:14.138+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:24:14.138+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:24:14.169+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:24:14.169+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:24:14.220+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.187 seconds
+[2026-04-15T00:24:44.663+0000] {processor.py:161} INFO - Started process (PID=18719) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:24:44.665+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:24:44.668+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:24:44.667+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:24:44.698+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:24:44.761+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:24:44.761+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:24:44.796+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:24:44.796+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:24:44.851+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.196 seconds
+[2026-04-15T00:25:15.486+0000] {processor.py:161} INFO - Started process (PID=18771) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:25:15.487+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:25:15.490+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:25:15.489+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:25:15.514+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:25:15.583+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:25:15.583+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:25:15.615+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:25:15.615+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:25:15.670+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.192 seconds
+[2026-04-15T00:25:46.019+0000] {processor.py:161} INFO - Started process (PID=18821) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:25:46.020+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:25:46.023+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:25:46.023+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:25:46.054+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:25:46.122+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:25:46.121+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:25:46.154+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:25:46.154+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:25:46.222+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.214 seconds
+[2026-04-15T00:26:16.498+0000] {processor.py:161} INFO - Started process (PID=18871) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:26:16.499+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:26:16.502+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:26:16.502+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:26:16.534+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:26:16.603+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:26:16.603+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:26:16.634+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:26:16.634+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:26:16.695+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.207 seconds
+[2026-04-15T00:26:46.848+0000] {processor.py:161} INFO - Started process (PID=18919) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:26:46.850+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:26:46.852+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:26:46.852+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:26:46.878+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:26:46.940+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:26:46.940+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:26:46.971+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:26:46.971+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:26:47.016+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.176 seconds
+[2026-04-15T00:27:17.519+0000] {processor.py:161} INFO - Started process (PID=18971) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:27:17.521+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:27:17.523+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:27:17.523+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:27:17.550+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:27:17.617+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:27:17.617+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:27:17.648+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:27:17.647+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:27:17.709+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.198 seconds
+[2026-04-15T00:27:47.866+0000] {processor.py:161} INFO - Started process (PID=19019) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:27:47.869+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:27:47.872+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:27:47.871+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:27:47.902+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:27:47.968+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:27:47.967+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:27:48.003+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:27:48.003+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:27:48.058+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.202 seconds
+[2026-04-15T00:28:18.409+0000] {processor.py:161} INFO - Started process (PID=19069) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:28:18.410+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:28:18.413+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:28:18.413+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:28:18.442+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:28:18.513+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:28:18.513+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:28:18.544+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:28:18.543+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:28:18.599+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.198 seconds
+[2026-04-15T00:28:49.211+0000] {processor.py:161} INFO - Started process (PID=19119) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:28:49.212+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:28:49.215+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:28:49.214+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:28:49.246+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:28:49.310+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:28:49.310+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:28:49.340+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:28:49.340+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:28:49.395+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.193 seconds
+[2026-04-15T00:29:20.369+0000] {processor.py:161} INFO - Started process (PID=19169) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:29:20.370+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:29:20.373+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:29:20.373+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:29:20.407+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:29:20.476+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:29:20.476+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:29:20.508+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:29:20.508+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:29:20.562+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.206 seconds
+[2026-04-15T00:29:51.185+0000] {processor.py:161} INFO - Started process (PID=19219) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:29:51.187+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:29:51.190+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:29:51.189+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:29:51.222+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:29:51.287+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:29:51.287+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:29:51.318+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:29:51.318+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:29:51.376+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.199 seconds
+[2026-04-15T00:30:21.984+0000] {processor.py:161} INFO - Started process (PID=19269) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:30:21.985+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:30:21.988+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:30:21.988+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:30:22.016+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:30:22.079+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:30:22.079+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:30:22.116+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:30:22.115+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:30:22.169+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.193 seconds
+[2026-04-15T00:30:53.325+0000] {processor.py:161} INFO - Started process (PID=19319) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:30:53.327+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:30:53.330+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:30:53.329+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:30:53.358+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:30:53.417+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:30:53.417+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:30:53.447+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:30:53.447+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:30:53.501+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.184 seconds
+[2026-04-15T00:31:24.102+0000] {processor.py:161} INFO - Started process (PID=19371) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:31:24.104+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:31:24.106+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:31:24.106+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:31:24.137+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:31:24.204+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:31:24.203+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:31:24.235+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:31:24.234+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:31:24.294+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.200 seconds
+[2026-04-15T00:31:54.922+0000] {processor.py:161} INFO - Started process (PID=19421) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:31:54.923+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:31:54.926+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:31:54.925+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:31:54.955+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:31:55.029+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:31:55.029+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:31:55.060+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:31:55.060+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:31:55.124+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.210 seconds
+[2026-04-15T00:32:25.601+0000] {processor.py:161} INFO - Started process (PID=19469) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:32:25.603+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:32:25.605+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:32:25.604+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:32:25.630+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:32:25.683+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:32:25.683+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:32:25.712+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:32:25.712+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:32:25.771+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.180 seconds
+[2026-04-15T00:32:56.351+0000] {processor.py:161} INFO - Started process (PID=19519) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:32:56.353+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:32:56.356+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:32:56.355+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:32:56.383+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:32:56.450+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:32:56.449+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:32:56.483+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:32:56.483+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:32:56.543+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.200 seconds
+[2026-04-15T00:33:27.134+0000] {processor.py:161} INFO - Started process (PID=19569) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:33:27.136+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T00:33:27.139+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:33:27.139+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:33:27.172+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T00:33:27.235+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:33:27.234+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T00:33:27.265+0000] {logging_mixin.py:188} INFO - [2026-04-15T00:33:27.265+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T00:33:27.319+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.196 seconds
+[2026-04-15T03:33:56.438+0000] {processor.py:161} INFO - Started process (PID=19624) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T03:33:56.444+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T03:33:56.454+0000] {logging_mixin.py:188} INFO - [2026-04-15T03:33:56.453+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T03:33:56.595+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T03:33:56.806+0000] {logging_mixin.py:188} INFO - [2026-04-15T03:33:56.805+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T03:33:56.962+0000] {logging_mixin.py:188} INFO - [2026-04-15T03:33:56.962+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T03:33:57.097+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.684 seconds
+[2026-04-15T14:58:37.468+0000] {processor.py:161} INFO - Started process (PID=19674) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T14:58:37.470+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T14:58:37.477+0000] {logging_mixin.py:188} INFO - [2026-04-15T14:58:37.476+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T14:58:38.109+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T14:58:38.300+0000] {logging_mixin.py:188} INFO - [2026-04-15T14:58:38.300+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T14:58:38.422+0000] {logging_mixin.py:188} INFO - [2026-04-15T14:58:38.421+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T14:58:38.542+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 1.110 seconds
+[2026-04-15T14:59:09.437+0000] {processor.py:161} INFO - Started process (PID=19726) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T14:59:09.440+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T14:59:09.445+0000] {logging_mixin.py:188} INFO - [2026-04-15T14:59:09.445+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T14:59:09.481+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T14:59:09.591+0000] {logging_mixin.py:188} INFO - [2026-04-15T14:59:09.590+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T14:59:09.654+0000] {logging_mixin.py:188} INFO - [2026-04-15T14:59:09.654+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T14:59:09.750+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.329 seconds
+[2026-04-15T14:59:39.963+0000] {processor.py:161} INFO - Started process (PID=19776) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T14:59:39.965+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T14:59:39.969+0000] {logging_mixin.py:188} INFO - [2026-04-15T14:59:39.969+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T14:59:40.009+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T14:59:40.098+0000] {logging_mixin.py:188} INFO - [2026-04-15T14:59:40.098+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T14:59:40.146+0000] {logging_mixin.py:188} INFO - [2026-04-15T14:59:40.145+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T14:59:40.227+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.276 seconds
+[2026-04-15T15:00:11.257+0000] {processor.py:161} INFO - Started process (PID=19826) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:00:11.259+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:00:11.267+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:00:11.264+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:00:11.310+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:00:11.408+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:00:11.407+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:00:11.456+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:00:11.455+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:00:11.526+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.287 seconds
+[2026-04-15T15:00:42.463+0000] {processor.py:161} INFO - Started process (PID=19876) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:00:42.465+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:00:42.470+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:00:42.469+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:00:42.510+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:00:42.598+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:00:42.597+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:00:42.639+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:00:42.639+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:00:42.806+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.361 seconds
+[2026-04-15T15:01:12.934+0000] {processor.py:161} INFO - Started process (PID=19926) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:01:12.936+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:01:12.938+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:01:12.938+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:01:12.970+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:01:13.038+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:01:13.037+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:01:13.069+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:01:13.069+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:01:13.134+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.208 seconds
+[2026-04-15T15:01:43.416+0000] {processor.py:161} INFO - Started process (PID=19976) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:01:43.418+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:01:43.420+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:01:43.420+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:01:43.451+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:01:43.527+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:01:43.527+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:01:43.568+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:01:43.568+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:01:43.630+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.223 seconds
+[2026-04-15T15:02:13.833+0000] {processor.py:161} INFO - Started process (PID=20024) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:02:13.835+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:02:13.838+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:02:13.837+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:02:13.870+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:02:13.942+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:02:13.941+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:02:13.974+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:02:13.974+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:02:14.024+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.200 seconds
+[2026-04-15T15:02:44.490+0000] {processor.py:161} INFO - Started process (PID=20074) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:02:44.492+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:02:44.495+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:02:44.494+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:02:44.530+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:02:44.610+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:02:44.610+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:02:44.649+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:02:44.649+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:02:44.708+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.228 seconds
+[2026-04-15T15:03:15.414+0000] {processor.py:161} INFO - Started process (PID=20124) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:03:15.416+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:03:15.419+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:03:15.418+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:03:15.448+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:03:15.518+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:03:15.517+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:03:15.555+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:03:15.554+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:03:15.611+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.208 seconds
+[2026-04-15T15:03:46.030+0000] {processor.py:161} INFO - Started process (PID=20174) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:03:46.031+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:03:46.034+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:03:46.034+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:03:46.061+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:03:46.130+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:03:46.130+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:03:46.167+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:03:46.166+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:03:46.222+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.200 seconds
+[2026-04-15T15:04:16.752+0000] {processor.py:161} INFO - Started process (PID=20224) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:04:16.757+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:04:16.760+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:04:16.759+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:04:16.793+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:04:16.851+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:04:16.851+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:04:16.882+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:04:16.882+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:04:16.930+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.186 seconds
+[2026-04-15T15:04:47.404+0000] {processor.py:161} INFO - Started process (PID=20274) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:04:47.405+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:04:47.408+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:04:47.408+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:04:47.435+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:04:47.499+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:04:47.498+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:04:47.531+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:04:47.531+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:04:47.595+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.201 seconds
+[2026-04-15T15:05:18.215+0000] {processor.py:161} INFO - Started process (PID=20324) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:05:18.216+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:05:18.219+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:05:18.219+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:05:18.251+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:05:18.325+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:05:18.325+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:05:18.359+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:05:18.359+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:05:18.427+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.222 seconds
+[2026-04-15T15:05:48.944+0000] {processor.py:161} INFO - Started process (PID=20374) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:05:48.945+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:05:48.948+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:05:48.948+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:05:48.977+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:05:49.044+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:05:49.044+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:05:49.078+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:05:49.078+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:05:49.147+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.212 seconds
+[2026-04-15T15:06:19.689+0000] {processor.py:161} INFO - Started process (PID=20424) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:06:19.690+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:06:19.693+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:06:19.692+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:06:19.727+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:06:19.794+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:06:19.794+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:06:19.826+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:06:19.826+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:06:19.883+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.203 seconds
+[2026-04-15T15:06:50.473+0000] {processor.py:161} INFO - Started process (PID=20474) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:06:50.475+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:06:50.477+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:06:50.477+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:06:50.504+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:06:50.562+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:06:50.561+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:06:50.593+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:06:50.593+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:06:50.669+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.205 seconds
+[2026-04-15T15:07:21.282+0000] {processor.py:161} INFO - Started process (PID=20524) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:07:21.283+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:07:21.287+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:07:21.286+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:07:21.315+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:07:21.381+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:07:21.381+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:07:21.419+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:07:21.419+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:07:21.483+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.209 seconds
+[2026-04-15T15:07:51.826+0000] {processor.py:161} INFO - Started process (PID=20571) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:07:51.830+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:07:51.835+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:07:51.835+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:07:51.871+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:07:51.946+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:07:51.945+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:07:51.989+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:07:51.989+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:07:52.046+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.230 seconds
+[2026-04-15T15:08:22.878+0000] {processor.py:161} INFO - Started process (PID=20624) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:08:22.880+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:08:22.883+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:08:22.882+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:08:22.912+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:08:22.980+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:08:22.980+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:08:23.015+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:08:23.015+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:08:23.077+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.209 seconds
+[2026-04-15T15:08:53.638+0000] {processor.py:161} INFO - Started process (PID=20674) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:08:53.639+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:08:53.642+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:08:53.641+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:08:53.666+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:08:53.724+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:08:53.724+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:08:53.756+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:08:53.756+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:08:53.814+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.184 seconds
+[2026-04-15T15:09:24.218+0000] {processor.py:161} INFO - Started process (PID=20724) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:09:24.219+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:09:24.222+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:09:24.221+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:09:24.251+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:09:24.315+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:09:24.314+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:09:24.348+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:09:24.348+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:09:24.428+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.217 seconds
+[2026-04-15T15:09:54.978+0000] {processor.py:161} INFO - Started process (PID=20774) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:09:54.980+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:09:54.982+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:09:54.982+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:09:55.010+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:09:55.070+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:09:55.069+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:09:55.102+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:09:55.102+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:09:55.162+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.191 seconds
+[2026-04-15T15:10:25.702+0000] {processor.py:161} INFO - Started process (PID=20824) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:10:25.704+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:10:25.706+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:10:25.706+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:10:25.733+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:10:25.800+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:10:25.800+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:10:25.834+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:10:25.834+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:10:25.895+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.200 seconds
+[2026-04-15T15:10:56.429+0000] {processor.py:161} INFO - Started process (PID=20874) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:10:56.431+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:10:56.434+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:10:56.433+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:10:56.465+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:10:56.539+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:10:56.538+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:10:56.574+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:10:56.574+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:10:56.630+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.211 seconds
+[2026-04-15T15:11:27.138+0000] {processor.py:161} INFO - Started process (PID=20924) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:11:27.140+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:11:27.142+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:11:27.142+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:11:27.168+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:11:27.237+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:11:27.237+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:11:27.274+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:11:27.274+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:11:27.341+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.210 seconds
+[2026-04-15T15:11:58.001+0000] {processor.py:161} INFO - Started process (PID=20974) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:11:58.002+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:11:58.005+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:11:58.005+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:11:58.034+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:11:58.096+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:11:58.095+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:11:58.126+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:11:58.126+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:11:58.189+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.196 seconds
+[2026-04-15T15:12:28.635+0000] {processor.py:161} INFO - Started process (PID=21024) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:12:28.636+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:12:28.639+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:12:28.639+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:12:28.665+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:12:28.732+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:12:28.732+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:12:28.762+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:12:28.762+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:12:28.829+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.201 seconds
+[2026-04-15T15:12:59.343+0000] {processor.py:161} INFO - Started process (PID=21074) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:12:59.344+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:12:59.347+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:12:59.347+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:12:59.380+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:12:59.455+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:12:59.455+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:12:59.491+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:12:59.491+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:12:59.554+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.219 seconds
+[2026-04-15T15:13:30.410+0000] {processor.py:161} INFO - Started process (PID=21124) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:13:30.413+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:13:30.416+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:13:30.416+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:13:30.451+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:13:30.530+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:13:30.530+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:13:30.578+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:13:30.578+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:13:30.641+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.247 seconds
+[2026-04-15T15:14:01.619+0000] {processor.py:161} INFO - Started process (PID=21174) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:14:01.622+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:14:01.631+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:14:01.630+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:14:01.695+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:14:01.832+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:14:01.831+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:14:01.904+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:14:01.903+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:14:02.009+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.411 seconds
+[2026-04-15T15:14:33.069+0000] {processor.py:161} INFO - Started process (PID=21224) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:14:33.071+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:14:33.074+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:14:33.074+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:14:33.108+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:14:33.195+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:14:33.195+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:14:33.245+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:14:33.244+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:14:33.329+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.271 seconds
+[2026-04-15T15:15:03.828+0000] {processor.py:161} INFO - Started process (PID=21274) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:15:03.829+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:15:03.832+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:15:03.831+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:15:03.860+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:15:03.922+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:15:03.922+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:15:03.957+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:15:03.957+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:15:04.023+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.204 seconds
+[2026-04-15T15:15:34.728+0000] {processor.py:161} INFO - Started process (PID=21324) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:15:34.730+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:15:34.732+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:15:34.732+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:15:34.760+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:15:34.839+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:15:34.839+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:15:34.881+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:15:34.880+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:15:34.955+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.236 seconds
+[2026-04-15T15:16:05.472+0000] {processor.py:161} INFO - Started process (PID=21374) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:16:05.474+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:16:05.478+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:16:05.477+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:16:05.512+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:16:05.606+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:16:05.606+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:16:05.664+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:16:05.663+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:16:05.746+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.286 seconds
+[2026-04-15T15:16:36.252+0000] {processor.py:161} INFO - Started process (PID=21424) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:16:36.253+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:16:36.257+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:16:36.256+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:16:36.292+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:16:36.372+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:16:36.372+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:16:36.420+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:16:36.419+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:16:36.500+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.260 seconds
+[2026-04-15T15:17:06.979+0000] {processor.py:161} INFO - Started process (PID=21474) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:17:06.980+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:17:06.983+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:17:06.983+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:17:07.012+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:17:07.087+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:17:07.086+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:17:07.130+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:17:07.130+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:17:07.204+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.234 seconds
+[2026-04-15T15:17:37.451+0000] {processor.py:161} INFO - Started process (PID=21521) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:17:37.453+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:17:37.456+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:17:37.455+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:17:37.481+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:17:37.551+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:17:37.550+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:17:37.587+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:17:37.587+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:17:37.647+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.206 seconds
+[2026-04-15T15:18:08.376+0000] {processor.py:161} INFO - Started process (PID=21569) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:18:08.378+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:18:08.383+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:18:08.382+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:18:08.431+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:18:08.523+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:18:08.522+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:18:08.576+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:18:08.576+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:18:08.658+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.301 seconds
+[2026-04-15T15:18:39.481+0000] {processor.py:161} INFO - Started process (PID=21619) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:18:39.484+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:18:39.488+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:18:39.487+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:18:39.530+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:18:39.618+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:18:39.617+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:18:39.664+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:18:39.664+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:18:39.742+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.277 seconds
+[2026-04-15T15:19:10.113+0000] {processor.py:161} INFO - Started process (PID=21669) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:19:10.115+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:19:10.121+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:19:10.120+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:19:10.169+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:19:10.269+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:19:10.268+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:19:10.319+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:19:10.318+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:19:10.391+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.293 seconds
+[2026-04-15T15:19:41.174+0000] {processor.py:161} INFO - Started process (PID=21719) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:19:41.177+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:19:41.182+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:19:41.181+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:19:41.225+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:19:41.321+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:19:41.321+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:19:41.370+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:19:41.370+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:19:41.459+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.308 seconds
+[2026-04-15T15:20:12.191+0000] {processor.py:161} INFO - Started process (PID=21769) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:20:12.194+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:20:12.199+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:20:12.198+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:20:12.261+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:20:12.378+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:20:12.377+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:20:12.442+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:20:12.441+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:20:12.547+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.375 seconds
+[2026-04-15T15:20:43.256+0000] {processor.py:161} INFO - Started process (PID=21819) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:20:43.259+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:20:43.264+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:20:43.264+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:20:43.343+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:20:43.482+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:20:43.482+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:20:43.544+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:20:43.544+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:20:43.639+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.409 seconds
+[2026-04-15T15:21:14.075+0000] {processor.py:161} INFO - Started process (PID=21869) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:21:14.078+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:21:14.090+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:21:14.089+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:21:14.166+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:21:14.298+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:21:14.297+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:21:14.361+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:21:14.361+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:21:14.476+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.439 seconds
+[2026-04-15T15:21:44.943+0000] {processor.py:161} INFO - Started process (PID=21921) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:21:44.946+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:21:44.950+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:21:44.949+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:21:44.997+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:21:45.108+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:21:45.108+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:21:45.166+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:21:45.166+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:21:45.264+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.339 seconds
+[2026-04-15T15:22:15.548+0000] {processor.py:161} INFO - Started process (PID=21971) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:22:15.550+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:22:15.553+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:22:15.552+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:22:15.587+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:22:15.670+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:22:15.669+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:22:15.711+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:22:15.710+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:22:15.818+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.282 seconds
+[2026-04-15T15:22:46.282+0000] {processor.py:161} INFO - Started process (PID=22021) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:22:46.285+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:22:46.290+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:22:46.289+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:22:46.347+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:22:46.453+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:22:46.453+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:22:46.509+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:22:46.508+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:22:46.605+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.340 seconds
+[2026-04-15T15:23:17.130+0000] {processor.py:161} INFO - Started process (PID=22071) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:23:17.133+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:23:17.140+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:23:17.138+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:23:17.191+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:23:17.419+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:23:17.419+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:23:17.524+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:23:17.523+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:23:17.776+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.664 seconds
+[2026-04-15T15:23:48.350+0000] {processor.py:161} INFO - Started process (PID=22119) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:23:48.352+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:23:48.367+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:23:48.366+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:23:48.494+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:23:48.744+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:23:48.744+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:23:48.866+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:23:48.861+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:23:49.127+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.811 seconds
+[2026-04-15T15:24:20.278+0000] {processor.py:161} INFO - Started process (PID=22169) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:24:20.281+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:24:20.287+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:24:20.287+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:24:20.439+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:24:20.688+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:24:20.687+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:24:20.840+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:24:20.839+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:24:21.104+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.864 seconds
+[2026-04-15T15:24:51.514+0000] {processor.py:161} INFO - Started process (PID=22214) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:24:51.517+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:24:51.526+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:24:51.525+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:24:51.647+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:24:51.873+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:24:51.872+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:24:52.565+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:24:52.564+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:24:53.100+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 1.625 seconds
+[2026-04-15T15:25:23.700+0000] {processor.py:161} INFO - Started process (PID=22266) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:25:23.702+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:25:23.706+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:25:23.706+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:25:23.738+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:25:23.815+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:25:23.814+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:25:24.063+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:25:24.062+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:25:24.130+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.441 seconds
+[2026-04-15T15:25:54.580+0000] {processor.py:161} INFO - Started process (PID=22316) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:25:54.582+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:25:54.584+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:25:54.584+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:25:54.615+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:25:54.684+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:25:54.683+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:25:54.867+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:25:54.866+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:25:54.930+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.358 seconds
+[2026-04-15T15:26:25.139+0000] {processor.py:161} INFO - Started process (PID=22366) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:26:25.141+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:26:25.143+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:26:25.143+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:26:25.176+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:26:25.243+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:26:25.243+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:26:25.412+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:26:25.412+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:26:25.477+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.346 seconds
+[2026-04-15T15:26:55.854+0000] {processor.py:161} INFO - Started process (PID=22416) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:26:55.856+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:26:55.858+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:26:55.858+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:26:55.883+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:26:55.947+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:26:55.947+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:26:56.124+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:26:56.124+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:26:56.187+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.342 seconds
+[2026-04-15T15:27:26.524+0000] {processor.py:161} INFO - Started process (PID=22466) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:27:26.526+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:27:26.528+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:27:26.528+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:27:26.556+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:27:26.620+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:27:26.620+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:27:26.795+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:27:26.794+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:27:26.853+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.338 seconds
+[2026-04-15T15:27:57.178+0000] {processor.py:161} INFO - Started process (PID=22516) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:27:57.180+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:27:57.182+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:27:57.182+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:27:57.208+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:27:57.276+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:27:57.276+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:27:57.444+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:27:57.443+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:27:57.501+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.332 seconds
+[2026-04-15T15:28:27.795+0000] {processor.py:161} INFO - Started process (PID=22566) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:28:27.797+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:28:27.799+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:28:27.799+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:28:27.830+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:28:27.897+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:28:27.897+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:28:28.075+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:28:28.075+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:28:28.135+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.348 seconds
+[2026-04-15T15:28:58.429+0000] {processor.py:161} INFO - Started process (PID=22616) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:28:58.431+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:28:58.433+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:28:58.433+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:28:58.464+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:28:58.528+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:28:58.528+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:28:58.560+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:28:58.559+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:28:58.619+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.199 seconds
+[2026-04-15T15:29:29.122+0000] {processor.py:161} INFO - Started process (PID=22664) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:29:29.124+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:29:29.128+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:29:29.128+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:29:29.167+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:29:29.258+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:29:29.258+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:29:29.311+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:29:29.311+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:29:29.418+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.309 seconds
+[2026-04-15T15:29:59.738+0000] {processor.py:161} INFO - Started process (PID=22714) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:29:59.740+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:29:59.743+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:29:59.742+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:29:59.773+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:29:59.853+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:29:59.853+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:29:59.898+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:29:59.898+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:29:59.978+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.250 seconds
+[2026-04-15T15:30:30.697+0000] {processor.py:161} INFO - Started process (PID=22764) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:30:30.698+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:30:30.701+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:30:30.700+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:30:30.732+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:30:30.818+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:30:30.818+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:30:30.862+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:30:30.862+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:30:30.934+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.247 seconds
+[2026-04-15T15:31:01.141+0000] {processor.py:161} INFO - Started process (PID=22811) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:31:01.142+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:31:01.145+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:31:01.144+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:31:01.177+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:31:01.242+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:31:01.242+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:31:01.275+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:31:01.275+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:31:01.357+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.224 seconds
+[2026-04-15T15:31:31.990+0000] {processor.py:161} INFO - Started process (PID=22861) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:31:32.002+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:31:32.008+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:31:32.008+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:31:32.153+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:31:32.427+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:31:32.426+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:31:32.557+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:31:32.556+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:31:32.745+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.780 seconds
+[2026-04-15T15:32:03.455+0000] {processor.py:161} INFO - Started process (PID=22911) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:32:03.457+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:32:03.459+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:32:03.459+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:32:03.493+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:32:03.569+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:32:03.569+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:32:03.605+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:32:03.605+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:32:03.677+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.230 seconds
+[2026-04-15T15:32:34.297+0000] {processor.py:161} INFO - Started process (PID=22964) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:32:34.299+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:32:34.302+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:32:34.301+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:32:34.334+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:32:34.422+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:32:34.422+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:32:34.483+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:32:34.483+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:32:34.563+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.275 seconds
+[2026-04-15T15:33:04.879+0000] {processor.py:161} INFO - Started process (PID=23014) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:33:04.881+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:33:04.883+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:33:04.883+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:33:04.915+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:33:05.000+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:33:04.999+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:33:05.046+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:33:05.045+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:33:05.123+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.253 seconds
+[2026-04-15T15:33:35.396+0000] {processor.py:161} INFO - Started process (PID=23064) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:33:35.398+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:33:35.401+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:33:35.400+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:33:35.436+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:33:35.527+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:33:35.526+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:33:35.575+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:33:35.574+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:33:35.658+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.272 seconds
+[2026-04-15T15:34:05.951+0000] {processor.py:161} INFO - Started process (PID=23114) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:34:05.953+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:34:05.957+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:34:05.957+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:34:06.000+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:34:06.109+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:34:06.108+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:34:06.171+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:34:06.171+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:34:06.252+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.314 seconds
+[2026-04-15T15:34:36.442+0000] {processor.py:161} INFO - Started process (PID=23161) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:34:36.444+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:34:36.447+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:34:36.447+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:34:36.482+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:34:36.555+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:34:36.554+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:34:36.592+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:34:36.591+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:34:36.661+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.229 seconds
+[2026-04-15T15:35:07.262+0000] {processor.py:161} INFO - Started process (PID=23214) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:35:07.264+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:35:07.266+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:35:07.266+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:35:07.301+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:35:07.387+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:35:07.387+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:35:07.428+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:35:07.428+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:35:07.497+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.244 seconds
+[2026-04-15T15:35:38.338+0000] {processor.py:161} INFO - Started process (PID=23264) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:35:38.352+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:35:38.359+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:35:38.358+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:35:38.474+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:35:38.631+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:35:38.630+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:35:38.726+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:35:38.726+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:35:38.828+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.527 seconds
+[2026-04-15T15:36:09.338+0000] {processor.py:161} INFO - Started process (PID=23314) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:36:09.340+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:36:09.343+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:36:09.343+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:36:09.386+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:36:09.492+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:36:09.491+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:36:09.550+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:36:09.549+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:36:09.657+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.334 seconds
+[2026-04-15T15:36:39.805+0000] {processor.py:161} INFO - Started process (PID=23361) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:36:39.806+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:36:39.809+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:36:39.809+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:36:39.850+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:36:39.930+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:36:39.930+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:36:39.971+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:36:39.970+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:36:40.046+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.254 seconds
+[2026-04-15T15:37:10.381+0000] {processor.py:161} INFO - Started process (PID=23411) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:37:10.397+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:37:10.402+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:37:10.402+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:37:10.440+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:37:10.513+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:37:10.512+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:37:10.549+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:37:10.549+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:37:10.617+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.245 seconds
+[2026-04-15T15:37:40.804+0000] {processor.py:161} INFO - Started process (PID=23461) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:37:40.806+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:37:40.809+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:37:40.809+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:37:40.848+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:37:40.925+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:37:40.924+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:37:40.969+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:37:40.969+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:37:41.039+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.245 seconds
+[2026-04-15T15:38:11.550+0000] {processor.py:161} INFO - Started process (PID=23511) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:38:11.553+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:38:11.562+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:38:11.561+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:38:11.611+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:38:11.704+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:38:11.704+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:38:11.744+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:38:11.744+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:38:11.872+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.338 seconds
+[2026-04-15T15:38:42.064+0000] {processor.py:161} INFO - Started process (PID=23561) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:38:42.066+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:38:42.069+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:38:42.068+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:38:42.104+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:38:42.181+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:38:42.181+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:38:42.216+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:38:42.215+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:38:42.290+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.238 seconds
+[2026-04-15T15:39:12.713+0000] {processor.py:161} INFO - Started process (PID=23611) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:39:12.715+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:39:12.719+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:39:12.718+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:39:12.756+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:39:12.834+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:39:12.834+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:39:12.875+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:39:12.875+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:39:12.942+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.237 seconds
+[2026-04-15T15:39:43.374+0000] {processor.py:161} INFO - Started process (PID=23661) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:39:43.376+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:39:43.379+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:39:43.379+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:39:43.415+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:39:43.495+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:39:43.495+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:39:43.540+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:39:43.540+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:39:43.610+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.247 seconds
+[2026-04-15T15:40:13.914+0000] {processor.py:161} INFO - Started process (PID=23711) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:40:13.915+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:40:13.918+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:40:13.918+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:40:13.949+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:40:14.021+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:40:14.021+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:40:14.056+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:40:14.055+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:40:14.125+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.221 seconds
+[2026-04-15T15:40:44.296+0000] {processor.py:161} INFO - Started process (PID=23761) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:40:44.297+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:40:44.301+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:40:44.300+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:40:44.333+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:40:44.408+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:40:44.407+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:40:44.446+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:40:44.446+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:40:44.522+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.236 seconds
+[2026-04-15T15:41:15.181+0000] {processor.py:161} INFO - Started process (PID=23811) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:41:15.182+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:41:15.185+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:41:15.184+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:41:15.216+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:41:15.289+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:41:15.289+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:41:15.325+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:41:15.325+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:41:15.392+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.220 seconds
+[2026-04-15T15:41:45.584+0000] {processor.py:161} INFO - Started process (PID=23861) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:41:45.586+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:41:45.590+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:41:45.590+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:41:45.629+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:41:45.709+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:41:45.709+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:41:45.746+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:41:45.746+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:41:45.814+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.245 seconds
+[2026-04-15T15:42:16.067+0000] {processor.py:161} INFO - Started process (PID=23911) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:42:16.068+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:42:16.072+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:42:16.071+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:42:16.109+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:42:16.184+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:42:16.184+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:42:16.219+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:42:16.219+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:42:16.289+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.235 seconds
+[2026-04-15T15:42:46.688+0000] {processor.py:161} INFO - Started process (PID=23961) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:42:46.690+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:42:46.693+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:42:46.692+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:42:46.726+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:42:46.797+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:42:46.797+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:42:46.833+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:42:46.832+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:42:46.892+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.215 seconds
+[2026-04-15T15:43:17.064+0000] {processor.py:161} INFO - Started process (PID=24011) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:43:17.066+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:43:17.069+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:43:17.068+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:43:17.097+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:43:17.167+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:43:17.166+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:43:17.206+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:43:17.205+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:43:17.268+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.212 seconds
+[2026-04-15T15:43:47.584+0000] {processor.py:161} INFO - Started process (PID=24061) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:43:47.586+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:43:47.589+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:43:47.588+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:43:47.624+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:43:47.709+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:43:47.708+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:43:47.745+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:43:47.744+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:43:47.815+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.240 seconds
+[2026-04-15T15:44:18.133+0000] {processor.py:161} INFO - Started process (PID=24111) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:44:18.135+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:44:18.138+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:44:18.137+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:44:18.173+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:44:18.250+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:44:18.250+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:44:18.287+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:44:18.287+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:44:18.361+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.237 seconds
+[2026-04-15T15:44:49.080+0000] {processor.py:161} INFO - Started process (PID=24161) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:44:49.081+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:44:49.084+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:44:49.083+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:44:49.112+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:44:49.170+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:44:49.170+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:44:49.201+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:44:49.200+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:44:49.258+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.187 seconds
+[2026-04-15T15:45:19.752+0000] {processor.py:161} INFO - Started process (PID=24211) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:45:19.754+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:45:19.756+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:45:19.755+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:45:19.788+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:45:19.855+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:45:19.855+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:45:19.884+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:45:19.884+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:45:19.937+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.193 seconds
+[2026-04-15T15:45:50.114+0000] {processor.py:161} INFO - Started process (PID=24261) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:45:50.116+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:45:50.118+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:45:50.118+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:45:50.149+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:45:50.217+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:45:50.217+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:45:50.248+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:45:50.248+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:45:50.314+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.208 seconds
+[2026-04-15T15:46:20.687+0000] {processor.py:161} INFO - Started process (PID=24311) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:46:20.689+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T15:46:20.691+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:46:20.691+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:46:20.726+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T15:46:20.794+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:46:20.794+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T15:46:20.826+0000] {logging_mixin.py:188} INFO - [2026-04-15T15:46:20.825+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T15:46:20.886+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.210 seconds
+[2026-04-15T16:05:16.332+0000] {processor.py:161} INFO - Started process (PID=24369) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:05:16.335+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:05:16.349+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:05:16.348+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:05:16.426+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:05:17.025+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:05:17.025+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:05:17.133+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:05:17.132+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:05:17.497+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 1.190 seconds
+[2026-04-15T16:05:47.722+0000] {processor.py:161} INFO - Started process (PID=24421) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:05:47.723+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:05:47.725+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:05:47.725+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:05:47.757+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:05:47.824+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:05:47.824+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:05:47.856+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:05:47.856+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:05:47.918+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.205 seconds
+[2026-04-15T16:06:18.362+0000] {processor.py:161} INFO - Started process (PID=24471) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:06:18.364+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:06:18.366+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:06:18.366+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:06:18.398+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:06:18.464+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:06:18.464+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:06:18.494+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:06:18.494+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:06:18.560+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.205 seconds
+[2026-04-15T16:06:48.664+0000] {processor.py:161} INFO - Started process (PID=24519) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:06:48.665+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:06:48.668+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:06:48.668+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:06:48.698+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:06:48.764+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:06:48.763+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:06:48.795+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:06:48.795+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:06:48.855+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.200 seconds
+[2026-04-15T16:07:19.625+0000] {processor.py:161} INFO - Started process (PID=24571) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:07:19.627+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:07:19.629+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:07:19.629+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:07:19.660+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:07:19.726+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:07:19.726+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:07:19.757+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:07:19.757+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:07:19.822+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.205 seconds
+[2026-04-15T16:07:50.206+0000] {processor.py:161} INFO - Started process (PID=24621) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:07:50.208+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:07:50.211+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:07:50.210+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:07:50.242+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:07:50.307+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:07:50.307+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:07:50.337+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:07:50.337+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:07:50.399+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.202 seconds
+[2026-04-15T16:08:20.649+0000] {processor.py:161} INFO - Started process (PID=24669) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:08:20.650+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:08:20.653+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:08:20.653+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:08:20.682+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:08:20.744+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:08:20.743+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:08:20.777+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:08:20.777+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:08:20.835+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.194 seconds
+[2026-04-15T16:08:50.970+0000] {processor.py:161} INFO - Started process (PID=24716) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:08:50.971+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:08:50.974+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:08:50.973+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:08:51.003+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:08:51.072+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:08:51.072+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:08:51.102+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:08:51.102+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:08:51.162+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.199 seconds
+[2026-04-15T16:09:21.467+0000] {processor.py:161} INFO - Started process (PID=24764) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:09:21.468+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:09:21.471+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:09:21.470+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:09:21.499+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:09:21.567+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:09:21.567+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:09:21.602+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:09:21.601+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:09:21.658+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.201 seconds
+[2026-04-15T16:09:52.016+0000] {processor.py:161} INFO - Started process (PID=24814) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:09:52.017+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:09:52.019+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:09:52.019+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:09:52.050+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:09:52.115+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:09:52.115+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:09:52.151+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:09:52.151+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:09:52.205+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.197 seconds
+[2026-04-15T16:10:22.783+0000] {processor.py:161} INFO - Started process (PID=24864) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:10:22.784+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:10:22.787+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:10:22.786+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:10:22.815+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:10:22.884+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:10:22.884+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:10:22.918+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:10:22.918+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:10:22.980+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.205 seconds
+[2026-04-15T16:10:53.136+0000] {processor.py:161} INFO - Started process (PID=24914) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:10:53.138+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:10:53.140+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:10:53.140+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:10:53.175+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:10:53.253+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:10:53.253+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:10:53.289+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:10:53.288+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:10:53.350+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.223 seconds
+[2026-04-15T16:11:23.720+0000] {processor.py:161} INFO - Started process (PID=24964) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:11:23.721+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:11:23.724+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:11:23.723+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:11:23.753+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:11:23.827+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:11:23.827+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:11:23.861+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:11:23.860+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:11:23.911+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.199 seconds
+[2026-04-15T16:11:54.335+0000] {processor.py:161} INFO - Started process (PID=25014) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:11:54.336+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:11:54.339+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:11:54.339+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:11:54.369+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:11:54.431+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:11:54.431+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:11:54.461+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:11:54.461+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:11:54.513+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.188 seconds
+[2026-04-15T16:12:24.668+0000] {processor.py:161} INFO - Started process (PID=25064) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:12:24.669+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:12:24.672+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:12:24.671+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:12:24.701+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:12:24.770+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:12:24.770+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:12:24.803+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:12:24.803+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:12:24.864+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.207 seconds
+[2026-04-15T16:12:55.698+0000] {processor.py:161} INFO - Started process (PID=25114) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:12:55.701+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:12:55.704+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:12:55.703+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:12:55.747+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:12:55.833+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:12:55.833+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:12:56.136+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:12:56.136+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:12:56.215+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.531 seconds
+[2026-04-15T16:13:26.958+0000] {processor.py:161} INFO - Started process (PID=25164) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:13:26.960+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:13:26.965+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:13:26.964+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:13:27.030+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:13:27.183+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:13:27.182+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:13:27.247+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:13:27.247+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:13:27.338+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.395 seconds
+[2026-04-15T16:13:57.572+0000] {processor.py:161} INFO - Started process (PID=25214) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:13:57.576+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:13:57.582+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:13:57.581+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:13:57.631+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:13:57.744+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:13:57.744+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:13:57.801+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:13:57.800+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:13:57.885+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.335 seconds
+[2026-04-15T16:14:28.206+0000] {processor.py:161} INFO - Started process (PID=25266) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:14:28.208+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:14:28.211+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:14:28.211+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:14:28.252+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:14:28.341+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:14:28.340+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:14:28.387+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:14:28.387+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:14:28.455+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.261 seconds
+[2026-04-15T16:14:59.114+0000] {processor.py:161} INFO - Started process (PID=25314) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:14:59.118+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:14:59.123+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:14:59.122+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:14:59.190+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:14:59.396+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:14:59.395+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:14:59.480+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:14:59.479+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:14:59.582+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.496 seconds
+[2026-04-15T16:15:31.142+0000] {processor.py:161} INFO - Started process (PID=25364) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:15:31.151+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:15:31.159+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:15:31.158+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:15:31.267+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:15:31.467+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:15:31.466+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:15:31.550+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:15:31.549+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:15:32.137+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 1.024 seconds
+[2026-04-15T16:16:02.625+0000] {processor.py:161} INFO - Started process (PID=25416) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:16:02.626+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-15T16:16:02.629+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:16:02.629+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:16:02.663+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-15T16:16:02.729+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:16:02.729+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-15T16:16:02.762+0000] {logging_mixin.py:188} INFO - [2026-04-15T16:16:02.761+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-14 00:00:00+00:00, run_after=2026-04-15 00:00:00+00:00
+[2026-04-15T16:16:02.828+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.212 seconds

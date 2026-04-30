@@ -1,0 +1,17 @@
+[2026-04-30T22:12:07.019+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-30T22:12:07.090+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: prueba_1046c_extractos_bbva_standalone.list_input_files manual__2026-04-30T22:12:05.131142+00:00 [queued]>
+[2026-04-30T22:12:07.114+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: prueba_1046c_extractos_bbva_standalone.list_input_files manual__2026-04-30T22:12:05.131142+00:00 [queued]>
+[2026-04-30T22:12:07.115+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-30T22:12:07.149+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): list_input_files> on 2026-04-30 22:12:05.131142+00:00
+[2026-04-30T22:12:07.156+0000] {standard_task_runner.py:64} INFO - Started process 90711 to run task
+[2026-04-30T22:12:07.162+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'prueba_1046c_extractos_bbva_standalone', 'list_input_files', 'manual__2026-04-30T22:12:05.131142+00:00', '--job-id', '1123', '--raw', '--subdir', 'DAGS_FOLDER/bbva_extractos_local_dag.py', '--cfg-path', '/tmp/tmpjx9jdgsp']
+[2026-04-30T22:12:07.163+0000] {standard_task_runner.py:91} INFO - Job 1123: Subtask list_input_files
+[2026-04-30T22:12:07.334+0000] {task_command.py:426} INFO - Running <TaskInstance: prueba_1046c_extractos_bbva_standalone.list_input_files manual__2026-04-30T22:12:05.131142+00:00 [running]> on host f03351dc15fe
+[2026-04-30T22:12:07.611+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='prueba_1046c_extractos_bbva_standalone' AIRFLOW_CTX_TASK_ID='list_input_files' AIRFLOW_CTX_EXECUTION_DATE='2026-04-30T22:12:05.131142+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-30T22:12:05.131142+00:00'
+[2026-04-30T22:12:07.614+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-30T22:12:07.628+0000] {python.py:237} INFO - Done. Returned value was: ['/opt/airflow/data/input/BBVA/AXO_MT940_202506110851080-2581H']
+[2026-04-30T22:12:07.629+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-30T22:12:07.732+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=prueba_1046c_extractos_bbva_standalone, task_id=list_input_files, run_id=manual__2026-04-30T22:12:05.131142+00:00, execution_date=20260430T221205, start_date=20260430T221207, end_date=20260430T221207
+[2026-04-30T22:12:07.776+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-04-30T22:12:07.944+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-30T22:12:07.952+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

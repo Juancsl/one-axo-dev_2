@@ -1,0 +1,57 @@
+[2026-04-29T22:53:27.030+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-29T22:53:27.089+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.discover_and_stage_files manual__2026-04-29T22:53:24.578668+00:00 [queued]>
+[2026-04-29T22:53:27.114+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.discover_and_stage_files manual__2026-04-29T22:53:24.578668+00:00 [queued]>
+[2026-04-29T22:53:27.116+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-29T22:53:27.149+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): discover_and_stage_files> on 2026-04-29 22:53:24.578668+00:00
+[2026-04-29T22:53:27.158+0000] {standard_task_runner.py:64} INFO - Started process 16460 to run task
+[2026-04-29T22:53:27.168+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'GENERIC_INTEGRATION_PIPELINE', 'discover_and_stage_files', 'manual__2026-04-29T22:53:24.578668+00:00', '--job-id', '1080', '--raw', '--subdir', 'DAGS_FOLDER/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py', '--cfg-path', '/tmp/tmpnp5o42qr']
+[2026-04-29T22:53:27.171+0000] {standard_task_runner.py:91} INFO - Job 1080: Subtask discover_and_stage_files
+[2026-04-29T22:53:27.349+0000] {task_command.py:426} INFO - Running <TaskInstance: GENERIC_INTEGRATION_PIPELINE.discover_and_stage_files manual__2026-04-29T22:53:24.578668+00:00 [running]> on host f03351dc15fe
+[2026-04-29T22:53:27.731+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='GENERIC_INTEGRATION_PIPELINE' AIRFLOW_CTX_TASK_ID='discover_and_stage_files' AIRFLOW_CTX_EXECUTION_DATE='2026-04-29T22:53:24.578668+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-29T22:53:24.578668+00:00'
+[2026-04-29T22:53:27.737+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-29T22:53:27.740+0000] {integration_loader.py:18} INFO - Ejecutando con filtro de integraciones desde constante: ['R092B_NOMERCH']
+[2026-04-29T22:53:27.792+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:53:27.826+0000] {sql.py:495} INFO - Running statement: SELECT DISTINCT source_endpoint_id FROM scm.int_config_ctl WHERE integration_id IN %s, parameters: (('R092B_NOMERCH',),)
+[2026-04-29T22:53:27.834+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:53:27.892+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:53:27.928+0000] {sql.py:495} INFO - Running statement: SELECT endpoint_id, endpoint_name, config FROM ctrlplane.tbl_cfg_endpoints_airflow WHERE endpoint_id IN %s AND active = true AND endpoint_type = 'source', parameters: ((20,),)
+[2026-04-29T22:53:27.939+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:53:28.522+0000] {base.py:84} INFO - Using connection ID '***_local_sftp' for task execution.
+[2026-04-29T22:53:28.524+0000] {ssh.py:302} WARNING - No Host Key Verification. This won't protect against Man-In-The-Middle attacks
+[2026-04-29T22:53:28.552+0000] {transport.py:1909} INFO - Connected (version 2.0, client OpenSSH_8.4p1)
+[2026-04-29T22:53:28.660+0000] {transport.py:1909} INFO - Authentication (password) successful!
+[2026-04-29T22:53:30.391+0000] {sftp.py:169} INFO - [chan 0] Opened sftp connection (server version 3)
+[2026-04-29T22:53:30.423+0000] {sftp.py:169} INFO - [chan 0] sftp session closed.
+[2026-04-29T22:53:30.454+0000] {base.py:84} INFO - Using connection ID 'one_axo_s3' for task execution.
+[2026-04-29T22:53:30.455+0000] {connection_wrapper.py:384} INFO - AWS Connection (conn_id='one_axo_s3', conn_type='aws') credentials retrieved from login and password.
+[2026-04-29T22:53:31.194+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:53:31.217+0000] {sql.py:495} INFO - Running statement: SELECT integration_id FROM scm.int_config_ctl WHERE source_endpoint_id = %s AND active = true, parameters: (20,)
+[2026-04-29T22:53:31.225+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:53:31.262+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:53:31.284+0000] {sql.py:495} INFO - Running statement: 
+        INSERT INTO ctrlplane.tbl_integration_log_scm (
+            dag_id,
+            run_id,
+            task_id,
+            integration_id,
+            phase,
+            status,
+            source_file,
+            raw_s3_key,
+            canonical_s3_key,
+            out_s3_key,
+            message,
+            error_message,
+            send_details
+        )
+        VALUES (
+            %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s
+        )
+    , parameters: ('GENERIC_INTEGRATION_PIPELINE', 'manual__2026-04-29T22:53:24.578668+00:00', 'discover_and_stage_files', 'R092B_NOMERCH', 'DISCOVER', 'SUCCESS', '/data/R092B_NOMERCH/in/CartaPorte NOMERCH_05 1.xlsx', 'staged/LOCAL_SFTP_R092B_NOMERCH_SOURCE/20260429_225330_CartaPorte NOMERCH_05 1.xlsx', None, None, 'Job creado a partir de archivo en staging.', None, None)
+[2026-04-29T22:53:31.291+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:53:31.297+0000] {python.py:237} INFO - Done. Returned value was: [{'endpoint_id': 20, 'integration_id': 'R092B_NOMERCH', 'source_file': '/data/R092B_NOMERCH/in/CartaPorte NOMERCH_05 1.xlsx', 'filename': 'CartaPorte NOMERCH_05 1.xlsx', 'raw_s3_key': 'staged/LOCAL_SFTP_R092B_NOMERCH_SOURCE/20260429_225330_CartaPorte NOMERCH_05 1.xlsx', 'timestamp': '20260429_225330', 'safe_filename': 'CartaPorte_NOMERCH_05_1'}]
+[2026-04-29T22:53:31.298+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-29T22:53:31.386+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=GENERIC_INTEGRATION_PIPELINE, task_id=discover_and_stage_files, run_id=manual__2026-04-29T22:53:24.578668+00:00, execution_date=20260429T225324, start_date=20260429T225327, end_date=20260429T225331
+[2026-04-29T22:53:31.439+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-04-29T22:53:31.760+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-29T22:53:31.767+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,49 @@
+[2026-04-28T21:05:10.763+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-28T21:05:10.817+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.notify_validation_issues scheduled__2026-04-28T21:00:00+00:00 [queued]>
+[2026-04-28T21:05:10.846+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.notify_validation_issues scheduled__2026-04-28T21:00:00+00:00 [queued]>
+[2026-04-28T21:05:10.848+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-28T21:05:10.880+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): notify_validation_issues> on 2026-04-28 21:00:00+00:00
+[2026-04-28T21:05:10.887+0000] {standard_task_runner.py:64} INFO - Started process 26711 to run task
+[2026-04-28T21:05:10.892+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'GENERIC_INTEGRATION_PIPELINE', 'notify_validation_issues', 'scheduled__2026-04-28T21:00:00+00:00', '--job-id', '738', '--raw', '--subdir', 'DAGS_FOLDER/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py', '--cfg-path', '/tmp/tmpzxauvv7f']
+[2026-04-28T21:05:10.894+0000] {standard_task_runner.py:91} INFO - Job 738: Subtask notify_validation_issues
+[2026-04-28T21:05:11.084+0000] {task_command.py:426} INFO - Running <TaskInstance: GENERIC_INTEGRATION_PIPELINE.notify_validation_issues scheduled__2026-04-28T21:00:00+00:00 [running]> on host f03351dc15fe
+[2026-04-28T21:05:11.392+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='GENERIC_INTEGRATION_PIPELINE' AIRFLOW_CTX_TASK_ID='notify_validation_issues' AIRFLOW_CTX_EXECUTION_DATE='2026-04-28T21:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-04-28T21:00:00+00:00'
+[2026-04-28T21:05:11.400+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-28T21:05:11.475+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-28T21:05:11.505+0000] {sql.py:495} INFO - Running statement: 
+        SELECT
+            i.id,
+            i.integration_id,
+            i.source_file,
+            i.issue_code,
+            i.severity,
+            i.field_name,
+            i.message,
+            i.record_identifier,
+
+            n.channel_type,
+            n.http_conn_id,
+            n.http_endpoint,
+            n.http_method,
+            n.to_emails,
+            n.headers_json,
+            n.payload_template,
+            n.subject_template
+        FROM ctrlplane.tbl_integration_validation_issue_scm i
+        JOIN ctrlplane.tbl_integration_notification_scm n
+          ON n.integration_id = i.integration_id
+         AND n.issue_code = i.issue_code
+         AND n.active = true
+        WHERE i.dag_id = %s
+          AND i.run_id = %s
+          AND i.notified_at IS NULL
+        ORDER BY i.integration_id, i.issue_code, i.source_file, i.id
+    , parameters: ('GENERIC_INTEGRATION_PIPELINE', 'scheduled__2026-04-28T21:00:00+00:00')
+[2026-04-28T21:05:11.514+0000] {sql.py:504} INFO - Rows affected: 0
+[2026-04-28T21:05:11.519+0000] {GENERIC_INTEGRATION_PIPELINE.py:415} INFO - Notificaciones enviadas: 0
+[2026-04-28T21:05:11.520+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-28T21:05:11.521+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-28T21:05:11.562+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=GENERIC_INTEGRATION_PIPELINE, task_id=notify_validation_issues, run_id=scheduled__2026-04-28T21:00:00+00:00, execution_date=20260428T210000, start_date=20260428T210510, end_date=20260428T210511
+[2026-04-28T21:05:11.627+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-04-28T21:05:11.688+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-28T21:05:11.696+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

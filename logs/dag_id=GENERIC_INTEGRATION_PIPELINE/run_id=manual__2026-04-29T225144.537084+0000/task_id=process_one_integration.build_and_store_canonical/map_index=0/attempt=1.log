@@ -1,0 +1,136 @@
+[2026-04-29T22:51:55.383+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-29T22:51:55.450+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_canonical manual__2026-04-29T22:51:44.537084+00:00 map_index=0 [queued]>
+[2026-04-29T22:51:55.479+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_canonical manual__2026-04-29T22:51:44.537084+00:00 map_index=0 [queued]>
+[2026-04-29T22:51:55.480+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-29T22:51:55.515+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): process_one_integration.build_and_store_canonical> on 2026-04-29 22:51:44.537084+00:00
+[2026-04-29T22:51:55.524+0000] {standard_task_runner.py:64} INFO - Started process 16214 to run task
+[2026-04-29T22:51:55.532+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'GENERIC_INTEGRATION_PIPELINE', 'process_one_integration.build_and_store_canonical', 'manual__2026-04-29T22:51:44.537084+00:00', '--job-id', '1074', '--raw', '--subdir', 'DAGS_FOLDER/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py', '--cfg-path', '/tmp/tmplnuco6lo', '--map-index', '0']
+[2026-04-29T22:51:55.535+0000] {standard_task_runner.py:91} INFO - Job 1074: Subtask process_one_integration.build_and_store_canonical
+[2026-04-29T22:51:55.705+0000] {task_command.py:426} INFO - Running <TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_canonical manual__2026-04-29T22:51:44.537084+00:00 map_index=0 [running]> on host f03351dc15fe
+[2026-04-29T22:51:56.055+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='GENERIC_INTEGRATION_PIPELINE' AIRFLOW_CTX_TASK_ID='process_one_integration.build_and_store_canonical' AIRFLOW_CTX_EXECUTION_DATE='2026-04-29T22:51:44.537084+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-29T22:51:44.537084+00:00'
+[2026-04-29T22:51:56.058+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-29T22:51:56.098+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:56.123+0000] {sql.py:495} INFO - Running statement: 
+        SELECT
+            c.integration_id,
+            c.source_format,
+            c.target_format,
+            c.engine_mode,
+            c.handler_module_path,
+            c.handler_class,
+            c.parser_config,
+            c.entities_config,
+            c.models_config,
+            c.outputs_config,
+            c.business_rules_config,
+            c.canonical_filename_prefix,
+            c.output_filename_prefix,
+            c.delivery_group,
+            c.delivery_order,
+            -- Campos de la tabla de endpoints de destino
+            t.config as target_config
+        FROM scm.int_config_ctl c
+        -- Hacemos JOIN para obtener la configuración del endpoint de destino
+        LEFT JOIN ctrlplane.tbl_cfg_endpoints_airflow t
+          ON c.target_endpoint_id = t.endpoint_id
+        WHERE c.integration_id = %s
+          AND c.active = true
+        LIMIT 1
+    , parameters: ('R092B_NOMERCH',)
+[2026-04-29T22:51:56.131+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:56.178+0000] {base.py:84} INFO - Using connection ID 'one_axo_s3' for task execution.
+[2026-04-29T22:51:56.181+0000] {connection_wrapper.py:384} INFO - AWS Connection (conn_id='one_axo_s3', conn_type='aws') credentials retrieved from login and password.
+[2026-04-29T22:51:57.613+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:57.639+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:57.647+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:57.685+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:57.710+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:57.716+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:57.754+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:57.778+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:57.784+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:57.820+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:57.844+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:57.851+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:57.889+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:57.912+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:57.918+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:57.955+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:57.979+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:57.985+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.023+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:58.046+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:58.053+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.090+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:58.112+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:58.119+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.156+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:58.179+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:58.186+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.224+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:58.252+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:58.260+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.301+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:58.329+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:58.335+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.379+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:58.407+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:58.413+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.464+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:58.493+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:58.499+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.544+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:58.580+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:58.589+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.651+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:58.676+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:58.682+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.721+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:58.745+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:58.752+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.789+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:58.813+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:58.819+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.856+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:58.882+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:58.889+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.925+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:58.949+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:58.956+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:58.992+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:59.016+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:59.023+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:59.060+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:59.084+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:59.094+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:59.129+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:59.152+0000] {sql.py:495} INFO - Running statement: SELECT target_value from ctrlplane.tbl_cat_gd where lookupkey = 'SUPPLY-transportista-3000075', parameters: None
+[2026-04-29T22:51:59.159+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:59.215+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:51:59.242+0000] {sql.py:495} INFO - Running statement: 
+        INSERT INTO ctrlplane.tbl_integration_log_scm (
+            dag_id,
+            run_id,
+            task_id,
+            integration_id,
+            phase,
+            status,
+            source_file,
+            raw_s3_key,
+            canonical_s3_key,
+            out_s3_key,
+            message,
+            error_message,
+            send_details
+        )
+        VALUES (
+            %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s
+        )
+    , parameters: ('GENERIC_INTEGRATION_PIPELINE', 'manual__2026-04-29T22:51:44.537084+00:00', 'process_one_integration.build_and_store_canonical', 'R092B_NOMERCH', 'CANONICAL', 'SUCCESS', '/data/R092B_NOMERCH/in/CartaPorte NOMERCH_04.xlsx', 'staged/LOCAL_SFTP_R092B_NOMERCH_SOURCE/20260429_225151_CartaPorte NOMERCH_04.xlsx', 'R092B_NOMERCH/canonical/R092B_NOMERCH_CartaPorte_NOMERCH_04_20260429_225151.json', None, 'Canonical generado y guardado en S3', None, None)
+[2026-04-29T22:51:59.248+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:51:59.255+0000] {python.py:237} INFO - Done. Returned value was: {'endpoint_id': 20, 'integration_id': 'R092B_NOMERCH', 'source_file': '/data/R092B_NOMERCH/in/CartaPorte NOMERCH_04.xlsx', 'filename': 'CartaPorte NOMERCH_04.xlsx', 'raw_s3_key': 'staged/LOCAL_SFTP_R092B_NOMERCH_SOURCE/20260429_225151_CartaPorte NOMERCH_04.xlsx', 'timestamp': '20260429_225151', 'safe_filename': 'CartaPorte_NOMERCH_04', 'runtime_config': {'integration_id': 'R092B_NOMERCH', 'source_format': 'xlsx', 'target_format': 'xml', 'engine_mode': 'generic', 'handler_module_path': None, 'handler_class': None, 'parser_config': {'header_row': 1, 'sheet_name': 'Hoja1'}, 'entities_config': [{'model_key': 'ExcelRow', 'entity_key': 'ExcelRow', 'entity_kind': 'repeat', 'source_path': '.', 'relative_to_entity_key': None}], 'models_config': {'ExcelRow': {'fields': [{'name': 'BURKS', 'type': 'str', 'default': '', 'required': False}, {'name': 'Transportista', 'type': 'str', 'default': '', 'required': True}, {'name': 'IdOrigen', 'type': 'str', 'default': '', 'required': True}, {'name': 'FechaHoraSalida', 'type': 'str', 'default': '', 'required': True}, {'name': 'IdDestino', 'type': 'str', 'default': '', 'required': True}, {'name': 'Producto', 'type': 'str', 'default': '', 'required': False}, {'name': 'BienesTransp', 'type': 'str', 'default': '', 'required': True}, {'name': 'Pedimento', 'type': 'str', 'default': '', 'required': False}, {'name': 'Cantidad', 'type': 'decimal', 'default': 0, 'required': True}, {'name': 'ValorMercancia', 'type': 'decimal', 'default': 0, 'required': True}, {'name': 'Unidad', 'type': 'str', 'default': '', 'required': True}, {'name': 'PesoEnKg', 'type': 'decimal', 'default': 0, 'required': True}]}, 'canonical_line': {'fields': [{'name': 'BURKS', 'type': 'str', 'default': '', 'required': False}, {'name': 'NumeroTransporte', 'type': 'str', 'default': '', 'required': False}, {'name': 'NumeroTransporte_GD', 'type': 'str', 'default': '', 'required': False}, {'name': 'Transportista', 'type': 'str', 'default': '', 'required': False}, {'name': 'Idorigen', 'type': 'str', 'default': '', 'required': False}, {'name': 'FechaHoraSalida', 'type': 'str', 'default': '', 'required': False}, {'name': 'IDDestino', 'type': 'str', 'default': '', 'required': False}, {'name': 'NumPedimento', 'type': 'str', 'default': '', 'required': False}, {'name': 'BienesTransp', 'type': 'str', 'default': '', 'required': False}, {'name': 'ClaveUnidad', 'type': 'str', 'default': '', 'required': False}, {'name': 'Unidad', 'type': 'str', 'default': '', 'required': False}, {'name': 'PesoEnKg', 'type': 'decimal', 'default': 0, 'required': False}, {'name': 'Cantidad', 'type': 'decimal', 'default': 0, 'required': False}, {'name': 'ValorMercancia', 'type': 'decimal', 'default': 0, 'required': False}, {'name': 'Moneda', 'type': 'str', 'default': '', 'required': False}]}}, 'outputs_config': {'final_outputs': [{'output_key': 'DetalleTransporte', 'output_model_key': 'DetalleTransporte', 'source_output_key': 'canonical_line', 'output_handler_class': 'CartaPorteNoMerchPayloadBuilder', 'output_handler_module': 'GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.handlers.cartaporte_nomerch'}], 'canonical_outputs': [{'mappings': [{'required': True, 'source_path': 'ExcelRow.Transportista', 'target_field': 'Transportista', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.IdOrigen', 'target_field': 'Idorigen', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.FechaHoraSalida', 'target_field': 'FechaHoraSalida', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.IdDestino', 'target_field': 'IDDestino', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': False, 'source_path': 'ExcelRow.Pedimento', 'target_field': 'NumPedimento', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.BienesTransp', 'target_field': 'BienesTransp', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.Unidad', 'target_field': 'Unidad', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.PesoEnKg', 'target_field': 'PesoEnKg', 'default_value': 0, 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.Cantidad', 'target_field': 'Cantidad', 'default_value': 0, 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.ValorMercancia', 'target_field': 'ValorMercancia', 'default_value': 0, 'transform_rule': 'identity', 'transform_params': {}}, {'required': False, 'source_path': 'ExcelRow.BURKS', 'target_field': 'BURKS', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}], 'output_key': 'canonical_line', 'output_model_key': 'canonical_line', 'iteration_entity_key': 'ExcelRow'}]}, 'business_rules_config': {'enrichments': [{'name': 'global_dict_query', 'params': {'module': 'SUPPLY', 'catalog': 'transportista', 'lookup_field': 'Transportista', 'target_field': 'NumeroTransporte_GD'}, 'enabled': True}], 'validations': [], 'validation_behavior': {'on_error': 'reject_record', 'on_warning': 'reject_record'}}, 'canonical_filename_prefix': 'R092B_NOMERCH', 'output_filename_prefix': 'R092B_NOMERCH', 'delivery_group': None, 'delivery_order': 100, 'target_config': {'sftp_conn_id': 'sftp_nomerch', 'handler_class': 'CartaPorteNoMerchSender', 'handler_module': 'GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.senders.cartaporte_nomerch_sender', 'sftp_output_path': '/Full_Price_TAF/CartaPorte/'}}, 'canonical_s3_key': 'R092B_NOMERCH/canonical/R092B_NOMERCH_CartaPorte_NOMERCH_04_20260429_225151.json'}
+[2026-04-29T22:51:59.258+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-29T22:51:59.431+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=GENERIC_INTEGRATION_PIPELINE, task_id=process_one_integration.build_and_store_canonical, run_id=manual__2026-04-29T22:51:44.537084+00:00, map_index=0, execution_date=20260429T225144, start_date=20260429T225155, end_date=20260429T225159
+[2026-04-29T22:51:59.482+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-04-29T22:51:59.623+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-29T22:51:59.630+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

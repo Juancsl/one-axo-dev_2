@@ -1,0 +1,32 @@
+[2026-04-18T05:08:04.297+0000] {processor.py:161} INFO - Started process (PID=24417) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py
+[2026-04-18T05:08:04.300+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py for tasks to queue
+[2026-04-18T05:08:04.302+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:04.302+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py
+[2026-04-18T05:08:04.546+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:04.527+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py", line 19, in <module>
+    KAFKA_CONFIG = Variable.get("kafka_config")
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable kafka_config does not exist'
+[2026-04-18T05:08:04.557+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py
+[2026-04-18T05:08:04.636+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py took 0.355 seconds
+[2026-04-18T05:08:39.317+0000] {processor.py:161} INFO - Started process (PID=24479) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py
+[2026-04-18T05:08:39.320+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py for tasks to queue
+[2026-04-18T05:08:39.334+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:39.333+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py
+[2026-04-18T05:08:39.744+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:39.710+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py", line 19, in <module>
+    KAFKA_CONFIG = Variable.get("kafka_config")
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable kafka_config does not exist'
+[2026-04-18T05:08:39.751+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py
+[2026-04-18T05:08:39.882+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/KAFKA_EVENT_DRIVEN_PIPELINE.py took 0.607 seconds

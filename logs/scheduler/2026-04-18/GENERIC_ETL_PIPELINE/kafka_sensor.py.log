@@ -1,0 +1,14 @@
+[2026-04-18T05:08:01.430+0000] {processor.py:161} INFO - Started process (PID=24407) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_sensor.py
+[2026-04-18T05:08:01.432+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_sensor.py for tasks to queue
+[2026-04-18T05:08:01.435+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:01.434+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_sensor.py
+[2026-04-18T05:08:01.538+0000] {processor.py:840} INFO - DAG(s) 'KAFKA_SENSOR_TO_S3' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_sensor.py
+[2026-04-18T05:08:01.739+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:01.739+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-18T05:08:01.900+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:01.899+0000] {dag.py:3947} INFO - Setting next_dagrun for KAFKA_SENSOR_TO_S3 to 2026-04-18 05:06:00+00:00, run_after=2026-04-18 05:08:00+00:00
+[2026-04-18T05:08:02.069+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_sensor.py took 0.660 seconds
+[2026-04-18T05:08:38.581+0000] {processor.py:161} INFO - Started process (PID=24472) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_sensor.py
+[2026-04-18T05:08:38.584+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_sensor.py for tasks to queue
+[2026-04-18T05:08:38.587+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:38.586+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_sensor.py
+[2026-04-18T05:08:38.689+0000] {processor.py:840} INFO - DAG(s) 'KAFKA_SENSOR_TO_S3' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_sensor.py
+[2026-04-18T05:08:38.917+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:38.917+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-18T05:08:39.029+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:39.029+0000] {dag.py:3947} INFO - Setting next_dagrun for KAFKA_SENSOR_TO_S3 to 2026-04-18 05:06:00+00:00, run_after=2026-04-18 05:08:00+00:00
+[2026-04-18T05:08:39.173+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/kafka_sensor.py took 0.616 seconds

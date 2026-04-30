@@ -1,0 +1,574 @@
+[2026-03-27T20:16:59.396+0000] {processor.py:186} INFO - Started process (PID=99) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:16:59.398+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:16:59.400+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:59.400+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:16:59.763+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:17:00.008+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:17:00.008+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:17:00.061+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:17:00.060+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:17:00.107+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.725 seconds
+[2026-03-27T20:17:52.539+0000] {processor.py:186} INFO - Started process (PID=42) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:17:52.541+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:17:52.547+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:17:52.547+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:17:52.828+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:17:52.898+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:17:52.897+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:17:52.958+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:17:52.957+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:17:53.009+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.486 seconds
+[2026-03-27T20:18:24.089+0000] {processor.py:186} INFO - Started process (PID=49) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:18:24.092+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:18:24.098+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:18:24.098+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:18:24.449+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:18:24.530+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:18:24.530+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:18:24.596+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:18:24.595+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:18:24.654+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.582 seconds
+[2026-03-27T20:18:55.038+0000] {processor.py:186} INFO - Started process (PID=55) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:18:55.041+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:18:55.046+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:18:55.046+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:18:55.338+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:18:55.407+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:18:55.407+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:18:55.452+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:18:55.452+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:18:55.505+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.484 seconds
+[2026-03-27T20:19:25.712+0000] {processor.py:186} INFO - Started process (PID=61) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:19:25.714+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:19:25.721+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:19:25.720+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:19:26.051+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:19:26.126+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:19:26.125+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:19:26.178+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:19:26.177+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:19:26.230+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.536 seconds
+[2026-03-27T20:19:56.789+0000] {processor.py:186} INFO - Started process (PID=67) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:19:56.792+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:19:56.801+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:19:56.800+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:19:57.126+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:19:57.184+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:19:57.184+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:19:57.238+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:19:57.237+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:19:57.287+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.514 seconds
+[2026-03-27T20:20:27.497+0000] {processor.py:186} INFO - Started process (PID=73) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:20:27.500+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:20:27.505+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:20:27.504+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:20:27.765+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:20:27.834+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:20:27.834+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:20:27.909+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:20:27.908+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:20:27.971+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.488 seconds
+[2026-03-27T20:20:58.552+0000] {processor.py:186} INFO - Started process (PID=79) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:20:58.554+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:20:58.563+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:20:58.562+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:20:58.844+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:20:58.918+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:20:58.917+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:20:58.977+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:20:58.976+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:20:59.034+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.501 seconds
+[2026-03-27T20:21:29.595+0000] {processor.py:186} INFO - Started process (PID=85) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:21:29.597+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:21:29.604+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:21:29.602+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:21:29.860+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:21:29.934+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:21:29.933+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:21:29.991+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:21:29.990+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:21:30.072+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.490 seconds
+[2026-03-27T20:22:00.191+0000] {processor.py:186} INFO - Started process (PID=91) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:22:00.194+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:22:00.199+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:22:00.198+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:22:00.459+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:22:00.523+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:22:00.522+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:22:00.571+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:22:00.570+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:22:00.616+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.437 seconds
+[2026-03-27T20:22:31.569+0000] {processor.py:186} INFO - Started process (PID=97) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:22:31.572+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:22:31.579+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:22:31.578+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:22:31.877+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:22:31.938+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:22:31.937+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:22:31.981+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:22:31.980+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:22:32.029+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.471 seconds
+[2026-03-27T20:23:02.316+0000] {processor.py:186} INFO - Started process (PID=103) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:23:02.319+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:23:02.323+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:23:02.322+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:23:02.649+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:23:02.711+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:23:02.711+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:23:02.747+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:23:02.747+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:23:02.791+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.488 seconds
+[2026-03-27T20:23:32.965+0000] {processor.py:186} INFO - Started process (PID=109) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:23:32.969+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:23:32.976+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:23:32.975+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:23:33.157+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:23:33.259+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:23:33.258+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:23:33.325+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:23:33.325+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:23:33.376+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.430 seconds
+[2026-03-27T20:24:04.429+0000] {processor.py:186} INFO - Started process (PID=115) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:24:04.431+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:24:04.436+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:24:04.435+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:24:04.586+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:24:04.653+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:24:04.652+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:24:04.712+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:24:04.712+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:24:04.760+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.347 seconds
+[2026-03-27T20:24:35.025+0000] {processor.py:186} INFO - Started process (PID=120) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:24:35.027+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:24:35.032+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:24:35.031+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:24:35.308+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:24:35.419+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:24:35.419+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:24:35.494+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:24:35.494+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:24:35.547+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.539 seconds
+[2026-03-27T20:25:06.359+0000] {processor.py:186} INFO - Started process (PID=127) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:25:06.362+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:25:06.371+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:25:06.370+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:25:06.515+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:25:06.587+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:25:06.587+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:25:06.667+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:25:06.666+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:25:06.726+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.384 seconds
+[2026-03-27T20:25:37.267+0000] {processor.py:186} INFO - Started process (PID=133) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:25:37.270+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:25:37.276+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:25:37.275+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:25:37.422+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:25:37.488+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:25:37.488+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:25:37.545+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:25:37.544+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:25:37.591+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.338 seconds
+[2026-03-27T20:26:07.924+0000] {processor.py:186} INFO - Started process (PID=139) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:26:07.926+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:26:07.932+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:26:07.932+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:26:08.052+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:26:08.159+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:26:08.157+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:26:08.259+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:26:08.259+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:26:08.344+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.436 seconds
+[2026-03-27T20:26:38.602+0000] {processor.py:186} INFO - Started process (PID=145) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:26:38.606+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:26:38.614+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:26:38.613+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:26:38.743+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:26:38.829+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:26:38.828+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:26:38.895+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:26:38.894+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:26:38.943+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.360 seconds
+[2026-03-27T20:27:09.319+0000] {processor.py:186} INFO - Started process (PID=151) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:27:09.322+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:27:09.330+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:27:09.329+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:27:09.514+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:27:09.595+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:27:09.595+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:27:09.671+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:27:09.671+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:27:09.726+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.423 seconds
+[2026-03-27T20:27:40.247+0000] {processor.py:186} INFO - Started process (PID=157) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:27:40.250+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:27:40.257+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:27:40.256+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:27:40.390+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:27:40.448+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:27:40.447+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:27:40.503+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:27:40.502+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:27:40.554+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.322 seconds
+[2026-03-27T20:28:10.784+0000] {processor.py:186} INFO - Started process (PID=162) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:28:10.786+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:28:10.791+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:28:10.790+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:28:11.117+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:28:11.171+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:28:11.170+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:28:11.218+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:28:11.218+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:28:11.257+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.487 seconds
+[2026-03-27T20:28:41.889+0000] {processor.py:186} INFO - Started process (PID=168) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:28:41.892+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:28:41.897+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:28:41.896+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:28:42.213+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:28:42.304+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:28:42.303+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:28:42.378+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:28:42.378+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:28:42.434+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.572 seconds
+[2026-03-27T20:29:12.691+0000] {processor.py:186} INFO - Started process (PID=174) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:29:12.693+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:29:12.697+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:29:12.697+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:29:13.045+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:29:13.113+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:29:13.112+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:29:13.160+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:29:13.159+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:29:13.208+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.530 seconds
+[2026-03-27T20:29:43.586+0000] {processor.py:186} INFO - Started process (PID=180) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:29:43.588+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:29:43.593+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:29:43.592+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:29:43.934+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:29:43.980+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:29:43.980+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:29:44.019+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:29:44.018+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:29:44.053+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.478 seconds
+[2026-03-27T20:30:14.312+0000] {processor.py:186} INFO - Started process (PID=186) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:30:14.314+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:30:14.324+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:30:14.322+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:30:14.646+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:30:14.749+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:30:14.748+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:30:14.845+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:30:14.844+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:30:14.903+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.612 seconds
+[2026-03-27T20:30:45.444+0000] {processor.py:186} INFO - Started process (PID=192) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:30:45.447+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:30:45.452+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:30:45.451+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:30:45.724+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:30:45.788+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:30:45.788+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:30:45.841+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:30:45.841+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:30:45.887+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.460 seconds
+[2026-03-27T20:31:16.368+0000] {processor.py:186} INFO - Started process (PID=198) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:31:16.370+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:31:16.375+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:31:16.375+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:31:16.661+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:31:16.720+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:31:16.720+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:31:16.781+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:31:16.780+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:31:16.873+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.519 seconds
+[2026-03-27T20:31:47.093+0000] {processor.py:186} INFO - Started process (PID=204) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:31:47.096+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:31:47.100+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:31:47.099+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:31:47.405+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:31:47.505+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:31:47.505+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:31:47.589+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:31:47.589+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:31:47.733+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.652 seconds
+[2026-03-27T20:32:18.085+0000] {processor.py:186} INFO - Started process (PID=210) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:32:18.088+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:32:18.095+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:32:18.094+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:32:18.374+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:32:18.430+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:32:18.430+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:32:18.491+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:32:18.490+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:32:18.537+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.469 seconds
+[2026-03-27T20:32:48.952+0000] {processor.py:186} INFO - Started process (PID=216) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:32:48.954+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:32:48.962+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:32:48.961+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:32:49.294+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:32:49.356+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:32:49.356+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:32:49.390+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:32:49.390+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:32:49.447+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.510 seconds
+[2026-03-27T20:33:19.710+0000] {processor.py:186} INFO - Started process (PID=222) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:33:19.713+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:33:19.719+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:33:19.718+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:33:20.260+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:33:20.334+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:33:20.333+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:33:20.379+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:33:20.378+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:33:20.427+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.734 seconds
+[2026-03-27T20:33:50.834+0000] {processor.py:186} INFO - Started process (PID=228) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:33:50.836+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:33:50.841+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:33:50.840+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:33:51.163+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:33:51.233+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:33:51.233+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:33:51.294+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:33:51.293+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:33:51.349+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.526 seconds
+[2026-03-27T20:34:21.589+0000] {processor.py:186} INFO - Started process (PID=234) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:34:21.591+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:34:21.596+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:34:21.595+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:34:21.921+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:34:21.973+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:34:21.972+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:34:22.009+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:34:22.008+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:34:22.066+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.489 seconds
+[2026-03-27T20:34:52.376+0000] {processor.py:186} INFO - Started process (PID=240) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:34:52.379+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:34:52.387+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:34:52.386+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:34:52.690+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:34:52.744+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:34:52.743+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:34:52.786+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:34:52.785+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:34:52.826+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.463 seconds
+[2026-03-27T20:35:23.406+0000] {processor.py:186} INFO - Started process (PID=246) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:35:23.408+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:35:23.413+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:35:23.412+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:35:23.724+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:35:23.770+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:35:23.769+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:35:23.812+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:35:23.812+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:35:23.849+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.458 seconds
+[2026-03-27T20:35:54.648+0000] {processor.py:186} INFO - Started process (PID=252) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:35:54.650+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:35:54.656+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:35:54.655+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:35:54.993+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:35:55.060+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:35:55.060+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:35:55.110+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:35:55.110+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:35:55.155+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.520 seconds
+[2026-03-27T20:36:25.444+0000] {processor.py:186} INFO - Started process (PID=258) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:36:25.447+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:36:25.453+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:36:25.452+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:36:25.780+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:36:25.823+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:36:25.823+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:36:25.859+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:36:25.858+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:36:25.904+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.475 seconds
+[2026-03-27T20:36:56.242+0000] {processor.py:186} INFO - Started process (PID=264) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:36:56.244+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:36:56.249+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:36:56.249+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:36:56.563+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:36:56.605+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:36:56.605+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:36:56.656+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:36:56.655+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:36:56.699+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.473 seconds
+[2026-03-27T20:37:26.991+0000] {processor.py:186} INFO - Started process (PID=270) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:37:26.995+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:37:27.003+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:37:27.002+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:37:27.315+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:37:27.383+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:37:27.382+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:37:27.442+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:37:27.442+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:37:27.481+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.511 seconds
+[2026-03-27T20:37:58.069+0000] {processor.py:186} INFO - Started process (PID=276) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:37:58.071+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:37:58.075+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:37:58.074+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:37:58.377+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:37:58.431+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:37:58.431+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:37:58.469+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:37:58.469+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:37:58.510+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.453 seconds
+[2026-03-27T20:38:28.680+0000] {processor.py:186} INFO - Started process (PID=282) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:38:28.683+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:38:28.688+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:38:28.688+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:38:28.969+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:38:29.049+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:38:29.048+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:38:29.114+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:38:29.114+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:38:29.175+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.510 seconds
+[2026-03-27T20:38:59.398+0000] {processor.py:186} INFO - Started process (PID=288) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:38:59.401+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:38:59.407+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:38:59.406+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:38:59.712+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:38:59.759+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:38:59.759+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:38:59.799+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:38:59.799+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:38:59.838+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.459 seconds
+[2026-03-27T20:39:30.237+0000] {processor.py:186} INFO - Started process (PID=294) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:39:30.240+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:39:30.247+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:39:30.246+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:39:30.607+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:39:30.666+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:39:30.666+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:39:30.715+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:39:30.714+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:39:30.758+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.542 seconds
+[2026-03-27T20:40:00.938+0000] {processor.py:186} INFO - Started process (PID=300) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:40:00.941+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:40:00.947+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:40:00.946+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:40:01.296+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:40:01.362+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:40:01.361+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:40:01.420+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:40:01.419+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:40:01.482+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.559 seconds
+[2026-03-27T20:40:31.838+0000] {processor.py:186} INFO - Started process (PID=306) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:40:31.840+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:40:31.845+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:40:31.845+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:40:32.172+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:40:32.230+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:40:32.230+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:40:32.286+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:40:32.285+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:40:32.339+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.519 seconds
+[2026-03-27T20:41:02.584+0000] {processor.py:186} INFO - Started process (PID=312) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:41:02.587+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:41:02.595+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:41:02.593+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:41:02.868+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:41:02.939+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:41:02.939+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:41:02.977+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:41:02.976+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:41:03.017+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.452 seconds
+[2026-03-27T20:41:33.379+0000] {processor.py:186} INFO - Started process (PID=318) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:41:33.382+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:41:33.389+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:41:33.388+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:41:33.740+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:41:33.805+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:41:33.805+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:41:33.851+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:41:33.850+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:41:33.899+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.538 seconds
+[2026-03-27T20:42:04.137+0000] {processor.py:186} INFO - Started process (PID=324) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:42:04.141+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:42:04.149+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:42:04.148+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:42:04.519+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:42:04.575+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:42:04.574+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:42:04.636+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:42:04.635+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:42:04.697+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.580 seconds
+[2026-03-27T20:42:35.439+0000] {processor.py:186} INFO - Started process (PID=330) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:42:35.442+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:42:35.449+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:42:35.448+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:42:35.766+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:42:35.819+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:42:35.818+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:42:35.874+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:42:35.873+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:42:35.935+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.516 seconds
+[2026-03-27T20:43:06.369+0000] {processor.py:186} INFO - Started process (PID=336) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:43:06.371+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:43:06.380+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:43:06.379+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:43:06.740+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:43:06.810+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:43:06.810+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:43:06.865+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:43:06.864+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:43:06.919+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.567 seconds
+[2026-03-27T20:43:37.568+0000] {processor.py:186} INFO - Started process (PID=342) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:43:37.570+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:43:37.575+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:43:37.575+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:43:37.906+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:43:37.952+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:43:37.952+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:43:37.985+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:43:37.985+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:43:38.030+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.479 seconds
+[2026-03-27T20:44:08.477+0000] {processor.py:186} INFO - Started process (PID=348) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:44:08.480+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:44:08.488+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:44:08.487+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:44:08.863+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:44:08.923+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:44:08.922+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:44:08.980+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:44:08.979+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:44:09.023+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.562 seconds
+[2026-03-27T20:44:39.947+0000] {processor.py:186} INFO - Started process (PID=354) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:44:39.950+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:44:39.957+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:44:39.956+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:44:40.323+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:44:40.373+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:44:40.373+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:44:40.411+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:44:40.411+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:44:40.446+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.516 seconds
+[2026-03-27T20:45:11.371+0000] {processor.py:186} INFO - Started process (PID=360) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:45:11.374+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:45:11.380+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:45:11.379+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:45:11.730+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:45:11.786+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:45:11.785+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:45:11.838+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:45:11.838+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:45:11.889+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.534 seconds
+[2026-03-27T20:45:42.548+0000] {processor.py:186} INFO - Started process (PID=366) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:45:42.550+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:45:42.556+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:45:42.556+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:45:42.857+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:45:42.921+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:45:42.920+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:45:42.977+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:45:42.976+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:45:43.027+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.492 seconds
+[2026-03-27T20:46:14.139+0000] {processor.py:186} INFO - Started process (PID=372) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:46:14.141+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:46:14.147+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:46:14.147+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:46:14.523+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:46:14.569+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:46:14.569+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:46:14.606+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:46:14.606+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:46:14.650+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.525 seconds
+[2026-03-27T20:46:45.068+0000] {processor.py:186} INFO - Started process (PID=378) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:46:45.071+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:46:45.076+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:46:45.076+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:46:45.407+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:46:45.480+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:46:45.479+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:46:45.525+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:46:45.524+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:46:45.564+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.513 seconds
+[2026-03-27T20:47:15.761+0000] {processor.py:186} INFO - Started process (PID=384) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:47:15.764+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:47:15.770+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:47:15.769+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:47:16.147+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:47:16.219+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:47:16.219+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:47:16.273+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:47:16.273+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:47:16.320+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.574 seconds
+[2026-03-27T20:47:46.922+0000] {processor.py:186} INFO - Started process (PID=390) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:47:46.925+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:47:46.931+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:47:46.930+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:47:47.264+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:47:47.307+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:47:47.306+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:47:47.349+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:47:47.349+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:47:47.388+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.482 seconds
+[2026-03-27T20:48:17.715+0000] {processor.py:186} INFO - Started process (PID=396) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:48:17.718+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:48:17.724+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:48:17.723+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:48:18.066+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:48:18.136+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:48:18.136+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:48:18.196+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:48:18.195+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:48:18.252+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.554 seconds
+[2026-03-27T20:48:48.851+0000] {processor.py:186} INFO - Started process (PID=402) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:48:48.854+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:48:48.859+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:48:48.859+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:48:49.250+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:48:49.320+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:48:49.320+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:48:49.371+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:48:49.371+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:48:49.413+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.576 seconds
+[2026-03-27T20:49:20.226+0000] {processor.py:186} INFO - Started process (PID=408) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:49:20.229+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:49:20.236+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:49:20.235+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:49:20.552+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:49:20.608+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:49:20.608+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:49:20.654+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:49:20.654+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:49:20.697+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.488 seconds
+[2026-03-27T20:49:51.174+0000] {processor.py:186} INFO - Started process (PID=414) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:49:51.177+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:49:51.182+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:49:51.182+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:49:51.579+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:49:51.639+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:49:51.639+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:49:51.697+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:49:51.697+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:49:51.756+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.595 seconds
+[2026-03-27T20:50:22.484+0000] {processor.py:186} INFO - Started process (PID=420) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:50:22.487+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:50:22.493+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:50:22.493+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:50:22.776+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:50:22.828+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:50:22.827+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:50:22.868+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:50:22.867+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:50:22.911+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.445 seconds
+[2026-03-27T20:50:53.297+0000] {processor.py:186} INFO - Started process (PID=426) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:50:53.300+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:50:53.306+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:50:53.305+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:50:53.695+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:50:53.756+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:50:53.756+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:50:53.804+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:50:53.803+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:50:53.860+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.578 seconds
+[2026-03-27T20:51:24.054+0000] {processor.py:186} INFO - Started process (PID=432) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:51:24.057+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:51:24.063+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:51:24.062+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:51:24.355+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:51:24.411+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:51:24.410+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:51:24.466+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:51:24.465+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:51:24.523+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.481 seconds
+[2026-03-27T20:51:55.230+0000] {processor.py:186} INFO - Started process (PID=438) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:51:55.232+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:51:55.237+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:51:55.237+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:51:55.555+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:51:55.610+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:51:55.609+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:51:55.668+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:51:55.668+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:51:55.723+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.508 seconds
+[2026-03-27T20:52:25.922+0000] {processor.py:186} INFO - Started process (PID=444) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:52:25.925+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:52:25.931+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:52:25.930+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:52:26.225+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:52:26.293+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:52:26.293+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:52:26.335+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:52:26.335+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:52:26.379+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.475 seconds
+[2026-03-27T20:52:57.373+0000] {processor.py:186} INFO - Started process (PID=450) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:52:57.376+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:52:57.380+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:52:57.380+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:52:57.750+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:52:57.798+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:52:57.798+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:52:57.841+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:52:57.841+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:52:57.893+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.529 seconds
+[2026-03-27T20:53:28.166+0000] {processor.py:186} INFO - Started process (PID=456) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:53:28.170+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:53:28.175+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:53:28.174+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:53:28.509+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:53:28.558+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:53:28.558+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:53:28.607+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:53:28.606+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:53:28.658+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.510 seconds
+[2026-03-27T20:53:58.982+0000] {processor.py:186} INFO - Started process (PID=462) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:53:58.984+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:53:58.989+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:53:58.988+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:53:59.334+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:53:59.385+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:53:59.385+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:53:59.428+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:53:59.428+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:53:59.472+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.505 seconds
+[2026-03-27T20:54:30.480+0000] {processor.py:186} INFO - Started process (PID=468) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:54:30.482+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:54:30.487+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:54:30.487+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:54:30.883+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:54:30.941+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:54:30.940+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:54:30.993+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:54:30.992+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:54:31.044+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.575 seconds
+[2026-03-27T20:55:02.113+0000] {processor.py:186} INFO - Started process (PID=474) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:55:02.115+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:55:02.119+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:55:02.119+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:55:02.460+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:55:02.510+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:55:02.509+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:55:02.549+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:55:02.548+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:55:02.593+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.490 seconds
+[2026-03-27T20:55:32.766+0000] {processor.py:186} INFO - Started process (PID=480) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:55:32.769+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:55:32.775+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:55:32.774+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:55:33.146+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:55:33.209+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:55:33.209+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:55:33.257+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:55:33.257+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:55:33.299+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.546 seconds
+[2026-03-27T20:56:03.516+0000] {processor.py:186} INFO - Started process (PID=486) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:56:03.519+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:56:03.523+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:56:03.523+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:56:03.844+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:56:03.897+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:56:03.897+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:56:03.940+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:56:03.939+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:56:03.982+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.478 seconds
+[2026-03-27T20:56:34.456+0000] {processor.py:186} INFO - Started process (PID=492) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:56:34.459+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:56:34.465+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:56:34.464+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:56:34.806+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:56:34.855+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:56:34.854+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:56:34.908+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:56:34.907+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:56:34.944+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.508 seconds
+[2026-03-27T20:57:05.613+0000] {processor.py:186} INFO - Started process (PID=498) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:57:05.616+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:57:05.621+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:57:05.620+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:57:05.969+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:57:06.026+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:57:06.026+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:57:06.072+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:57:06.072+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:57:06.121+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.521 seconds
+[2026-03-27T20:57:36.812+0000] {processor.py:186} INFO - Started process (PID=504) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:57:36.815+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:57:36.822+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:57:36.821+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:57:37.190+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:57:37.236+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:57:37.236+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:57:37.274+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:57:37.274+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:57:37.314+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.520 seconds
+[2026-03-27T20:58:07.684+0000] {processor.py:186} INFO - Started process (PID=510) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:58:07.686+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:58:07.691+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:58:07.690+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:58:08.083+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:58:08.148+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:58:08.148+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:58:08.189+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:58:08.189+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:58:08.232+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.560 seconds
+[2026-03-27T20:58:39.049+0000] {processor.py:186} INFO - Started process (PID=516) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:58:39.052+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:58:39.056+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:58:39.056+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:58:39.419+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T20:58:39.473+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:58:39.472+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:58:39.520+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:58:39.519+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:58:39.559+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.524 seconds
+[2026-03-27T23:59:06.443+0000] {processor.py:186} INFO - Started process (PID=525) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T23:59:06.458+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T23:59:06.487+0000] {logging_mixin.py:190} INFO - [2026-03-27T23:59:06.476+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T23:59:06.797+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py
+[2026-03-27T23:59:06.972+0000] {logging_mixin.py:190} INFO - [2026-03-27T23:59:06.971+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T23:59:07.159+0000] {logging_mixin.py:190} INFO - [2026-03-27T23:59:07.158+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T23:59:07.260+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/UPSERT_GD_TABLE.py took 0.862 seconds

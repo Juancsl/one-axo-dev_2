@@ -1,0 +1,68 @@
+[2026-03-31T00:33:53.421+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: kafka_dlq_consumer_test.consume_kafka manual__2026-03-31T00:33:51.525917+00:00 [queued]>
+[2026-03-31T00:33:53.479+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: kafka_dlq_consumer_test.consume_kafka manual__2026-03-31T00:33:51.525917+00:00 [queued]>
+[2026-03-31T00:33:53.491+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-03-31T00:33:53.576+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): consume_kafka> on 2026-03-31 00:33:51.525917+00:00
+[2026-03-31T00:33:53.618+0000] {standard_task_runner.py:60} INFO - Started process 1165 to run task
+[2026-03-31T00:33:53.664+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'kafka_dlq_consumer_test', 'consume_kafka', 'manual__2026-03-31T00:33:51.525917+00:00', '--job-id', '56', '--raw', '--subdir', 'DAGS_FOLDER/kafka_dlq_consumer_test.py', '--cfg-path', '/tmp/tmpwk3losae']
+[2026-03-31T00:33:53.707+0000] {standard_task_runner.py:88} INFO - Job 56: Subtask consume_kafka
+[2026-03-31T00:33:54.006+0000] {task_command.py:423} INFO - Running <TaskInstance: kafka_dlq_consumer_test.consume_kafka manual__2026-03-31T00:33:51.525917+00:00 [running]> on host 67a99ba3244a
+[2026-03-31T00:33:54.271+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='kafka_dlq_consumer_test' AIRFLOW_CTX_TASK_ID='consume_kafka' AIRFLOW_CTX_EXECUTION_DATE='2026-03-31T00:33:51.525917+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-31T00:33:51.525917+00:00'
+[2026-03-31T00:33:54.379+0000] {conn.py:380} INFO - <BrokerConnection node_id=bootstrap-0 host=b-1.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connecting> [IPv4 ('10.21.1.14', 9096)]>: connecting to b-1.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 [('10.21.1.14', 9096) IPv4]
+[2026-03-31T00:33:54.381+0000] {conn.py:1205} INFO - Probing node bootstrap-0 broker version
+[2026-03-31T00:33:54.409+0000] {conn.py:476} INFO - <BrokerConnection node_id=bootstrap-0 host=b-1.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <handshake> [IPv4 ('10.21.1.14', 9096)]>: Loading system default SSL CAs from ('/usr/lib/ssl/cert.pem', '/usr/lib/ssl/certs', 'SSL_CERT_FILE', '/usr/lib/ssl/cert.pem', 'SSL_CERT_DIR', '/usr/lib/ssl/certs')
+[2026-03-31T00:33:55.144+0000] {conn.py:706} INFO - <BrokerConnection node_id=bootstrap-0 host=b-1.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <authenticating> [IPv4 ('10.21.1.14', 9096)]>: Authenticated as kafkauser via SCRAM-SHA-512
+[2026-03-31T00:33:55.145+0000] {conn.py:445} INFO - <BrokerConnection node_id=bootstrap-0 host=b-1.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <authenticating> [IPv4 ('10.21.1.14', 9096)]>: Connection complete.
+[2026-03-31T00:33:55.377+0000] {conn.py:1267} INFO - Broker version identified as 2.5.0
+[2026-03-31T00:33:55.378+0000] {conn.py:1268} INFO - Set configuration api_version=(2, 5, 0) to skip auto check_version requests on startup
+[2026-03-31T00:33:55.382+0000] {subscription_state.py:171} INFO - Updating subscribed topics to: ('TP_INT_DISP_ZARMAS10',)
+[2026-03-31T00:33:55.384+0000] {logging_mixin.py:188} INFO -  Conectado a Kafka ,todo bien
+[2026-03-31T00:33:55.459+0000] {conn.py:380} INFO - <BrokerConnection node_id=bootstrap-1 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connecting> [IPv4 ('10.21.8.162', 9096)]>: connecting to b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 [('10.21.8.162', 9096) IPv4]
+[2026-03-31T00:33:55.478+0000] {conn.py:476} INFO - <BrokerConnection node_id=bootstrap-1 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <handshake> [IPv4 ('10.21.8.162', 9096)]>: Loading system default SSL CAs from ('/usr/lib/ssl/cert.pem', '/usr/lib/ssl/certs', 'SSL_CERT_FILE', '/usr/lib/ssl/cert.pem', 'SSL_CERT_DIR', '/usr/lib/ssl/certs')
+[2026-03-31T00:33:55.533+0000] {cluster.py:371} INFO - Group coordinator for GRP_TP_INT_DISP_ZARMAS10_TEST_V1 is ('coordinator-3', 'b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com', 9096, None)
+[2026-03-31T00:33:55.534+0000] {base.py:693} INFO - Discovered coordinator coordinator-3 for group GRP_TP_INT_DISP_ZARMAS10_TEST_V1
+[2026-03-31T00:33:55.536+0000] {base.py:741} INFO - Starting new heartbeat thread
+[2026-03-31T00:33:55.537+0000] {consumer.py:348} INFO - Revoking previously assigned partitions () for group GRP_TP_INT_DISP_ZARMAS10_TEST_V1
+[2026-03-31T00:33:55.542+0000] {conn.py:380} INFO - <BrokerConnection node_id=coordinator-3 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connecting> [IPv4 ('10.21.8.162', 9096)]>: connecting to b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 [('10.21.8.162', 9096) IPv4]
+[2026-03-31T00:33:55.647+0000] {conn.py:476} INFO - <BrokerConnection node_id=coordinator-3 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <handshake> [IPv4 ('10.21.8.162', 9096)]>: Loading system default SSL CAs from ('/usr/lib/ssl/cert.pem', '/usr/lib/ssl/certs', 'SSL_CERT_FILE', '/usr/lib/ssl/cert.pem', 'SSL_CERT_DIR', '/usr/lib/ssl/certs')
+[2026-03-31T00:33:56.242+0000] {conn.py:706} INFO - <BrokerConnection node_id=bootstrap-1 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <authenticating> [IPv4 ('10.21.8.162', 9096)]>: Authenticated as kafkauser via SCRAM-SHA-512
+[2026-03-31T00:33:56.243+0000] {conn.py:445} INFO - <BrokerConnection node_id=bootstrap-1 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <authenticating> [IPv4 ('10.21.8.162', 9096)]>: Connection complete.
+[2026-03-31T00:33:56.586+0000] {conn.py:706} INFO - <BrokerConnection node_id=coordinator-3 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <authenticating> [IPv4 ('10.21.8.162', 9096)]>: Authenticated as kafkauser via SCRAM-SHA-512
+[2026-03-31T00:33:56.587+0000] {conn.py:445} INFO - <BrokerConnection node_id=coordinator-3 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <authenticating> [IPv4 ('10.21.8.162', 9096)]>: Connection complete.
+[2026-03-31T00:33:56.587+0000] {conn.py:919} INFO - <BrokerConnection node_id=bootstrap-0 host=b-1.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connected> [IPv4 ('10.21.1.14', 9096)]>: Closing connection. 
+[2026-03-31T00:33:56.590+0000] {conn.py:919} INFO - <BrokerConnection node_id=bootstrap-1 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connected> [IPv4 ('10.21.8.162', 9096)]>: Closing connection. 
+[2026-03-31T00:33:56.693+0000] {base.py:450} INFO - (Re-)joining group GRP_TP_INT_DISP_ZARMAS10_TEST_V1
+[2026-03-31T00:33:59.809+0000] {base.py:521} INFO - Elected group leader -- performing partition assignments using range
+[2026-03-31T00:33:59.842+0000] {conn.py:380} INFO - <BrokerConnection node_id=1 host=b-1.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connecting> [IPv4 ('10.21.1.14', 9096)]>: connecting to b-1.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 [('10.21.1.14', 9096) IPv4]
+[2026-03-31T00:33:59.856+0000] {conn.py:476} INFO - <BrokerConnection node_id=1 host=b-1.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <handshake> [IPv4 ('10.21.1.14', 9096)]>: Loading system default SSL CAs from ('/usr/lib/ssl/cert.pem', '/usr/lib/ssl/certs', 'SSL_CERT_FILE', '/usr/lib/ssl/cert.pem', 'SSL_CERT_DIR', '/usr/lib/ssl/certs')
+[2026-03-31T00:33:59.929+0000] {base.py:335} INFO - Successfully joined group GRP_TP_INT_DISP_ZARMAS10_TEST_V1 with generation 15
+[2026-03-31T00:33:59.930+0000] {subscription_state.py:257} INFO - Updated partition assignment: [('TP_INT_DISP_ZARMAS10', 0), ('TP_INT_DISP_ZARMAS10', 1), ('TP_INT_DISP_ZARMAS10', 2)]
+[2026-03-31T00:33:59.931+0000] {consumer.py:245} INFO - Setting newly assigned partitions (('TP_INT_DISP_ZARMAS10', 0), ('TP_INT_DISP_ZARMAS10', 1), ('TP_INT_DISP_ZARMAS10', 2)) for group GRP_TP_INT_DISP_ZARMAS10_TEST_V1
+[2026-03-31T00:34:00.777+0000] {conn.py:706} INFO - <BrokerConnection node_id=1 host=b-1.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <authenticating> [IPv4 ('10.21.1.14', 9096)]>: Authenticated as kafkauser via SCRAM-SHA-512
+[2026-03-31T00:34:00.778+0000] {conn.py:445} INFO - <BrokerConnection node_id=1 host=b-1.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <authenticating> [IPv4 ('10.21.1.14', 9096)]>: Connection complete.
+[2026-03-31T00:34:01.162+0000] {conn.py:380} INFO - <BrokerConnection node_id=2 host=b-2.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connecting> [IPv4 ('10.21.19.110', 9096)]>: connecting to b-2.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 [('10.21.19.110', 9096) IPv4]
+[2026-03-31T00:34:01.169+0000] {conn.py:380} INFO - <BrokerConnection node_id=3 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connecting> [IPv4 ('10.21.8.162', 9096)]>: connecting to b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 [('10.21.8.162', 9096) IPv4]
+[2026-03-31T00:34:01.185+0000] {conn.py:476} INFO - <BrokerConnection node_id=2 host=b-2.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <handshake> [IPv4 ('10.21.19.110', 9096)]>: Loading system default SSL CAs from ('/usr/lib/ssl/cert.pem', '/usr/lib/ssl/certs', 'SSL_CERT_FILE', '/usr/lib/ssl/cert.pem', 'SSL_CERT_DIR', '/usr/lib/ssl/certs')
+[2026-03-31T00:34:01.216+0000] {conn.py:476} INFO - <BrokerConnection node_id=3 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <handshake> [IPv4 ('10.21.8.162', 9096)]>: Loading system default SSL CAs from ('/usr/lib/ssl/cert.pem', '/usr/lib/ssl/certs', 'SSL_CERT_FILE', '/usr/lib/ssl/cert.pem', 'SSL_CERT_DIR', '/usr/lib/ssl/certs')
+[2026-03-31T00:34:01.909+0000] {conn.py:706} INFO - <BrokerConnection node_id=2 host=b-2.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <authenticating> [IPv4 ('10.21.19.110', 9096)]>: Authenticated as kafkauser via SCRAM-SHA-512
+[2026-03-31T00:34:01.910+0000] {conn.py:445} INFO - <BrokerConnection node_id=2 host=b-2.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <authenticating> [IPv4 ('10.21.19.110', 9096)]>: Connection complete.
+[2026-03-31T00:34:02.143+0000] {conn.py:706} INFO - <BrokerConnection node_id=3 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <authenticating> [IPv4 ('10.21.8.162', 9096)]>: Authenticated as kafkauser via SCRAM-SHA-512
+[2026-03-31T00:34:02.144+0000] {conn.py:445} INFO - <BrokerConnection node_id=3 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <authenticating> [IPv4 ('10.21.8.162', 9096)]>: Connection complete.
+[2026-03-31T00:34:02.255+0000] {logging_mixin.py:188} INFO - ✅ Mensaje guardado en archivo (offset 10813)
+[2026-03-31T00:34:02.261+0000] {logging_mixin.py:188} INFO - ✅ Mensaje guardado en archivo (offset 10814)
+[2026-03-31T00:34:02.266+0000] {logging_mixin.py:188} INFO - ✅ Mensaje guardado en archivo (offset 10815)
+[2026-03-31T00:34:02.270+0000] {logging_mixin.py:188} INFO - ✅ Mensaje guardado en archivo (offset 10816)
+[2026-03-31T00:34:02.275+0000] {logging_mixin.py:188} INFO - ✅ Mensaje guardado en archivo (offset 10817)
+[2026-03-31T00:34:02.389+0000] {base.py:748} INFO - Stopping heartbeat thread
+[2026-03-31T00:34:02.399+0000] {base.py:773} INFO - Leaving consumer group (GRP_TP_INT_DISP_ZARMAS10_TEST_V1).
+[2026-03-31T00:34:02.515+0000] {conn.py:919} INFO - <BrokerConnection node_id=coordinator-3 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connected> [IPv4 ('10.21.8.162', 9096)]>: Closing connection. 
+[2026-03-31T00:34:02.518+0000] {conn.py:919} INFO - <BrokerConnection node_id=1 host=b-1.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connected> [IPv4 ('10.21.1.14', 9096)]>: Closing connection. 
+[2026-03-31T00:34:02.520+0000] {future.py:79} ERROR - Fetch to node 1 failed: Cancelled: <BrokerConnection node_id=1 host=b-1.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connected> [IPv4 ('10.21.1.14', 9096)]>
+[2026-03-31T00:34:02.521+0000] {conn.py:919} INFO - <BrokerConnection node_id=2 host=b-2.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connected> [IPv4 ('10.21.19.110', 9096)]>: Closing connection. 
+[2026-03-31T00:34:02.523+0000] {conn.py:919} INFO - <BrokerConnection node_id=3 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connected> [IPv4 ('10.21.8.162', 9096)]>: Closing connection. 
+[2026-03-31T00:34:02.525+0000] {future.py:79} ERROR - Fetch to node 3 failed: Cancelled: <BrokerConnection node_id=3 host=b-3.oneaxokafkaqa.5ha5aj.c20.kafka.us-east-1.amazonaws.com:9096 <connected> [IPv4 ('10.21.8.162', 9096)]>
+[2026-03-31T00:34:02.540+0000] {logging_mixin.py:188} INFO - ✅ Total mensajes leídos: 5
+[2026-03-31T00:34:02.543+0000] {logging_mixin.py:188} INFO - ✅ Archivo destino: /opt/***/data/mensajes_dlq.json
+[2026-03-31T00:34:02.545+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-31T00:34:02.560+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=kafka_dlq_consumer_test, task_id=consume_kafka, execution_date=20260331T003351, start_date=20260331T003353, end_date=20260331T003402
+[2026-03-31T00:34:02.619+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-31T00:34:02.665+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

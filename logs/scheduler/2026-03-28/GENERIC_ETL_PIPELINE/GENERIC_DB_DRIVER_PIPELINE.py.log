@@ -1,0 +1,1170 @@
+[2026-03-28T04:05:25.529+0000] {processor.py:186} INFO - Started process (PID=526) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:05:25.551+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:05:25.571+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:05:25.566+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:05:26.769+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:05:26.694+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:05:26.789+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:05:26.997+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 1.522 seconds
+[2026-03-28T04:05:57.506+0000] {processor.py:186} INFO - Started process (PID=533) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:05:57.515+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:05:57.539+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:05:57.537+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:05:58.058+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:05:57.987+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:05:58.078+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:05:58.204+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.766 seconds
+[2026-03-28T04:06:28.552+0000] {processor.py:186} INFO - Started process (PID=538) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:06:28.557+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:06:28.571+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:06:28.569+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:06:29.076+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:06:29.020+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:06:29.098+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:06:29.212+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.698 seconds
+[2026-03-28T04:06:59.673+0000] {processor.py:186} INFO - Started process (PID=544) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:06:59.676+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:06:59.681+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:06:59.680+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:07:00.033+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:06:59.980+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:07:00.043+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:07:00.100+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.445 seconds
+[2026-03-28T04:07:30.469+0000] {processor.py:186} INFO - Started process (PID=550) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:07:30.472+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:07:30.479+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:07:30.477+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:07:30.884+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:07:30.815+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:07:30.904+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:07:30.976+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.523 seconds
+[2026-03-28T04:08:01.616+0000] {processor.py:186} INFO - Started process (PID=557) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:08:01.619+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:08:01.626+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:08:01.625+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:08:01.999+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:08:01.955+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:08:02.006+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:08:02.059+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.460 seconds
+[2026-03-28T04:08:32.318+0000] {processor.py:186} INFO - Started process (PID=564) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:08:32.321+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:08:32.328+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:08:32.327+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:08:32.755+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:08:32.706+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:08:32.784+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:08:32.851+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.550 seconds
+[2026-03-28T04:09:03.331+0000] {processor.py:186} INFO - Started process (PID=570) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:09:03.333+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:09:03.339+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:09:03.339+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:09:03.763+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:09:03.686+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:09:03.786+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:09:03.846+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.527 seconds
+[2026-03-28T04:09:34.403+0000] {processor.py:186} INFO - Started process (PID=577) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:09:34.407+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:09:34.414+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:09:34.413+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:09:35.098+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:09:35.023+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:09:35.120+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:09:35.177+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.791 seconds
+[2026-03-28T04:10:05.680+0000] {processor.py:186} INFO - Started process (PID=583) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:10:05.682+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:10:05.688+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:10:05.687+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:10:06.365+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:10:06.291+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:10:06.387+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:10:06.452+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.791 seconds
+[2026-03-28T04:10:37.077+0000] {processor.py:186} INFO - Started process (PID=589) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:10:37.080+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:10:37.085+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:10:37.084+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:10:37.784+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:10:37.706+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:10:37.807+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:10:37.861+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.796 seconds
+[2026-03-28T04:11:08.305+0000] {processor.py:186} INFO - Started process (PID=595) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:11:08.307+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:11:08.313+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:11:08.313+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:11:09.007+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:11:08.927+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:11:09.030+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:11:09.096+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.806 seconds
+[2026-03-28T04:11:39.303+0000] {processor.py:186} INFO - Started process (PID=601) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:11:39.306+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:11:39.311+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:11:39.310+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:11:39.973+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:11:39.895+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:11:39.993+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:11:40.047+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.761 seconds
+[2026-03-28T04:12:10.800+0000] {processor.py:186} INFO - Started process (PID=607) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:12:10.802+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:12:10.808+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:12:10.807+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:12:11.510+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:12:11.447+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:12:11.527+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:12:11.577+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.793 seconds
+[2026-03-28T04:12:42.482+0000] {processor.py:186} INFO - Started process (PID=613) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:12:42.485+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:12:42.490+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:12:42.489+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:12:43.019+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:12:42.968+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:12:43.037+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:12:43.085+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.618 seconds
+[2026-03-28T04:13:13.741+0000] {processor.py:186} INFO - Started process (PID=620) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:13:13.744+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:13:13.750+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:13:13.749+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:13:14.377+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:13:14.324+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:13:14.396+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:13:14.439+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.716 seconds
+[2026-03-28T04:13:45.223+0000] {processor.py:186} INFO - Started process (PID=626) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:13:45.226+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:13:45.233+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:13:45.232+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:13:45.696+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:13:45.631+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:13:45.718+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:13:45.788+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.579 seconds
+[2026-03-28T04:14:16.208+0000] {processor.py:186} INFO - Started process (PID=632) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:14:16.213+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:14:16.225+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:14:16.224+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:14:16.629+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:14:16.577+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:14:16.646+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:14:16.706+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.528 seconds
+[2026-03-28T04:14:47.200+0000] {processor.py:186} INFO - Started process (PID=638) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:14:47.202+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:14:47.211+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:14:47.210+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:14:47.589+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:14:47.544+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:14:47.602+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:14:47.667+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.485 seconds
+[2026-03-28T04:15:18.455+0000] {processor.py:186} INFO - Started process (PID=644) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:15:18.457+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:15:18.463+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:15:18.462+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:15:18.882+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:15:18.831+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:15:18.906+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:15:18.968+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.528 seconds
+[2026-03-28T04:15:49.489+0000] {processor.py:186} INFO - Started process (PID=650) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:15:49.491+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:15:49.496+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:15:49.495+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:15:49.939+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:15:49.880+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:15:49.957+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:15:50.007+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.530 seconds
+[2026-03-28T04:16:20.650+0000] {processor.py:186} INFO - Started process (PID=656) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:16:20.653+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:16:20.658+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:16:20.658+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:16:21.060+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:16:20.999+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:16:21.079+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:16:21.146+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.511 seconds
+[2026-03-28T04:16:51.737+0000] {processor.py:186} INFO - Started process (PID=662) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:16:51.740+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:16:51.745+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:16:51.744+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:16:52.153+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:16:52.099+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:16:52.171+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:16:52.227+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.502 seconds
+[2026-03-28T04:17:22.788+0000] {processor.py:186} INFO - Started process (PID=668) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:17:22.790+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:17:22.796+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:17:22.795+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:17:23.237+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:17:23.173+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:17:23.257+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:17:23.314+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.542 seconds
+[2026-03-28T04:17:53.939+0000] {processor.py:186} INFO - Started process (PID=674) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:17:53.941+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:17:53.946+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:17:53.945+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:17:54.353+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:17:54.306+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:17:54.368+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:17:54.413+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.487 seconds
+[2026-03-28T04:18:24.640+0000] {processor.py:186} INFO - Started process (PID=680) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:18:24.642+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:18:24.648+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:18:24.647+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:18:25.075+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:18:25.023+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:18:25.094+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:18:25.152+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.531 seconds
+[2026-03-28T04:18:55.359+0000] {processor.py:186} INFO - Started process (PID=686) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:18:55.361+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:18:55.366+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:18:55.366+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:18:55.804+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:18:55.743+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:18:55.823+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:18:55.878+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.531 seconds
+[2026-03-28T04:19:26.412+0000] {processor.py:186} INFO - Started process (PID=692) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:19:26.415+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:19:26.421+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:19:26.420+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:19:26.909+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:19:26.865+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:19:26.923+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:19:26.983+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.589 seconds
+[2026-03-28T04:19:57.676+0000] {processor.py:186} INFO - Started process (PID=698) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:19:57.679+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:19:57.684+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:19:57.683+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:19:58.102+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:19:58.043+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:19:58.120+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:19:58.176+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.514 seconds
+[2026-03-28T04:20:28.425+0000] {processor.py:186} INFO - Started process (PID=704) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:20:28.427+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:20:28.433+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:20:28.432+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:20:29.043+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:20:28.994+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:20:29.055+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:20:29.127+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.719 seconds
+[2026-03-28T04:20:59.531+0000] {processor.py:186} INFO - Started process (PID=710) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:20:59.534+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:20:59.541+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:20:59.540+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:21:00.160+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:21:00.112+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:21:00.169+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:21:00.225+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.711 seconds
+[2026-03-28T04:21:30.771+0000] {processor.py:186} INFO - Started process (PID=716) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:21:30.773+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:21:30.778+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:21:30.777+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:21:31.205+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:21:31.146+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:21:31.223+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:21:31.300+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.544 seconds
+[2026-03-28T04:22:01.708+0000] {processor.py:186} INFO - Started process (PID=722) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:22:01.710+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:22:01.717+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:22:01.716+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:22:02.065+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:22:02.011+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:22:02.081+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:22:02.162+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.480 seconds
+[2026-03-28T04:22:32.834+0000] {processor.py:186} INFO - Started process (PID=728) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:22:32.836+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:22:32.843+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:22:32.841+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:22:33.242+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:22:33.196+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:22:33.259+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:22:33.316+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.498 seconds
+[2026-03-28T04:23:03.525+0000] {processor.py:186} INFO - Started process (PID=734) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:23:03.527+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:23:03.532+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:23:03.532+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:23:03.988+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:23:03.926+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:23:04.005+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:23:04.057+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.546 seconds
+[2026-03-28T04:23:34.732+0000] {processor.py:186} INFO - Started process (PID=740) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:23:34.734+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:23:34.741+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:23:34.740+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:23:35.272+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:23:35.205+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:23:35.289+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:23:35.373+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.660 seconds
+[2026-03-28T04:24:06.028+0000] {processor.py:186} INFO - Started process (PID=746) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:24:06.030+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:24:06.036+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:24:06.035+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:24:06.476+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:24:06.416+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:24:06.498+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:24:06.564+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.556 seconds
+[2026-03-28T04:24:36.953+0000] {processor.py:186} INFO - Started process (PID=752) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:24:36.956+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:24:36.963+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:24:36.961+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:24:37.376+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:24:37.326+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:24:37.395+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:24:37.446+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.509 seconds
+[2026-03-28T04:25:07.927+0000] {processor.py:186} INFO - Started process (PID=758) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:25:07.929+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:25:07.935+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:25:07.934+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:25:08.400+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:25:08.341+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:25:08.425+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:25:08.491+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.579 seconds
+[2026-03-28T04:25:38.780+0000] {processor.py:186} INFO - Started process (PID=764) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:25:38.782+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:25:38.787+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:25:38.786+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:25:39.203+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:25:39.155+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:25:39.221+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:25:39.269+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.501 seconds
+[2026-03-28T04:26:09.862+0000] {processor.py:186} INFO - Started process (PID=770) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:26:09.864+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:26:09.869+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:26:09.869+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:26:10.289+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:26:10.238+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:26:10.306+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:26:10.349+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.501 seconds
+[2026-03-28T04:26:40.874+0000] {processor.py:186} INFO - Started process (PID=776) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:26:40.878+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:26:40.886+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:26:40.885+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:26:41.513+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:26:41.438+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:26:41.540+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:26:41.611+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.758 seconds
+[2026-03-28T04:27:12.455+0000] {processor.py:186} INFO - Started process (PID=782) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:27:12.459+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:27:12.473+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:27:12.471+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:27:13.051+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:27:12.986+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:27:13.072+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:27:13.141+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.715 seconds
+[2026-03-28T04:27:43.757+0000] {processor.py:186} INFO - Started process (PID=788) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:27:43.760+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:27:43.766+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:27:43.765+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:27:44.191+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:27:44.141+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:27:44.209+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:27:44.260+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.515 seconds
+[2026-03-28T04:28:14.671+0000] {processor.py:186} INFO - Started process (PID=794) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:28:14.674+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:28:14.680+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:28:14.679+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:28:15.081+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:28:15.019+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:28:15.090+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:28:15.156+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.501 seconds
+[2026-03-28T04:28:45.385+0000] {processor.py:186} INFO - Started process (PID=800) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:28:45.387+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:28:45.392+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:28:45.391+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:28:45.798+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:28:45.746+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:28:45.816+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:28:45.865+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.496 seconds
+[2026-03-28T04:29:16.181+0000] {processor.py:186} INFO - Started process (PID=806) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:29:16.183+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:29:16.190+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:29:16.189+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:29:16.597+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:29:16.549+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:29:16.618+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:29:16.677+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.508 seconds
+[2026-03-28T04:29:46.883+0000] {processor.py:186} INFO - Started process (PID=812) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:29:46.887+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:29:46.895+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:29:46.894+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:29:47.463+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:29:47.386+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:29:47.488+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:29:47.560+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.695 seconds
+[2026-03-28T04:30:17.776+0000] {processor.py:186} INFO - Started process (PID=819) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:30:17.781+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:30:17.791+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:30:17.790+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:30:18.471+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:30:18.391+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:30:18.497+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:30:18.575+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.822 seconds
+[2026-03-28T04:30:49.411+0000] {processor.py:186} INFO - Started process (PID=825) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:30:49.417+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:30:49.432+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:30:49.430+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:30:50.017+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:30:49.957+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:30:50.037+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:30:50.105+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.721 seconds
+[2026-03-28T04:31:20.501+0000] {processor.py:186} INFO - Started process (PID=831) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:31:20.504+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:31:20.511+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:31:20.510+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:31:21.242+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:31:21.167+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:31:21.263+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:31:21.323+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.840 seconds
+[2026-03-28T04:31:52.073+0000] {processor.py:186} INFO - Started process (PID=837) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:31:52.076+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:31:52.084+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:31:52.083+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:31:53.100+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:31:53.025+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:31:53.124+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:31:53.214+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 1.162 seconds
+[2026-03-28T04:32:23.957+0000] {processor.py:186} INFO - Started process (PID=843) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:32:23.961+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:32:23.968+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:32:23.967+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:32:24.695+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:32:24.618+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:32:24.718+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:32:24.784+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.845 seconds
+[2026-03-28T04:32:55.384+0000] {processor.py:186} INFO - Started process (PID=849) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:32:55.387+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:32:55.395+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:32:55.394+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:32:56.154+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:32:56.076+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:32:56.176+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:32:56.242+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.877 seconds
+[2026-03-28T04:33:26.877+0000] {processor.py:186} INFO - Started process (PID=855) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:33:26.882+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:33:26.891+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:33:26.890+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:33:27.646+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:33:27.576+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:33:27.666+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:33:27.765+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.918 seconds
+[2026-03-28T04:33:58.782+0000] {processor.py:186} INFO - Started process (PID=861) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:33:58.786+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:33:58.796+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:33:58.795+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:33:59.602+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:33:59.517+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:33:59.629+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:33:59.707+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.946 seconds
+[2026-03-28T04:34:29.929+0000] {processor.py:186} INFO - Started process (PID=867) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:34:29.932+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:34:29.939+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:34:29.938+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:34:30.624+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:34:30.553+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:34:30.643+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:34:30.710+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.798 seconds
+[2026-03-28T04:35:01.658+0000] {processor.py:186} INFO - Started process (PID=873) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:35:01.662+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:35:01.678+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:35:01.676+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:35:02.431+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:35:02.335+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:35:02.459+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:35:02.557+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.926 seconds
+[2026-03-28T04:35:33.249+0000] {processor.py:186} INFO - Started process (PID=879) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:35:33.253+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:35:33.264+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:35:33.263+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:35:33.974+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:35:33.903+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:35:33.996+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:35:34.076+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.856 seconds
+[2026-03-28T04:36:04.473+0000] {processor.py:186} INFO - Started process (PID=885) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:36:04.477+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:36:04.485+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:36:04.483+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:36:05.209+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:36:05.133+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:36:05.231+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:36:05.296+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.843 seconds
+[2026-03-28T04:36:35.507+0000] {processor.py:186} INFO - Started process (PID=891) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:36:35.510+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:36:35.518+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:36:35.517+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:36:36.245+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:36:36.170+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:36:36.266+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:36:36.340+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.851 seconds
+[2026-03-28T04:37:06.906+0000] {processor.py:186} INFO - Started process (PID=897) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:37:06.910+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:37:06.917+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:37:06.916+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:37:07.655+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:37:07.579+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:37:07.675+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:37:07.741+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.853 seconds
+[2026-03-28T04:37:38.171+0000] {processor.py:186} INFO - Started process (PID=903) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:37:38.176+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:37:38.183+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:37:38.182+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:37:38.946+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:37:38.856+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:37:38.978+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:37:39.062+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.912 seconds
+[2026-03-28T04:38:10.081+0000] {processor.py:186} INFO - Started process (PID=909) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:38:10.084+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:38:10.090+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:38:10.089+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:38:10.683+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:38:10.632+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:38:10.699+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:38:10.759+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.698 seconds
+[2026-03-28T04:38:41.039+0000] {processor.py:186} INFO - Started process (PID=915) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:38:41.043+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-03-28T04:38:41.050+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:38:41.049+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:38:41.728+0000] {logging_mixin.py:190} INFO - [2026-03-28T04:38:41.656+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py", line 23, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 5, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.parsers import ensure_list, get_path_value, parse_input_bytes
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/parsers.py", line 6, in <module>
+    import xmltodict
+ModuleNotFoundError: No module named 'xmltodict'
+[2026-03-28T04:38:41.749+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-03-28T04:38:41.815+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.794 seconds

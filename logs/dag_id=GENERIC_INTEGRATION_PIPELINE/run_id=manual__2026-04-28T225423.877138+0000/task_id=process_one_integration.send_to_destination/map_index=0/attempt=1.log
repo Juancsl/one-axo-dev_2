@@ -1,0 +1,87 @@
+[2026-04-28T22:54:52.312+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-28T22:54:52.426+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.send_to_destination manual__2026-04-28T22:54:23.877138+00:00 map_index=0 [queued]>
+[2026-04-28T22:54:52.478+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.send_to_destination manual__2026-04-28T22:54:23.877138+00:00 map_index=0 [queued]>
+[2026-04-28T22:54:52.480+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-28T22:54:52.525+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): process_one_integration.send_to_destination> on 2026-04-28 22:54:23.877138+00:00
+[2026-04-28T22:54:52.540+0000] {standard_task_runner.py:64} INFO - Started process 40103 to run task
+[2026-04-28T22:54:52.551+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'GENERIC_INTEGRATION_PIPELINE', 'process_one_integration.send_to_destination', 'manual__2026-04-28T22:54:23.877138+00:00', '--job-id', '788', '--raw', '--subdir', 'DAGS_FOLDER/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py', '--cfg-path', '/tmp/tmp1tl80fef', '--map-index', '0']
+[2026-04-28T22:54:52.554+0000] {standard_task_runner.py:91} INFO - Job 788: Subtask process_one_integration.send_to_destination
+[2026-04-28T22:54:52.775+0000] {task_command.py:426} INFO - Running <TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.send_to_destination manual__2026-04-28T22:54:23.877138+00:00 map_index=0 [running]> on host f03351dc15fe
+[2026-04-28T22:54:53.124+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='GENERIC_INTEGRATION_PIPELINE' AIRFLOW_CTX_TASK_ID='process_one_integration.send_to_destination' AIRFLOW_CTX_EXECUTION_DATE='2026-04-28T22:54:23.877138+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-28T22:54:23.877138+00:00'
+[2026-04-28T22:54:53.131+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-28T22:54:53.611+0000] {base.py:84} INFO - Using connection ID 'one_axo_s3' for task execution.
+[2026-04-28T22:54:53.612+0000] {connection_wrapper.py:384} INFO - AWS Connection (conn_id='one_axo_s3', conn_type='aws') credentials retrieved from login and password.
+[2026-04-28T22:54:54.314+0000] {base.py:84} INFO - Using connection ID 'one_axo_s3' for task execution.
+[2026-04-28T22:54:54.315+0000] {connection_wrapper.py:384} INFO - AWS Connection (conn_id='one_axo_s3', conn_type='aws') credentials retrieved from login and password.
+[2026-04-28T22:54:54.474+0000] {sftp_sender.py:16} INFO - Iniciando envío a SFTP. Destino: /NonMerch/M033_3000075_20260428225446.xml
+[2026-04-28T22:54:54.511+0000] {base.py:84} INFO - Using connection ID 'sftp_nomerch' for task execution.
+[2026-04-28T22:54:54.512+0000] {ssh.py:302} WARNING - No Host Key Verification. This won't protect against Man-In-The-Middle attacks
+[2026-04-28T22:54:54.646+0000] {transport.py:1909} INFO - Connected (version 2.0, client WingFTPServer)
+[2026-04-28T22:54:55.089+0000] {transport.py:1909} INFO - Authentication (password) successful!
+[2026-04-28T22:54:55.456+0000] {sftp.py:169} INFO - [chan 0] Opened sftp connection (server version 3)
+[2026-04-28T22:54:55.457+0000] {sftp_sender.py:22} INFO - Verificando si el directorio '/NonMerch/' existe...
+[2026-04-28T22:54:55.554+0000] {sftp_sender.py:24} INFO - El directorio ya existe.
+[2026-04-28T22:54:55.554+0000] {sftp_sender.py:32} INFO - Subiendo archivo a /NonMerch/M033_3000075_20260428225446.xml...
+[2026-04-28T22:54:55.886+0000] {sftp_sender.py:34} INFO - Archivo subido con éxito.
+[2026-04-28T22:54:55.888+0000] {sftp.py:169} INFO - [chan 0] sftp session closed.
+[2026-04-28T22:54:55.891+0000] {sftp_sender.py:16} INFO - Iniciando envío a SFTP. Destino: /NonMerch/M033_3000075_20260428225446.xlsx
+[2026-04-28T22:54:55.987+0000] {base.py:84} INFO - Using connection ID 'sftp_nomerch' for task execution.
+[2026-04-28T22:54:55.988+0000] {ssh.py:302} WARNING - No Host Key Verification. This won't protect against Man-In-The-Middle attacks
+[2026-04-28T22:54:56.144+0000] {transport.py:1909} INFO - Connected (version 2.0, client WingFTPServer)
+[2026-04-28T22:54:56.660+0000] {transport.py:1909} INFO - Authentication (password) successful!
+[2026-04-28T22:54:57.001+0000] {sftp.py:169} INFO - [chan 0] Opened sftp connection (server version 3)
+[2026-04-28T22:54:57.002+0000] {sftp_sender.py:22} INFO - Verificando si el directorio '/NonMerch/' existe...
+[2026-04-28T22:54:57.101+0000] {sftp_sender.py:24} INFO - El directorio ya existe.
+[2026-04-28T22:54:57.102+0000] {sftp_sender.py:32} INFO - Subiendo archivo a /NonMerch/M033_3000075_20260428225446.xlsx...
+[2026-04-28T22:54:57.421+0000] {sftp_sender.py:34} INFO - Archivo subido con éxito.
+[2026-04-28T22:54:57.423+0000] {sftp.py:169} INFO - [chan 0] sftp session closed.
+[2026-04-28T22:54:57.455+0000] {sftp_sender.py:16} INFO - Iniciando envío a SFTP. Destino: /NonMerch/M033_3000075_20260428225450.xml
+[2026-04-28T22:54:57.487+0000] {base.py:84} INFO - Using connection ID 'sftp_nomerch' for task execution.
+[2026-04-28T22:54:57.490+0000] {ssh.py:302} WARNING - No Host Key Verification. This won't protect against Man-In-The-Middle attacks
+[2026-04-28T22:54:57.659+0000] {transport.py:1909} INFO - Connected (version 2.0, client WingFTPServer)
+[2026-04-28T22:54:58.116+0000] {transport.py:1909} INFO - Authentication (password) successful!
+[2026-04-28T22:54:58.487+0000] {sftp.py:169} INFO - [chan 0] Opened sftp connection (server version 3)
+[2026-04-28T22:54:58.490+0000] {sftp_sender.py:22} INFO - Verificando si el directorio '/NonMerch/' existe...
+[2026-04-28T22:54:58.593+0000] {sftp_sender.py:24} INFO - El directorio ya existe.
+[2026-04-28T22:54:58.594+0000] {sftp_sender.py:32} INFO - Subiendo archivo a /NonMerch/M033_3000075_20260428225450.xml...
+[2026-04-28T22:54:58.940+0000] {sftp_sender.py:34} INFO - Archivo subido con éxito.
+[2026-04-28T22:54:58.942+0000] {sftp.py:169} INFO - [chan 0] sftp session closed.
+[2026-04-28T22:54:58.945+0000] {sftp_sender.py:16} INFO - Iniciando envío a SFTP. Destino: /NonMerch/M033_3000075_20260428225450.xlsx
+[2026-04-28T22:54:59.033+0000] {base.py:84} INFO - Using connection ID 'sftp_nomerch' for task execution.
+[2026-04-28T22:54:59.035+0000] {ssh.py:302} WARNING - No Host Key Verification. This won't protect against Man-In-The-Middle attacks
+[2026-04-28T22:54:59.187+0000] {transport.py:1909} INFO - Connected (version 2.0, client WingFTPServer)
+[2026-04-28T22:54:59.646+0000] {transport.py:1909} INFO - Authentication (password) successful!
+[2026-04-28T22:55:00.003+0000] {sftp.py:169} INFO - [chan 0] Opened sftp connection (server version 3)
+[2026-04-28T22:55:00.005+0000] {sftp_sender.py:22} INFO - Verificando si el directorio '/NonMerch/' existe...
+[2026-04-28T22:55:00.106+0000] {sftp_sender.py:24} INFO - El directorio ya existe.
+[2026-04-28T22:55:00.107+0000] {sftp_sender.py:32} INFO - Subiendo archivo a /NonMerch/M033_3000075_20260428225450.xlsx...
+[2026-04-28T22:55:00.461+0000] {sftp_sender.py:34} INFO - Archivo subido con éxito.
+[2026-04-28T22:55:00.464+0000] {sftp.py:169} INFO - [chan 0] sftp session closed.
+[2026-04-28T22:55:00.542+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-28T22:55:00.564+0000] {sql.py:495} INFO - Running statement: 
+        INSERT INTO ctrlplane.tbl_integration_log_scm (
+            dag_id,
+            run_id,
+            task_id,
+            integration_id,
+            phase,
+            status,
+            source_file,
+            raw_s3_key,
+            canonical_s3_key,
+            out_s3_key,
+            message,
+            error_message,
+            send_details
+        )
+        VALUES (
+            %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s
+        )
+    , parameters: ('GENERIC_INTEGRATION_PIPELINE', 'manual__2026-04-28T22:54:23.877138+00:00', 'process_one_integration.send_to_destination', 'R092B_NOMERCH', 'SEND', 'SUCCESS', '/data/R092B_NOMERCH/in/CartaPorte NOMERCH_04.xlsx', None, None, 'R092B_NOMERCH/out/R092B_NOMERCH_CartaPorte_NOMERCH_04_20260428_225430.xml', 'Archivo enviado con éxito usando handler: CartaPorteNoMerchSender', None, '{"status": "success", "files_sent": [{"numero_transporte": "3000075", "transportista": "3000075", "tipo_operacion": "NOMERCH", "xml_out_s3_key": "R092B_NOMERCH/out/xml/M033_3000075_20260428225446.xml", "xlsx_out_s3_key": "R092B_NOMERCH/out/xlsx/M033_3000075_20260428225446.xlsx", "xml_result": {"remote_output_path": "/NonMerch/M033_3000075_20260428225446.xml"}, "xlsx_result": {"remote_output_path": "/NonMerch/M033_3000075_20260428225446.xlsx"}}, {"numero_transporte": "3000075", "transportista": "3000075", "tipo_operacion": "NOMERCH", "xml_out_s3_key": "R092B_NOMERCH/out/xml/M033_3000075_20260428225450.xml", "xlsx_out_s3_key": "R092B_NOMERCH/out/xlsx/M033_3000075_20260428225450.xlsx", "xml_result": {"remote_output_path": "/NonMerch/M033_3000075_20260428225450.xml"}, "xlsx_result": {"remote_output_path": "/NonMerch/M033_3000075_20260428225450.xlsx"}}]}')
+[2026-04-28T22:55:00.570+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-28T22:55:00.576+0000] {python.py:237} INFO - Done. Returned value was: {'endpoint_id': 20, 'integration_id': 'R092B_NOMERCH', 'source_file': '/data/R092B_NOMERCH/in/CartaPorte NOMERCH_04.xlsx', 'filename': 'CartaPorte NOMERCH_04.xlsx', 'raw_s3_key': 'staged/LOCAL_SFTP_R092B_NOMERCH_SOURCE/20260428_225430_CartaPorte NOMERCH_04.xlsx', 'timestamp': '20260428_225430', 'safe_filename': 'CartaPorte_NOMERCH_04', 'runtime_config': {'integration_id': 'R092B_NOMERCH', 'source_format': 'xlsx', 'target_format': 'json', 'engine_mode': 'generic', 'handler_module_path': None, 'handler_class': None, 'parser_config': {'header_row': 1, 'sheet_name': 'Hoja1'}, 'entities_config': [{'model_key': 'ExcelRow', 'entity_key': 'ExcelRow', 'entity_kind': 'repeat', 'source_path': '.', 'relative_to_entity_key': None}], 'models_config': {'ExcelRow': {'fields': [{'name': 'BURKS', 'type': 'str', 'default': '', 'required': False}, {'name': 'Transportista', 'type': 'str', 'default': '', 'required': True}, {'name': 'IdOrigen', 'type': 'str', 'default': '', 'required': True}, {'name': 'FechaHoraSalida', 'type': 'str', 'default': '', 'required': True}, {'name': 'IdDestino', 'type': 'str', 'default': '', 'required': True}, {'name': 'Producto', 'type': 'str', 'default': '', 'required': False}, {'name': 'BienesTransp', 'type': 'str', 'default': '', 'required': True}, {'name': 'Pedimento', 'type': 'str', 'default': '', 'required': False}, {'name': 'Cantidad', 'type': 'decimal', 'default': 0, 'required': True}, {'name': 'ValorMercancia', 'type': 'decimal', 'default': 0, 'required': True}, {'name': 'Unidad', 'type': 'str', 'default': '', 'required': True}, {'name': 'PesoEnKg', 'type': 'decimal', 'default': 0, 'required': True}]}, 'canonical_line': {'fields': [{'name': 'BURKS', 'type': 'str', 'default': '', 'required': False}, {'name': 'NumeroTransporte', 'type': 'str', 'default': '', 'required': False}, {'name': 'NumeroTransporte_GD', 'type': 'str', 'default': '', 'required': False}, {'name': 'Transportista', 'type': 'str', 'default': '', 'required': False}, {'name': 'Idorigen', 'type': 'str', 'default': '', 'required': False}, {'name': 'FechaHoraSalida', 'type': 'str', 'default': '', 'required': False}, {'name': 'IDDestino', 'type': 'str', 'default': '', 'required': False}, {'name': 'NumPedimento', 'type': 'str', 'default': '', 'required': False}, {'name': 'BienesTransp', 'type': 'str', 'default': '', 'required': False}, {'name': 'ClaveUnidad', 'type': 'str', 'default': '', 'required': False}, {'name': 'Unidad', 'type': 'str', 'default': '', 'required': False}, {'name': 'PesoEnKg', 'type': 'decimal', 'default': 0, 'required': False}, {'name': 'Cantidad', 'type': 'decimal', 'default': 0, 'required': False}, {'name': 'ValorMercancia', 'type': 'decimal', 'default': 0, 'required': False}, {'name': 'Moneda', 'type': 'str', 'default': '', 'required': False}]}}, 'outputs_config': {'final_outputs': [{'output_key': 'DetalleTransporte', 'output_model_key': 'DetalleTransporte', 'source_output_key': 'canonical_line', 'output_handler_class': 'CartaPorteNoMerchPayloadBuilder', 'output_handler_module': 'GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.handlers.cartaporte_nomerch'}], 'canonical_outputs': [{'mappings': [{'required': True, 'source_path': 'ExcelRow.Transportista', 'target_field': 'Transportista', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.IdOrigen', 'target_field': 'Idorigen', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.FechaHoraSalida', 'target_field': 'FechaHoraSalida', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.IdDestino', 'target_field': 'IDDestino', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': False, 'source_path': 'ExcelRow.Pedimento', 'target_field': 'NumPedimento', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.BienesTransp', 'target_field': 'BienesTransp', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.Unidad', 'target_field': 'Unidad', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.PesoEnKg', 'target_field': 'PesoEnKg', 'default_value': 0, 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.Cantidad', 'target_field': 'Cantidad', 'default_value': 0, 'transform_rule': 'identity', 'transform_params': {}}, {'required': True, 'source_path': 'ExcelRow.ValorMercancia', 'target_field': 'ValorMercancia', 'default_value': 0, 'transform_rule': 'identity', 'transform_params': {}}, {'required': False, 'source_path': 'ExcelRow.BURKS', 'target_field': 'BURKS', 'default_value': '', 'transform_rule': 'identity', 'transform_params': {}}], 'output_key': 'canonical_line', 'output_model_key': 'canonical_line', 'iteration_entity_key': 'ExcelRow'}]}, 'business_rules_config': {'enrichments': [], 'validations': [], 'validation_behavior': {'on_error': 'reject_record', 'on_warning': 'reject_record'}}, 'canonical_filename_prefix': 'R092B_NOMERCH', 'output_filename_prefix': 'R092B_NOMERCH', 'delivery_group': None, 'delivery_order': 100, 'target_config': {'sftp_conn_id': 'sftp_nomerch', 'handler_class': 'CartaPorteNoMerchSender', 'handler_module': 'GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.senders.cartaporte_nomerch_sender', 'sftp_output_path': '/NonMerch/'}}, 'canonical_s3_key': 'R092B_NOMERCH/canonical/R092B_NOMERCH_CartaPorte_NOMERCH_04_20260428_225430.json', 'out_s3_key': 'R092B_NOMERCH/out/R092B_NOMERCH_CartaPorte_NOMERCH_04_20260428_225430.xml', 'status': 'success', 'files_sent': [{'numero_transporte': '3000075', 'transportista': '3000075', 'tipo_operacion': 'NOMERCH', 'xml_out_s3_key': 'R092B_NOMERCH/out/xml/M033_3000075_20260428225446.xml', 'xlsx_out_s3_key': 'R092B_NOMERCH/out/xlsx/M033_3000075_20260428225446.xlsx', 'xml_result': {'remote_output_path': '/NonMerch/M033_3000075_20260428225446.xml'}, 'xlsx_result': {'remote_output_path': '/NonMerch/M033_3000075_20260428225446.xlsx'}}, {'numero_transporte': '3000075', 'transportista': '3000075', 'tipo_operacion': 'NOMERCH', 'xml_out_s3_key': 'R092B_NOMERCH/out/xml/M033_3000075_20260428225450.xml', 'xlsx_out_s3_key': 'R092B_NOMERCH/out/xlsx/M033_3000075_20260428225450.xlsx', 'xml_result': {'remote_output_path': '/NonMerch/M033_3000075_20260428225450.xml'}, 'xlsx_result': {'remote_output_path': '/NonMerch/M033_3000075_20260428225450.xlsx'}}]}
+[2026-04-28T22:55:00.579+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-28T22:55:00.762+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=GENERIC_INTEGRATION_PIPELINE, task_id=process_one_integration.send_to_destination, run_id=manual__2026-04-28T22:54:23.877138+00:00, map_index=0, execution_date=20260428T225423, start_date=20260428T225452, end_date=20260428T225500
+[2026-04-28T22:55:00.843+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-04-28T22:55:00.931+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-28T22:55:00.937+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

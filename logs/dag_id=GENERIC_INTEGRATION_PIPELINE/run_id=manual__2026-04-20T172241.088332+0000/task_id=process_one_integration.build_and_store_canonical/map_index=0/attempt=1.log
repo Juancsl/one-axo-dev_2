@@ -1,0 +1,95 @@
+[2026-04-20T17:22:52.276+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-20T17:22:52.371+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_canonical manual__2026-04-20T17:22:41.088332+00:00 map_index=0 [queued]>
+[2026-04-20T17:22:52.411+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_canonical manual__2026-04-20T17:22:41.088332+00:00 map_index=0 [queued]>
+[2026-04-20T17:22:52.414+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-20T17:22:52.452+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): process_one_integration.build_and_store_canonical> on 2026-04-20 17:22:41.088332+00:00
+[2026-04-20T17:22:52.461+0000] {standard_task_runner.py:64} INFO - Started process 5972 to run task
+[2026-04-20T17:22:52.467+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'GENERIC_INTEGRATION_PIPELINE', 'process_one_integration.build_and_store_canonical', 'manual__2026-04-20T17:22:41.088332+00:00', '--job-id', '48', '--raw', '--subdir', 'DAGS_FOLDER/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py', '--cfg-path', '/tmp/tmpv4ggc7ib', '--map-index', '0']
+[2026-04-20T17:22:52.469+0000] {standard_task_runner.py:91} INFO - Job 48: Subtask process_one_integration.build_and_store_canonical
+[2026-04-20T17:22:52.668+0000] {task_command.py:426} INFO - Running <TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_canonical manual__2026-04-20T17:22:41.088332+00:00 map_index=0 [running]> on host 1cac5c33f022
+[2026-04-20T17:22:53.029+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='GENERIC_INTEGRATION_PIPELINE' AIRFLOW_CTX_TASK_ID='process_one_integration.build_and_store_canonical' AIRFLOW_CTX_EXECUTION_DATE='2026-04-20T17:22:41.088332+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-20T17:22:41.088332+00:00'
+[2026-04-20T17:22:53.032+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-20T17:22:53.075+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-20T17:22:53.098+0000] {sql.py:495} INFO - Running statement: 
+        SELECT
+            c.integration_id,
+            c.source_format,
+            c.target_format,
+            c.engine_mode,
+            c.handler_module_path,
+            c.handler_class,
+            c.parser_config,
+            c.entities_config,
+            c.models_config,
+            c.outputs_config,
+            c.business_rules_config,
+            c.canonical_filename_prefix,
+            c.output_filename_prefix,
+            c.delivery_group,
+            c.delivery_order,
+            -- Campos de la tabla de endpoints de destino
+            t.config as target_config
+        FROM scm.int_config_ctl c
+        -- Hacemos JOIN para obtener la configuración del endpoint de destino
+        LEFT JOIN ctrlplane.tbl_cfg_endpoints_airflow t
+          ON c.target_endpoint_id = t.endpoint_id
+        WHERE c.integration_id = %s
+          AND c.active = true
+        LIMIT 1
+    , parameters: ('R092B',)
+[2026-04-20T17:22:53.108+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-20T17:22:53.149+0000] {base.py:84} INFO - Using connection ID 'one_axo_s3' for task execution.
+[2026-04-20T17:22:53.151+0000] {connection_wrapper.py:384} INFO - AWS Connection (conn_id='one_axo_s3', conn_type='aws') credentials retrieved from login and password.
+[2026-04-20T17:22:54.035+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-20T17:22:54.058+0000] {sql.py:495} INFO - Running statement: 
+        INSERT INTO ctrlplane.tbl_integration_log_scm (
+            dag_id,
+            run_id,
+            task_id,
+            integration_id,
+            phase,
+            status,
+            source_file,
+            raw_s3_key,
+            canonical_s3_key,
+            out_s3_key,
+            message,
+            error_message,
+            send_details
+        )
+        VALUES (
+            %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s
+        )
+    , parameters: ('GENERIC_INTEGRATION_PIPELINE', 'manual__2026-04-20T17:22:41.088332+00:00', 'process_one_integration.build_and_store_canonical', 'R092B', 'CANONICAL', 'FAILED', '/data/R092B/122_origen_outbound.xml', 'staged/LOCAL_SFTP_R092B_SOURCE/20260420_172247_122_origen_outbound.xml', None, None, 'Error en fase CANONICAL', "'Variable sap_connector_config does not exist'", None)
+[2026-04-20T17:22:54.066+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-20T17:22:54.076+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-20T17:22:54.077+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/decorators/base.py", line 265, in execute
+    return_value = super().execute(context)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py", line 144, in build_and_store_canonical
+    canonical_payload = build_canonical_payloads_from_bytes(
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 83, in build_canonical_payloads_from_bytes
+    return _process_source_to_canonical(payload, integration_config)
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 145, in _process_source_to_canonical
+    api_creds = Variable.get("sap_connector_config", deserialize_json=True)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable sap_connector_config does not exist'
+[2026-04-20T17:22:54.134+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=GENERIC_INTEGRATION_PIPELINE, task_id=process_one_integration.build_and_store_canonical, run_id=manual__2026-04-20T17:22:41.088332+00:00, map_index=0, execution_date=20260420T172241, start_date=20260420T172252, end_date=20260420T172254
+[2026-04-20T17:22:54.169+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 48 for task process_one_integration.build_and_store_canonical ('Variable sap_connector_config does not exist'; 5972)
+[2026-04-20T17:22:54.207+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-04-20T17:22:54.335+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-20T17:22:54.350+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,38 @@
+[2026-04-18T05:08:05.101+0000] {processor.py:161} INFO - Started process (PID=24424) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py
+[2026-04-18T05:08:05.109+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py for tasks to queue
+[2026-04-18T05:08:05.112+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:05.112+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py
+[2026-04-18T05:08:05.446+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:05.425+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py", line 25, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 2, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.enrichment_registry import apply_enrichments
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/enrichment_registry.py", line 50
+    elem[f"{y["name"]}"] = f"{y["value"]}"
+               ^^^^
+SyntaxError: f-string: unmatched '['
+[2026-04-18T05:08:05.455+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py
+[2026-04-18T05:08:05.601+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py took 0.532 seconds
+[2026-04-18T05:08:40.157+0000] {processor.py:161} INFO - Started process (PID=24489) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py
+[2026-04-18T05:08:40.160+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py for tasks to queue
+[2026-04-18T05:08:40.172+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:40.171+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py
+[2026-04-18T05:08:40.517+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:40.482+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py", line 25, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 2, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.enrichment_registry import apply_enrichments
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/enrichment_registry.py", line 50
+    elem[f"{y["name"]}"] = f"{y["value"]}"
+               ^^^^
+SyntaxError: f-string: unmatched '['
+[2026-04-18T05:08:40.527+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py
+[2026-04-18T05:08:40.687+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE_SEQUENCE.py took 0.582 seconds

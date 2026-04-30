@@ -1,0 +1,68 @@
+[2026-03-30T18:56:05.650+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: file_sensor_dev.esperar_archivo manual__2026-03-30T18:56:04.554409+00:00 [queued]>
+[2026-03-30T18:56:05.672+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: file_sensor_dev.esperar_archivo manual__2026-03-30T18:56:04.554409+00:00 [queued]>
+[2026-03-30T18:56:05.674+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-03-30T18:56:05.701+0000] {taskinstance.py:2191} INFO - Executing <Task(FileSensor): esperar_archivo> on 2026-03-30 18:56:04.554409+00:00
+[2026-03-30T18:56:05.711+0000] {standard_task_runner.py:60} INFO - Started process 525 to run task
+[2026-03-30T18:56:05.719+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'file_sensor_dev', 'esperar_archivo', 'manual__2026-03-30T18:56:04.554409+00:00', '--job-id', '32', '--raw', '--subdir', 'DAGS_FOLDER/file_sensor_dev.py', '--cfg-path', '/tmp/tmpoduj15jn']
+[2026-03-30T18:56:05.725+0000] {standard_task_runner.py:88} INFO - Job 32: Subtask esperar_archivo
+[2026-03-30T18:56:05.852+0000] {task_command.py:423} INFO - Running <TaskInstance: file_sensor_dev.esperar_archivo manual__2026-03-30T18:56:04.554409+00:00 [running]> on host 31e042243a38
+[2026-03-30T18:56:05.997+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='file_sensor_dev' AIRFLOW_CTX_TASK_ID='esperar_archivo' AIRFLOW_CTX_EXECUTION_DATE='2026-03-30T18:56:04.554409+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-30T18:56:04.554409+00:00'
+[2026-03-30T18:56:06.015+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:56:06.016+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:56:16.039+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:56:16.040+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:56:26.060+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:56:26.061+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:56:36.077+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:56:36.078+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:56:46.100+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:56:46.102+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:56:56.120+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:56:56.122+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:57:06.136+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:57:06.139+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:57:16.159+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:57:16.162+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:57:26.174+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:57:26.175+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:57:36.193+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:57:36.195+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:57:46.215+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:57:46.217+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:57:56.239+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:57:56.240+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:58:06.258+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:58:06.259+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:58:16.280+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:58:16.281+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:58:26.294+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:58:26.297+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:58:36.317+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:58:36.318+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:58:46.337+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:58:46.338+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:58:56.358+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:58:56.361+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:59:06.381+0000] {base.py:83} INFO - Using connection ID 'fs_default' for task execution.
+[2026-03-30T18:59:06.383+0000] {filesystem.py:66} INFO - Poking for file /input/test.txt
+[2026-03-30T18:59:12.061+0000] {local_task_job_runner.py:302} WARNING - State of this instance has been externally set to None. Terminating instance.
+[2026-03-30T18:59:12.066+0000] {process_utils.py:131} INFO - Sending 15 to group 525. PIDs of all processes in the group: [525]
+[2026-03-30T18:59:12.067+0000] {process_utils.py:86} INFO - Sending the signal 15 to group 525
+[2026-03-30T18:59:12.068+0000] {taskinstance.py:2450} ERROR - Received SIGTERM. Terminating subprocesses.
+[2026-03-30T18:59:12.080+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/sensors/base.py", line 293, in execute
+    time.sleep(self._get_next_poke_interval(started_at, run_duration, try_number))
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 2452, in signal_handler
+    raise AirflowException("Task received SIGTERM signal")
+airflow.exceptions.AirflowException: Task received SIGTERM signal
+[2026-03-30T18:59:12.084+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=file_sensor_dev, task_id=esperar_archivo, execution_date=20260330T185604, start_date=20260330T185605, end_date=20260330T185912
+[2026-03-30T18:59:12.103+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 32 for task esperar_archivo ((psycopg2.errors.ForeignKeyViolation) insert or update on table "task_fail" violates foreign key constraint "task_fail_ti_fkey"
+DETAIL:  Key (dag_id, task_id, run_id, map_index)=(file_sensor_dev, esperar_archivo, manual__2026-03-30T18:56:04.554409+00:00, -1) is not present in table "task_instance".
+
+[SQL: INSERT INTO task_fail (task_id, dag_id, run_id, map_index, start_date, end_date, duration) VALUES (%(task_id)s, %(dag_id)s, %(run_id)s, %(map_index)s, %(start_date)s, %(end_date)s, %(duration)s) RETURNING task_fail.id]
+[parameters: {'task_id': 'esperar_archivo', 'dag_id': 'file_sensor_dev', 'run_id': 'manual__2026-03-30T18:56:04.554409+00:00', 'map_index': -1, 'start_date': datetime.datetime(2026, 3, 30, 18, 56, 5, 651430, tzinfo=Timezone('UTC')), 'end_date': datetime.datetime(2026, 3, 30, 18, 59, 12, 83980, tzinfo=Timezone('UTC')), 'duration': 186}]
+(Background on this error at: https://sqlalche.me/e/14/gkpj); 525)
+[2026-03-30T18:59:12.121+0000] {process_utils.py:79} INFO - Process psutil.Process(pid=525, status='terminated', exitcode=1, started='18:56:05') (525) terminated with exit code 1

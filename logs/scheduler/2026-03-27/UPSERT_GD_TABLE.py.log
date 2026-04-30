@@ -1,0 +1,169 @@
+[2026-03-27T20:10:35.684+0000] {processor.py:186} INFO - Started process (PID=42) to work on /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:10:35.686+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:10:35.692+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:10:35.691+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:10:35.765+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:10:35.753+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/UPSERT_GD_TABLE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/UPSERT_GD_TABLE.py", line 14, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.api_auth_client import ApiClient
+ModuleNotFoundError: No module named 'GENERIC_ETL_PIPELINE'
+[2026-03-27T20:10:35.770+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:10:35.833+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/UPSERT_GD_TABLE.py took 0.163 seconds
+[2026-03-27T20:11:06.058+0000] {processor.py:186} INFO - Started process (PID=48) to work on /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:11:06.060+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:11:06.065+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:11:06.064+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:11:06.112+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:11:06.101+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/UPSERT_GD_TABLE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/UPSERT_GD_TABLE.py", line 14, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.api_auth_client import ApiClient
+ModuleNotFoundError: No module named 'GENERIC_ETL_PIPELINE'
+[2026-03-27T20:11:06.116+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:11:06.173+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/UPSERT_GD_TABLE.py took 0.127 seconds
+[2026-03-27T20:11:59.325+0000] {processor.py:186} INFO - Started process (PID=42) to work on /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:11:59.327+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:11:59.333+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:11:59.332+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:11:59.379+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:11:59.368+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/UPSERT_GD_TABLE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/UPSERT_GD_TABLE.py", line 14, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.api_auth_client import ApiClient
+ModuleNotFoundError: No module named 'GENERIC_ETL_PIPELINE'
+[2026-03-27T20:11:59.383+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:11:59.434+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/UPSERT_GD_TABLE.py took 0.122 seconds
+[2026-03-27T20:12:30.383+0000] {processor.py:186} INFO - Started process (PID=48) to work on /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:12:30.386+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:12:30.393+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:12:30.392+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:12:30.454+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:12:30.439+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/UPSERT_GD_TABLE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/UPSERT_GD_TABLE.py", line 14, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.api_auth_client import ApiClient
+ModuleNotFoundError: No module named 'GENERIC_ETL_PIPELINE'
+[2026-03-27T20:12:30.459+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:12:30.514+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/UPSERT_GD_TABLE.py took 0.154 seconds
+[2026-03-27T20:13:01.139+0000] {processor.py:186} INFO - Started process (PID=54) to work on /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:13:01.143+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:13:01.150+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:13:01.149+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:13:01.220+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:13:01.204+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/UPSERT_GD_TABLE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/UPSERT_GD_TABLE.py", line 14, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.api_auth_client import ApiClient
+ModuleNotFoundError: No module named 'GENERIC_ETL_PIPELINE'
+[2026-03-27T20:13:01.226+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:13:01.299+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/UPSERT_GD_TABLE.py took 0.182 seconds
+[2026-03-27T20:13:31.803+0000] {processor.py:186} INFO - Started process (PID=60) to work on /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:13:31.805+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:13:31.810+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:13:31.810+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:13:31.859+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:13:31.848+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/UPSERT_GD_TABLE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/UPSERT_GD_TABLE.py", line 14, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.api_auth_client import ApiClient
+ModuleNotFoundError: No module named 'GENERIC_ETL_PIPELINE'
+[2026-03-27T20:13:31.862+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:13:31.922+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/UPSERT_GD_TABLE.py took 0.130 seconds
+[2026-03-27T20:14:02.790+0000] {processor.py:186} INFO - Started process (PID=66) to work on /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:14:02.792+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:14:02.798+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:14:02.797+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:14:02.850+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:14:02.838+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/UPSERT_GD_TABLE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/UPSERT_GD_TABLE.py", line 14, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.api_auth_client import ApiClient
+ModuleNotFoundError: No module named 'GENERIC_ETL_PIPELINE'
+[2026-03-27T20:14:02.855+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:14:02.923+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/UPSERT_GD_TABLE.py took 0.145 seconds
+[2026-03-27T20:14:33.614+0000] {processor.py:186} INFO - Started process (PID=72) to work on /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:14:33.617+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:14:33.624+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:14:33.623+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:14:33.683+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:14:33.669+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/UPSERT_GD_TABLE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/UPSERT_GD_TABLE.py", line 14, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.api_auth_client import ApiClient
+ModuleNotFoundError: No module named 'GENERIC_ETL_PIPELINE'
+[2026-03-27T20:14:33.688+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:14:33.749+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/UPSERT_GD_TABLE.py took 0.154 seconds
+[2026-03-27T20:15:03.938+0000] {processor.py:186} INFO - Started process (PID=78) to work on /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:15:03.941+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:15:03.948+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:15:03.947+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:15:04.010+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:15:03.996+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/UPSERT_GD_TABLE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/UPSERT_GD_TABLE.py", line 14, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.api_auth_client import ApiClient
+ModuleNotFoundError: No module named 'GENERIC_ETL_PIPELINE'
+[2026-03-27T20:15:04.015+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:15:04.075+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/UPSERT_GD_TABLE.py took 0.153 seconds
+[2026-03-27T20:15:34.926+0000] {processor.py:186} INFO - Started process (PID=84) to work on /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:15:34.928+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:15:34.933+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:15:34.932+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:15:34.986+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:15:34.974+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/UPSERT_GD_TABLE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/UPSERT_GD_TABLE.py", line 14, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.api_auth_client import ApiClient
+ModuleNotFoundError: No module named 'GENERIC_ETL_PIPELINE'
+[2026-03-27T20:15:34.990+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:15:35.052+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/UPSERT_GD_TABLE.py took 0.138 seconds
+[2026-03-27T20:16:05.895+0000] {processor.py:186} INFO - Started process (PID=90) to work on /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:16:05.898+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:16:05.906+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:05.904+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:16:05.963+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:05.951+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/UPSERT_GD_TABLE.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/UPSERT_GD_TABLE.py", line 14, in <module>
+    from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.api_auth_client import ApiClient
+ModuleNotFoundError: No module named 'GENERIC_ETL_PIPELINE'
+[2026-03-27T20:16:05.967+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:16:06.038+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/UPSERT_GD_TABLE.py took 0.160 seconds
+[2026-03-27T20:16:36.431+0000] {processor.py:186} INFO - Started process (PID=93) to work on /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:16:36.433+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/UPSERT_GD_TABLE.py for tasks to queue
+[2026-03-27T20:16:36.436+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:36.436+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:16:36.685+0000] {processor.py:925} INFO - DAG(s) 'etl_hybrid_incremental_to_postgres' retrieved from /opt/airflow/dags/UPSERT_GD_TABLE.py
+[2026-03-27T20:16:37.109+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:37.107+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG:etl_hybrid_incremental_to_postgres
+[2026-03-27T20:16:37.131+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:37.130+0000] {override.py:1912} INFO - Created Permission View: can read on DAG:etl_hybrid_incremental_to_postgres
+[2026-03-27T20:16:37.145+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:37.144+0000] {override.py:1912} INFO - Created Permission View: can edit on DAG:etl_hybrid_incremental_to_postgres
+[2026-03-27T20:16:37.163+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:37.162+0000] {override.py:1912} INFO - Created Permission View: menu access on DAG Run:etl_hybrid_incremental_to_postgres
+[2026-03-27T20:16:37.179+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:37.179+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG Run:etl_hybrid_incremental_to_postgres
+[2026-03-27T20:16:37.197+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:37.196+0000] {override.py:1912} INFO - Created Permission View: can read on DAG Run:etl_hybrid_incremental_to_postgres
+[2026-03-27T20:16:37.215+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:37.214+0000] {override.py:1912} INFO - Created Permission View: can create on DAG Run:etl_hybrid_incremental_to_postgres
+[2026-03-27T20:16:37.217+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:37.216+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-27T20:16:37.245+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:37.245+0000] {dag.py:3262} INFO - Creating ORM DAG for etl_hybrid_incremental_to_postgres
+[2026-03-27T20:16:37.271+0000] {logging_mixin.py:190} INFO - [2026-03-27T20:16:37.270+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_hybrid_incremental_to_postgres to 2026-03-26 00:00:00+00:00, run_after=2026-03-27 00:00:00+00:00
+[2026-03-27T20:16:37.325+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/UPSERT_GD_TABLE.py took 0.913 seconds

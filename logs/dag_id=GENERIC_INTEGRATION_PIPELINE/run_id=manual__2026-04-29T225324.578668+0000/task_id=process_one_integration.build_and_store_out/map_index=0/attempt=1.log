@@ -1,0 +1,69 @@
+[2026-04-29T22:53:39.233+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-29T22:53:39.326+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_out manual__2026-04-29T22:53:24.578668+00:00 map_index=0 [queued]>
+[2026-04-29T22:53:39.372+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_out manual__2026-04-29T22:53:24.578668+00:00 map_index=0 [queued]>
+[2026-04-29T22:53:39.374+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-29T22:53:39.406+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): process_one_integration.build_and_store_out> on 2026-04-29 22:53:24.578668+00:00
+[2026-04-29T22:53:39.417+0000] {standard_task_runner.py:64} INFO - Started process 16497 to run task
+[2026-04-29T22:53:39.425+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'GENERIC_INTEGRATION_PIPELINE', 'process_one_integration.build_and_store_out', 'manual__2026-04-29T22:53:24.578668+00:00', '--job-id', '1082', '--raw', '--subdir', 'DAGS_FOLDER/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py', '--cfg-path', '/tmp/tmpaaov3jnt', '--map-index', '0']
+[2026-04-29T22:53:39.428+0000] {standard_task_runner.py:91} INFO - Job 1082: Subtask process_one_integration.build_and_store_out
+[2026-04-29T22:53:39.605+0000] {task_command.py:426} INFO - Running <TaskInstance: GENERIC_INTEGRATION_PIPELINE.process_one_integration.build_and_store_out manual__2026-04-29T22:53:24.578668+00:00 map_index=0 [running]> on host f03351dc15fe
+[2026-04-29T22:53:39.937+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='GENERIC_INTEGRATION_PIPELINE' AIRFLOW_CTX_TASK_ID='process_one_integration.build_and_store_out' AIRFLOW_CTX_EXECUTION_DATE='2026-04-29T22:53:24.578668+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-29T22:53:24.578668+00:00'
+[2026-04-29T22:53:39.940+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-29T22:53:39.978+0000] {base.py:84} INFO - Using connection ID 'one_axo_s3' for task execution.
+[2026-04-29T22:53:39.979+0000] {connection_wrapper.py:384} INFO - AWS Connection (conn_id='one_axo_s3', conn_type='aws') credentials retrieved from login and password.
+[2026-04-29T22:53:40.855+0000] {logging_mixin.py:188} INFO - Usando handler de salida personalizado: CartaPorteNoMerchPayloadBuilder
+[2026-04-29T22:53:42.066+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-29T22:53:42.126+0000] {sql.py:495} INFO - Running statement: 
+        INSERT INTO ctrlplane.tbl_integration_log_scm (
+            dag_id,
+            run_id,
+            task_id,
+            integration_id,
+            phase,
+            status,
+            source_file,
+            raw_s3_key,
+            canonical_s3_key,
+            out_s3_key,
+            message,
+            error_message,
+            send_details
+        )
+        VALUES (
+            %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s
+        )
+    , parameters: ('GENERIC_INTEGRATION_PIPELINE', 'manual__2026-04-29T22:53:24.578668+00:00', 'process_one_integration.build_and_store_out', 'R092B_NOMERCH', 'OUT', 'FAILED', '/data/R092B_NOMERCH/in/CartaPorte NOMERCH_05 1.xlsx', None, 'R092B_NOMERCH/canonical/R092B_NOMERCH_CartaPorte_NOMERCH_05_1_20260429_225330.json', None, 'Error en fase OUT', '500 Server Error: Internal Server Error for url: ***', None)
+[2026-04-29T22:53:42.139+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-04-29T22:53:42.148+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-29T22:53:42.150+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/decorators/base.py", line 265, in execute
+    return_value = super().execute(context)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py", line 258, in build_and_store_out
+    final_payload = build_final_payloads_from_canonical(
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/generic_engine.py", line 105, in build_final_payloads_from_canonical
+    return handler.build(canonical_payloads, integration_config)
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/handlers/cartaporte_nomerch.py", line 536, in build
+    token = get_token()
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/handlers/cartaporte_nomerch.py", line 188, in get_token
+    response.raise_for_status()
+  File "/home/airflow/.local/lib/python3.10/site-packages/requests/models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: ***
+[2026-04-29T22:53:42.268+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=GENERIC_INTEGRATION_PIPELINE, task_id=process_one_integration.build_and_store_out, run_id=manual__2026-04-29T22:53:24.578668+00:00, map_index=0, execution_date=20260429T225324, start_date=20260429T225339, end_date=20260429T225342
+[2026-04-29T22:53:42.330+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 1082 for task process_one_integration.build_and_store_out (500 Server Error: Internal Server Error for url: ***; 16497)
+[2026-04-29T22:53:42.371+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-04-29T22:53:42.565+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-29T22:53:42.584+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

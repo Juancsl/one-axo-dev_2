@@ -1,0 +1,176 @@
+[2026-04-22T17:54:40.475+0000] {processor.py:161} INFO - Started process (PID=165) to work on /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:54:40.478+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/carta_porte_merch_v1.py for tasks to queue
+[2026-04-22T17:54:40.483+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:54:40.482+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:54:43.502+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:54:43.494+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/carta_porte_merch_v1.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/carta_porte_merch_v1.py", line 34, in <module>
+    SAP_CLIENT_SECRET = Variable.get("SAP_CLIENT_SECRET")
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable SAP_CLIENT_SECRET does not exist'
+[2026-04-22T17:54:43.507+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:54:43.541+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/carta_porte_merch_v1.py took 3.086 seconds
+[2026-04-22T17:55:14.768+0000] {processor.py:161} INFO - Started process (PID=261) to work on /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:55:14.770+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/carta_porte_merch_v1.py for tasks to queue
+[2026-04-22T17:55:14.773+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:55:14.772+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:55:16.278+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:55:16.269+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/carta_porte_merch_v1.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/carta_porte_merch_v1.py", line 34, in <module>
+    SAP_CLIENT_SECRET = Variable.get("SAP_CLIENT_SECRET")
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable SAP_CLIENT_SECRET does not exist'
+[2026-04-22T17:55:16.281+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:55:16.316+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/carta_porte_merch_v1.py took 1.563 seconds
+[2026-04-22T17:55:46.431+0000] {processor.py:161} INFO - Started process (PID=332) to work on /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:55:46.433+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/carta_porte_merch_v1.py for tasks to queue
+[2026-04-22T17:55:46.435+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:55:46.435+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:55:47.134+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:55:47.127+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/carta_porte_merch_v1.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/carta_porte_merch_v1.py", line 34, in <module>
+    SAP_CLIENT_SECRET = Variable.get("SAP_CLIENT_SECRET")
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable SAP_CLIENT_SECRET does not exist'
+[2026-04-22T17:55:47.136+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:55:47.162+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/carta_porte_merch_v1.py took 0.740 seconds
+[2026-04-22T17:56:17.915+0000] {processor.py:161} INFO - Started process (PID=403) to work on /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:56:17.917+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/carta_porte_merch_v1.py for tasks to queue
+[2026-04-22T17:56:17.920+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:56:17.919+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:56:18.921+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:56:18.914+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/carta_porte_merch_v1.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/carta_porte_merch_v1.py", line 34, in <module>
+    SAP_CLIENT_SECRET = Variable.get("SAP_CLIENT_SECRET")
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable SAP_CLIENT_SECRET does not exist'
+[2026-04-22T17:56:18.925+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:56:18.959+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/carta_porte_merch_v1.py took 1.054 seconds
+[2026-04-22T17:56:49.816+0000] {processor.py:161} INFO - Started process (PID=474) to work on /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:56:49.820+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/carta_porte_merch_v1.py for tasks to queue
+[2026-04-22T17:56:49.826+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:56:49.825+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:56:50.806+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:56:50.797+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/carta_porte_merch_v1.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/carta_porte_merch_v1.py", line 34, in <module>
+    SAP_CLIENT_SECRET = Variable.get("SAP_CLIENT_SECRET")
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable SAP_CLIENT_SECRET does not exist'
+[2026-04-22T17:56:50.809+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:56:50.851+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/carta_porte_merch_v1.py took 1.063 seconds
+[2026-04-22T17:57:21.069+0000] {processor.py:161} INFO - Started process (PID=548) to work on /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:57:21.073+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/carta_porte_merch_v1.py for tasks to queue
+[2026-04-22T17:57:21.078+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:57:21.077+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:57:22.000+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:57:21.989+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/carta_porte_merch_v1.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/carta_porte_merch_v1.py", line 34, in <module>
+    SAP_CLIENT_SECRET = Variable.get("SAP_CLIENT_SECRET")
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable SAP_CLIENT_SECRET does not exist'
+[2026-04-22T17:57:22.002+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:57:22.038+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/carta_porte_merch_v1.py took 0.988 seconds
+[2026-04-22T17:57:52.398+0000] {processor.py:161} INFO - Started process (PID=616) to work on /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:57:52.400+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/carta_porte_merch_v1.py for tasks to queue
+[2026-04-22T17:57:52.403+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:57:52.403+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:57:53.186+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:57:53.177+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/carta_porte_merch_v1.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/carta_porte_merch_v1.py", line 34, in <module>
+    SAP_CLIENT_SECRET = Variable.get("SAP_CLIENT_SECRET")
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable SAP_CLIENT_SECRET does not exist'
+[2026-04-22T17:57:53.188+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:57:53.218+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/carta_porte_merch_v1.py took 0.830 seconds
+[2026-04-22T17:58:23.894+0000] {processor.py:161} INFO - Started process (PID=687) to work on /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:58:23.896+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/carta_porte_merch_v1.py for tasks to queue
+[2026-04-22T17:58:23.901+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:58:23.900+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:58:24.737+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:58:24.726+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/carta_porte_merch_v1.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/carta_porte_merch_v1.py", line 34, in <module>
+    SAP_CLIENT_SECRET = Variable.get("SAP_CLIENT_SECRET")
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable SAP_CLIENT_SECRET does not exist'
+[2026-04-22T17:58:24.739+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:58:24.765+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/carta_porte_merch_v1.py took 0.880 seconds
+[2026-04-22T17:58:55.323+0000] {processor.py:161} INFO - Started process (PID=758) to work on /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:58:55.324+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/carta_porte_merch_v1.py for tasks to queue
+[2026-04-22T17:58:55.328+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:58:55.327+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:58:55.794+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:58:55.788+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/carta_porte_merch_v1.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/carta_porte_merch_v1.py", line 34, in <module>
+    SAP_CLIENT_SECRET = Variable.get("SAP_CLIENT_SECRET")
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable SAP_CLIENT_SECRET does not exist'
+[2026-04-22T17:58:55.795+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:58:55.817+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/carta_porte_merch_v1.py took 0.503 seconds
+[2026-04-22T17:59:25.976+0000] {processor.py:161} INFO - Started process (PID=829) to work on /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:59:25.978+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/carta_porte_merch_v1.py for tasks to queue
+[2026-04-22T17:59:25.981+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:59:25.980+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:59:26.445+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:59:26.440+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/carta_porte_merch_v1.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/carta_porte_merch_v1.py", line 34, in <module>
+    SAP_CLIENT_SECRET = Variable.get("SAP_CLIENT_SECRET")
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable SAP_CLIENT_SECRET does not exist'
+[2026-04-22T17:59:26.447+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:59:26.469+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/carta_porte_merch_v1.py took 0.501 seconds
+[2026-04-22T17:59:56.797+0000] {processor.py:161} INFO - Started process (PID=900) to work on /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:59:56.799+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/carta_porte_merch_v1.py for tasks to queue
+[2026-04-22T17:59:56.801+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:59:56.801+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:59:57.269+0000] {logging_mixin.py:188} INFO - [2026-04-22T17:59:57.262+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/carta_porte_merch_v1.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/carta_porte_merch_v1.py", line 34, in <module>
+    SAP_CLIENT_SECRET = Variable.get("SAP_CLIENT_SECRET")
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/variable.py", line 143, in get
+    raise KeyError(f"Variable {key} does not exist")
+KeyError: 'Variable SAP_CLIENT_SECRET does not exist'
+[2026-04-22T17:59:57.271+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/carta_porte_merch_v1.py
+[2026-04-22T17:59:57.296+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/carta_porte_merch_v1.py took 0.509 seconds

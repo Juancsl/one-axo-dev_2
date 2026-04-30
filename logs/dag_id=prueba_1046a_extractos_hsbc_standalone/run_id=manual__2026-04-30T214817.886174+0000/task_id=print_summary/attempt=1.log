@@ -1,0 +1,30 @@
+[2026-04-30T21:48:26.004+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-30T21:48:26.071+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: prueba_1046a_extractos_hsbc_standalone.print_summary manual__2026-04-30T21:48:17.886174+00:00 [queued]>
+[2026-04-30T21:48:26.095+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: prueba_1046a_extractos_hsbc_standalone.print_summary manual__2026-04-30T21:48:17.886174+00:00 [queued]>
+[2026-04-30T21:48:26.096+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-30T21:48:26.124+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): print_summary> on 2026-04-30 21:48:17.886174+00:00
+[2026-04-30T21:48:26.130+0000] {standard_task_runner.py:64} INFO - Started process 86907 to run task
+[2026-04-30T21:48:26.135+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'prueba_1046a_extractos_hsbc_standalone', 'print_summary', 'manual__2026-04-30T21:48:17.886174+00:00', '--job-id', '1110', '--raw', '--subdir', 'DAGS_FOLDER/hsbc_extractos_local_dag.py', '--cfg-path', '/tmp/tmp0dsnkxnr']
+[2026-04-30T21:48:26.137+0000] {standard_task_runner.py:91} INFO - Job 1110: Subtask print_summary
+[2026-04-30T21:48:26.284+0000] {task_command.py:426} INFO - Running <TaskInstance: prueba_1046a_extractos_hsbc_standalone.print_summary manual__2026-04-30T21:48:17.886174+00:00 [running]> on host f03351dc15fe
+[2026-04-30T21:48:26.571+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='prueba_1046a_extractos_hsbc_standalone' AIRFLOW_CTX_TASK_ID='print_summary' AIRFLOW_CTX_EXECUTION_DATE='2026-04-30T21:48:17.886174+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-30T21:48:17.886174+00:00'
+[2026-04-30T21:48:26.574+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-30T21:48:26.576+0000] {logging_mixin.py:188} INFO - ========== RESUMEN 1046A HSBC ==========
+[2026-04-30T21:48:26.577+0000] {logging_mixin.py:188} INFO - Directorio de salida integración: /opt/airflow/data/output/hsbc
+[2026-04-30T21:48:26.610+0000] {logging_mixin.py:188} INFO - Archivo fuente: /opt/airflow/data/input/HSBC/MT940.txt
+[2026-04-30T21:48:26.611+0000] {logging_mixin.py:188} INFO - Tipo detectado: UNKNOWN
+[2026-04-30T21:48:26.611+0000] {logging_mixin.py:188} INFO - Cuentas en catálogo cargadas: 46
+[2026-04-30T21:48:26.612+0000] {logging_mixin.py:188} INFO - Bloques totales: 47
+[2026-04-30T21:48:26.613+0000] {logging_mixin.py:188} INFO - Bloques por sistema: {'S4H': 2, 'ECC': 35, 'NOSAP': 0, 'UNMATCHED': 10}
+[2026-04-30T21:48:26.614+0000] {logging_mixin.py:188} INFO - Archivos generados:
+[2026-04-30T21:48:26.615+0000] {logging_mixin.py:188} INFO -   - /opt/airflow/data/output/hsbc/s4h/UNKNOWN/MT940.txt
+[2026-04-30T21:48:26.615+0000] {logging_mixin.py:188} INFO -   - /opt/airflow/data/output/hsbc/ecc/UNKNOWN/MT940.txt
+[2026-04-30T21:48:26.616+0000] {logging_mixin.py:188} INFO -   - /opt/airflow/data/output/hsbc/unmatched/UNKNOWN/MT940.txt
+[2026-04-30T21:48:26.617+0000] {logging_mixin.py:188} INFO -   - /opt/airflow/data/output/hsbc/_reports/MT940.txt.classification_report.csv
+[2026-04-30T21:48:26.617+0000] {logging_mixin.py:188} INFO - ----------------------------------------
+[2026-04-30T21:48:26.618+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-30T21:48:26.619+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-30T21:48:26.655+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=prueba_1046a_extractos_hsbc_standalone, task_id=print_summary, run_id=manual__2026-04-30T21:48:17.886174+00:00, execution_date=20260430T214817, start_date=20260430T214826, end_date=20260430T214826
+[2026-04-30T21:48:26.710+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-04-30T21:48:26.760+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-30T21:48:26.767+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

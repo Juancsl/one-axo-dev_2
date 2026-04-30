@@ -1,0 +1,14 @@
+[2026-04-18T05:08:08.361+0000] {processor.py:161} INFO - Started process (PID=24452) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-18T05:08:08.368+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-18T05:08:08.375+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:08.372+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-18T05:08:08.490+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-18T05:08:08.624+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:08.624+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-18T05:08:08.706+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:08.703+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-17 00:00:00+00:00, run_after=2026-04-18 00:00:00+00:00
+[2026-04-18T05:08:08.833+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.500 seconds
+[2026-04-18T05:08:43.851+0000] {processor.py:161} INFO - Started process (PID=24517) to work on /opt/airflow/dags/test_oneaxo.py
+[2026-04-18T05:08:43.853+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_oneaxo.py for tasks to queue
+[2026-04-18T05:08:43.856+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:43.855+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/test_oneaxo.py
+[2026-04-18T05:08:43.918+0000] {processor.py:840} INFO - DAG(s) 'oneaxo_test_pipeline' retrieved from /opt/airflow/dags/test_oneaxo.py
+[2026-04-18T05:08:44.020+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:44.019+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-18T05:08:44.078+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:44.077+0000] {dag.py:3947} INFO - Setting next_dagrun for oneaxo_test_pipeline to 2026-04-17 00:00:00+00:00, run_after=2026-04-18 00:00:00+00:00
+[2026-04-18T05:08:44.165+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_oneaxo.py took 0.338 seconds

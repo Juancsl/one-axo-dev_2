@@ -1,0 +1,50 @@
+[2026-04-10T00:00:23.862+0000] {processor.py:161} INFO - Started process (PID=71267) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:00:23.864+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py for tasks to queue
+[2026-04-10T00:00:23.866+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:00:23.866+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:00:23.888+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:00:23.937+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py took 0.083 seconds
+[2026-04-10T00:00:54.223+0000] {processor.py:161} INFO - Started process (PID=71312) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:00:54.225+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py for tasks to queue
+[2026-04-10T00:00:54.228+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:00:54.228+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:00:54.251+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:00:54.310+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py took 0.103 seconds
+[2026-04-10T00:01:24.674+0000] {processor.py:161} INFO - Started process (PID=71357) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:01:24.676+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py for tasks to queue
+[2026-04-10T00:01:24.679+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:01:24.678+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:01:24.710+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:01:24.770+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py took 0.108 seconds
+[2026-04-10T00:01:55.389+0000] {processor.py:161} INFO - Started process (PID=71402) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:01:55.391+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py for tasks to queue
+[2026-04-10T00:01:55.393+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:01:55.393+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:01:55.423+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:01:55.485+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py took 0.104 seconds
+[2026-04-10T00:02:25.801+0000] {processor.py:161} INFO - Started process (PID=71447) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:02:25.803+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py for tasks to queue
+[2026-04-10T00:02:25.806+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:02:25.806+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:02:25.828+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:02:25.878+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py took 0.086 seconds
+[2026-04-10T00:02:56.171+0000] {processor.py:161} INFO - Started process (PID=71492) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:02:56.172+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py for tasks to queue
+[2026-04-10T00:02:56.175+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:02:56.174+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:02:56.199+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:02:56.248+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py took 0.085 seconds
+[2026-04-10T00:03:26.519+0000] {processor.py:161} INFO - Started process (PID=71537) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:03:26.521+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py for tasks to queue
+[2026-04-10T00:03:26.523+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:03:26.523+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:03:26.545+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:03:26.593+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py took 0.082 seconds
+[2026-04-10T00:03:57.289+0000] {processor.py:161} INFO - Started process (PID=71582) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:03:57.291+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py for tasks to queue
+[2026-04-10T00:03:57.293+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:03:57.293+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:03:57.314+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:03:57.359+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py took 0.078 seconds
+[2026-04-10T00:04:28.198+0000] {processor.py:161} INFO - Started process (PID=71627) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:04:28.200+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py for tasks to queue
+[2026-04-10T00:04:28.202+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:04:28.202+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:04:28.228+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:04:28.278+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py took 0.089 seconds
+[2026-04-10T00:04:58.466+0000] {processor.py:161} INFO - Started process (PID=71672) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:04:58.467+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py for tasks to queue
+[2026-04-10T00:04:58.469+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:04:58.469+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:04:58.489+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py
+[2026-04-10T00:04:58.538+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/db_logger.py took 0.081 seconds

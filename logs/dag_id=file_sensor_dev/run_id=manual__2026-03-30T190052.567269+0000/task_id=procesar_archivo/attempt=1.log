@@ -1,0 +1,15 @@
+[2026-03-30T19:00:55.490+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: file_sensor_dev.procesar_archivo manual__2026-03-30T19:00:52.567269+00:00 [queued]>
+[2026-03-30T19:00:55.501+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: file_sensor_dev.procesar_archivo manual__2026-03-30T19:00:52.567269+00:00 [queued]>
+[2026-03-30T19:00:55.503+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-03-30T19:00:55.523+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): procesar_archivo> on 2026-03-30 19:00:52.567269+00:00
+[2026-03-30T19:00:55.529+0000] {standard_task_runner.py:60} INFO - Started process 886 to run task
+[2026-03-30T19:00:55.534+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'file_sensor_dev', 'procesar_archivo', 'manual__2026-03-30T19:00:52.567269+00:00', '--job-id', '35', '--raw', '--subdir', 'DAGS_FOLDER/file_sensor_dev.py', '--cfg-path', '/tmp/tmp0b9dwc_y']
+[2026-03-30T19:00:55.537+0000] {standard_task_runner.py:88} INFO - Job 35: Subtask procesar_archivo
+[2026-03-30T19:00:55.607+0000] {task_command.py:423} INFO - Running <TaskInstance: file_sensor_dev.procesar_archivo manual__2026-03-30T19:00:52.567269+00:00 [running]> on host 31e042243a38
+[2026-03-30T19:00:55.705+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='file_sensor_dev' AIRFLOW_CTX_TASK_ID='procesar_archivo' AIRFLOW_CTX_EXECUTION_DATE='2026-03-30T19:00:52.567269+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-30T19:00:52.567269+00:00'
+[2026-03-30T19:00:55.721+0000] {logging_mixin.py:188} INFO - Procesando archivo: /opt/***/data/processing/test.txt
+[2026-03-30T19:00:55.726+0000] {logging_mixin.py:188} INFO - hola ***
+[2026-03-30T19:00:55.728+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-30T19:00:55.742+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=file_sensor_dev, task_id=procesar_archivo, execution_date=20260330T190052, start_date=20260330T190055, end_date=20260330T190055
+[2026-03-30T19:00:55.788+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-30T19:00:55.819+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

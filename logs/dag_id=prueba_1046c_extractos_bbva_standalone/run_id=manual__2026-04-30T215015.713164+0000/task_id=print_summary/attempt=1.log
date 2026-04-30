@@ -1,0 +1,28 @@
+[2026-04-30T21:50:21.530+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-30T21:50:21.603+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: prueba_1046c_extractos_bbva_standalone.print_summary manual__2026-04-30T21:50:15.713164+00:00 [queued]>
+[2026-04-30T21:50:21.627+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: prueba_1046c_extractos_bbva_standalone.print_summary manual__2026-04-30T21:50:15.713164+00:00 [queued]>
+[2026-04-30T21:50:21.628+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-30T21:50:21.658+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): print_summary> on 2026-04-30 21:50:15.713164+00:00
+[2026-04-30T21:50:21.669+0000] {standard_task_runner.py:64} INFO - Started process 87213 to run task
+[2026-04-30T21:50:21.677+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'prueba_1046c_extractos_bbva_standalone', 'print_summary', 'manual__2026-04-30T21:50:15.713164+00:00', '--job-id', '1113', '--raw', '--subdir', 'DAGS_FOLDER/bbva_extractos_local_dag.py', '--cfg-path', '/tmp/tmp9sy4ja3g']
+[2026-04-30T21:50:21.678+0000] {standard_task_runner.py:91} INFO - Job 1113: Subtask print_summary
+[2026-04-30T21:50:21.840+0000] {task_command.py:426} INFO - Running <TaskInstance: prueba_1046c_extractos_bbva_standalone.print_summary manual__2026-04-30T21:50:15.713164+00:00 [running]> on host f03351dc15fe
+[2026-04-30T21:50:22.211+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='prueba_1046c_extractos_bbva_standalone' AIRFLOW_CTX_TASK_ID='print_summary' AIRFLOW_CTX_EXECUTION_DATE='2026-04-30T21:50:15.713164+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-30T21:50:15.713164+00:00'
+[2026-04-30T21:50:22.214+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-30T21:50:22.216+0000] {logging_mixin.py:188} INFO - ========== RESUMEN 1046C BBVA ==========
+[2026-04-30T21:50:22.217+0000] {logging_mixin.py:188} INFO - Directorio de salida integración: /opt/airflow/data/output/bbva
+[2026-04-30T21:50:22.255+0000] {logging_mixin.py:188} INFO - Archivo fuente: /opt/airflow/data/input/BBVA/AXO_MT940_202506110851080-2581H
+[2026-04-30T21:50:22.255+0000] {logging_mixin.py:188} INFO - Tipo detectado: MT940
+[2026-04-30T21:50:22.256+0000] {logging_mixin.py:188} INFO - Modo de ruteo: CATALOG_S4H_ECC
+[2026-04-30T21:50:22.257+0000] {logging_mixin.py:188} INFO - Cuentas en catálogo cargadas: 34
+[2026-04-30T21:50:22.258+0000] {logging_mixin.py:188} INFO - Bloques totales: 99
+[2026-04-30T21:50:22.258+0000] {logging_mixin.py:188} INFO - Bloques/archivos por destino: {'S4H': 0, 'ECC': 0}
+[2026-04-30T21:50:22.259+0000] {logging_mixin.py:188} INFO - Archivos generados:
+[2026-04-30T21:50:22.260+0000] {logging_mixin.py:188} INFO -   - /opt/airflow/data/output/bbva/_reports/AXO_MT940_202506110851080-2581H.classification_report.csv
+[2026-04-30T21:50:22.261+0000] {logging_mixin.py:188} INFO - ----------------------------------------
+[2026-04-30T21:50:22.261+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-30T21:50:22.262+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-30T21:50:22.308+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=prueba_1046c_extractos_bbva_standalone, task_id=print_summary, run_id=manual__2026-04-30T21:50:15.713164+00:00, execution_date=20260430T215015, start_date=20260430T215021, end_date=20260430T215022
+[2026-04-30T21:50:22.372+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-04-30T21:50:22.446+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-30T21:50:22.463+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

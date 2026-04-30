@@ -1,0 +1,70 @@
+[2026-04-10T00:00:06.786+0000] {processor.py:161} INFO - Started process (PID=71252) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:00:06.788+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-04-10T00:00:06.790+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:00:06.790+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:00:07.049+0000] {processor.py:840} INFO - DAG(s) 'GENERIC_INTEGRATION_PIPELINE' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:00:07.077+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:00:07.077+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-10T00:00:07.107+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:00:07.107+0000] {dag.py:3947} INFO - Setting next_dagrun for GENERIC_INTEGRATION_PIPELINE to 2026-04-09 23:55:00+00:00, run_after=2026-04-10 00:00:00+00:00
+[2026-04-10T00:00:07.162+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.385 seconds
+[2026-04-10T00:00:38.093+0000] {processor.py:161} INFO - Started process (PID=71297) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:00:38.094+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-04-10T00:00:38.096+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:00:38.096+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:00:38.362+0000] {processor.py:840} INFO - DAG(s) 'GENERIC_INTEGRATION_PIPELINE' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:00:38.387+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:00:38.387+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-10T00:00:38.416+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:00:38.416+0000] {dag.py:3947} INFO - Setting next_dagrun for GENERIC_INTEGRATION_PIPELINE to 2026-04-09 23:55:00+00:00, run_after=2026-04-10 00:00:00+00:00
+[2026-04-10T00:00:38.467+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.382 seconds
+[2026-04-10T00:01:08.603+0000] {processor.py:161} INFO - Started process (PID=71342) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:01:08.604+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-04-10T00:01:08.606+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:01:08.606+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:01:08.879+0000] {processor.py:840} INFO - DAG(s) 'GENERIC_INTEGRATION_PIPELINE' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:01:08.905+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:01:08.905+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-10T00:01:08.932+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:01:08.931+0000] {dag.py:3947} INFO - Setting next_dagrun for GENERIC_INTEGRATION_PIPELINE to 2026-04-09 23:55:00+00:00, run_after=2026-04-10 00:00:00+00:00
+[2026-04-10T00:01:08.985+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.391 seconds
+[2026-04-10T00:01:39.267+0000] {processor.py:161} INFO - Started process (PID=71387) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:01:39.269+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-04-10T00:01:39.271+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:01:39.271+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:01:39.546+0000] {processor.py:840} INFO - DAG(s) 'GENERIC_INTEGRATION_PIPELINE' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:01:39.570+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:01:39.569+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-10T00:01:39.601+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:01:39.601+0000] {dag.py:3947} INFO - Setting next_dagrun for GENERIC_INTEGRATION_PIPELINE to 2026-04-09 23:55:00+00:00, run_after=2026-04-10 00:00:00+00:00
+[2026-04-10T00:01:39.659+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.425 seconds
+[2026-04-10T00:02:10.491+0000] {processor.py:161} INFO - Started process (PID=71432) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:02:10.493+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-04-10T00:02:10.496+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:02:10.495+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:02:10.780+0000] {processor.py:840} INFO - DAG(s) 'GENERIC_INTEGRATION_PIPELINE' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:02:10.806+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:02:10.806+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-10T00:02:10.834+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:02:10.834+0000] {dag.py:3947} INFO - Setting next_dagrun for GENERIC_INTEGRATION_PIPELINE to 2026-04-09 23:55:00+00:00, run_after=2026-04-10 00:00:00+00:00
+[2026-04-10T00:02:10.898+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.417 seconds
+[2026-04-10T00:02:41.004+0000] {processor.py:161} INFO - Started process (PID=71477) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:02:41.006+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-04-10T00:02:41.008+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:02:41.008+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:02:41.281+0000] {processor.py:840} INFO - DAG(s) 'GENERIC_INTEGRATION_PIPELINE' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:02:41.310+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:02:41.309+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-10T00:02:41.343+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:02:41.343+0000] {dag.py:3947} INFO - Setting next_dagrun for GENERIC_INTEGRATION_PIPELINE to 2026-04-09 23:55:00+00:00, run_after=2026-04-10 00:00:00+00:00
+[2026-04-10T00:02:41.400+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.404 seconds
+[2026-04-10T00:03:12.442+0000] {processor.py:161} INFO - Started process (PID=71522) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:03:12.444+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-04-10T00:03:12.446+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:03:12.446+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:03:12.752+0000] {processor.py:840} INFO - DAG(s) 'GENERIC_INTEGRATION_PIPELINE' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:03:12.777+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:03:12.776+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-10T00:03:12.805+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:03:12.805+0000] {dag.py:3947} INFO - Setting next_dagrun for GENERIC_INTEGRATION_PIPELINE to 2026-04-09 23:55:00+00:00, run_after=2026-04-10 00:00:00+00:00
+[2026-04-10T00:03:12.858+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.424 seconds
+[2026-04-10T00:03:43.551+0000] {processor.py:161} INFO - Started process (PID=71567) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:03:43.552+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-04-10T00:03:43.554+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:03:43.554+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:03:43.824+0000] {processor.py:840} INFO - DAG(s) 'GENERIC_INTEGRATION_PIPELINE' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:03:43.850+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:03:43.850+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-10T00:03:43.880+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:03:43.880+0000] {dag.py:3947} INFO - Setting next_dagrun for GENERIC_INTEGRATION_PIPELINE to 2026-04-09 23:55:00+00:00, run_after=2026-04-10 00:00:00+00:00
+[2026-04-10T00:03:43.928+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.385 seconds
+[2026-04-10T00:04:14.384+0000] {processor.py:161} INFO - Started process (PID=71612) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:04:14.385+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-04-10T00:04:14.388+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:04:14.387+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:04:14.655+0000] {processor.py:840} INFO - DAG(s) 'GENERIC_INTEGRATION_PIPELINE' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:04:14.682+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:04:14.681+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-10T00:04:14.710+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:04:14.710+0000] {dag.py:3947} INFO - Setting next_dagrun for GENERIC_INTEGRATION_PIPELINE to 2026-04-09 23:55:00+00:00, run_after=2026-04-10 00:00:00+00:00
+[2026-04-10T00:04:14.776+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.401 seconds
+[2026-04-10T00:04:45.478+0000] {processor.py:161} INFO - Started process (PID=71657) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:04:45.480+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py for tasks to queue
+[2026-04-10T00:04:45.482+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:04:45.481+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:04:45.750+0000] {processor.py:840} INFO - DAG(s) 'GENERIC_INTEGRATION_PIPELINE' retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py
+[2026-04-10T00:04:45.776+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:04:45.775+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-04-10T00:04:45.803+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:04:45.802+0000] {dag.py:3947} INFO - Setting next_dagrun for GENERIC_INTEGRATION_PIPELINE to 2026-04-09 23:55:00+00:00, run_after=2026-04-10 00:00:00+00:00
+[2026-04-10T00:04:45.856+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_DB_DRIVER_PIPELINE.py took 0.385 seconds

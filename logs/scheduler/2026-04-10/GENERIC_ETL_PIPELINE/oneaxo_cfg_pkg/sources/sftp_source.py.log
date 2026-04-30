@@ -1,0 +1,50 @@
+[2026-04-10T00:00:21.755+0000] {processor.py:161} INFO - Started process (PID=71257) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:00:21.756+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py for tasks to queue
+[2026-04-10T00:00:21.759+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:00:21.759+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:00:21.827+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:00:21.888+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py took 0.142 seconds
+[2026-04-10T00:00:52.102+0000] {processor.py:161} INFO - Started process (PID=71302) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:00:52.104+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py for tasks to queue
+[2026-04-10T00:00:52.106+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:00:52.106+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:00:52.175+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:00:52.238+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py took 0.144 seconds
+[2026-04-10T00:01:22.561+0000] {processor.py:161} INFO - Started process (PID=71347) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:01:22.563+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py for tasks to queue
+[2026-04-10T00:01:22.565+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:01:22.565+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:01:22.635+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:01:22.701+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py took 0.148 seconds
+[2026-04-10T00:01:53.268+0000] {processor.py:161} INFO - Started process (PID=71392) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:01:53.269+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py for tasks to queue
+[2026-04-10T00:01:53.271+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:01:53.271+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:01:53.338+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:01:53.395+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py took 0.135 seconds
+[2026-04-10T00:02:23.744+0000] {processor.py:161} INFO - Started process (PID=71442) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:02:23.746+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py for tasks to queue
+[2026-04-10T00:02:23.748+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:02:23.748+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:02:23.852+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:02:23.907+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py took 0.171 seconds
+[2026-04-10T00:02:54.036+0000] {processor.py:161} INFO - Started process (PID=71482) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:02:54.038+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py for tasks to queue
+[2026-04-10T00:02:54.041+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:02:54.040+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:02:54.106+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:02:54.155+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py took 0.128 seconds
+[2026-04-10T00:03:24.382+0000] {processor.py:161} INFO - Started process (PID=71527) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:03:24.384+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py for tasks to queue
+[2026-04-10T00:03:24.387+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:03:24.386+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:03:24.462+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:03:24.517+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py took 0.143 seconds
+[2026-04-10T00:03:55.158+0000] {processor.py:161} INFO - Started process (PID=71572) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:03:55.160+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py for tasks to queue
+[2026-04-10T00:03:55.162+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:03:55.162+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:03:55.227+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:03:55.278+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py took 0.132 seconds
+[2026-04-10T00:04:26.084+0000] {processor.py:161} INFO - Started process (PID=71617) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:04:26.086+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py for tasks to queue
+[2026-04-10T00:04:26.089+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:04:26.089+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:04:26.157+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:04:26.209+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py took 0.133 seconds
+[2026-04-10T00:04:56.355+0000] {processor.py:161} INFO - Started process (PID=71662) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:04:56.357+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py for tasks to queue
+[2026-04-10T00:04:56.359+0000] {logging_mixin.py:188} INFO - [2026-04-10T00:04:56.359+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:04:56.419+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py
+[2026-04-10T00:04:56.470+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/sources/sftp_source.py took 0.124 seconds

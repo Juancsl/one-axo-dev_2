@@ -1,0 +1,43 @@
+[2026-04-24T19:23:45.128+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-24T19:23:45.202+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.notify_validation_issues manual__2026-04-24T19:23:17.899964+00:00 [queued]>
+[2026-04-24T19:23:45.236+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: GENERIC_INTEGRATION_PIPELINE.notify_validation_issues manual__2026-04-24T19:23:17.899964+00:00 [queued]>
+[2026-04-24T19:23:45.239+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-24T19:23:45.273+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): notify_validation_issues> on 2026-04-24 19:23:17.899964+00:00
+[2026-04-24T19:23:45.283+0000] {standard_task_runner.py:64} INFO - Started process 566 to run task
+[2026-04-24T19:23:45.292+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'GENERIC_INTEGRATION_PIPELINE', 'notify_validation_issues', 'manual__2026-04-24T19:23:17.899964+00:00', '--job-id', '487', '--raw', '--subdir', 'DAGS_FOLDER/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py', '--cfg-path', '/tmp/tmpjzqgu896']
+[2026-04-24T19:23:45.294+0000] {standard_task_runner.py:91} INFO - Job 487: Subtask notify_validation_issues
+[2026-04-24T19:23:45.534+0000] {task_command.py:426} INFO - Running <TaskInstance: GENERIC_INTEGRATION_PIPELINE.notify_validation_issues manual__2026-04-24T19:23:17.899964+00:00 [running]> on host 33f1dbc98888
+[2026-04-24T19:23:45.999+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='GENERIC_INTEGRATION_PIPELINE' AIRFLOW_CTX_TASK_ID='notify_validation_issues' AIRFLOW_CTX_EXECUTION_DATE='2026-04-24T19:23:17.899964+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-24T19:23:17.899964+00:00'
+[2026-04-24T19:23:46.012+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-24T19:23:46.079+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-24T19:24:07.153+0000] {base.py:84} INFO - Using connection ID 'gobierno_central_***' for task execution.
+[2026-04-24T19:24:28.187+0000] {logging_mixin.py:188} INFO - [WARN] No se pudo escribir log en ctrlplane.tbl_integration_log_scm: connection to server at "192.168.1.93", port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+[2026-04-24T19:24:28.188+0000] {GENERIC_INTEGRATION_PIPELINE.py:430} ERROR - Falló notify_validation_issues: connection to server at "192.168.1.93", port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+Traceback (most recent call last):
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/GENERIC_INTEGRATION_PIPELINE.py", line 398, in notify_validation_issues
+    sent = send_pending_validation_notifications(
+  File "/opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/notification_service.py", line 171, in send_pending_validation_notifications
+    rows = hook.get_records(sql, parameters=(dag_id, run_id))
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/providers/common/sql/hooks/sql.py", line 309, in get_records
+    return self.run(sql=sql, parameters=parameters, handler=fetch_all_handler)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/providers/common/sql/hooks/sql.py", line 438, in run
+    with self._create_autocommit_connection(autocommit) as conn:
+  File "/usr/local/lib/python3.10/contextlib.py", line 135, in __enter__
+    return next(self.gen)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/providers/common/sql/hooks/sql.py", line 560, in _create_autocommit_connection
+    with closing(self.get_conn()) as conn:
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/providers/postgres/hooks/postgres.py", line 175, in get_conn
+    self.conn = psycopg2.connect(**conn_args)
+  File "/home/airflow/.local/lib/python3.10/site-packages/psycopg2/__init__.py", line 122, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+psycopg2.OperationalError: connection to server at "192.168.1.93", port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+[2026-04-24T19:24:28.214+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-24T19:24:28.216+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-24T19:24:28.258+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=GENERIC_INTEGRATION_PIPELINE, task_id=notify_validation_issues, run_id=manual__2026-04-24T19:23:17.899964+00:00, execution_date=20260424T192317, start_date=20260424T192345, end_date=20260424T192428
+[2026-04-24T19:24:28.348+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-04-24T19:24:28.411+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-24T19:24:28.419+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

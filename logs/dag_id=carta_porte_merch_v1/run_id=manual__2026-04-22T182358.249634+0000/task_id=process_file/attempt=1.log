@@ -1,0 +1,36 @@
+[2026-04-22T18:23:59.266+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-22T18:23:59.320+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: carta_porte_merch_v1.process_file manual__2026-04-22T18:23:58.249634+00:00 [queued]>
+[2026-04-22T18:23:59.336+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: carta_porte_merch_v1.process_file manual__2026-04-22T18:23:58.249634+00:00 [queued]>
+[2026-04-22T18:23:59.337+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-04-22T18:23:59.361+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): process_file> on 2026-04-22 18:23:58.249634+00:00
+[2026-04-22T18:23:59.369+0000] {standard_task_runner.py:64} INFO - Started process 3262 to run task
+[2026-04-22T18:23:59.373+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'carta_porte_merch_v1', 'process_file', 'manual__2026-04-22T18:23:58.249634+00:00', '--job-id', '474', '--raw', '--subdir', 'DAGS_FOLDER/carta_porte_merch_v1_hardcoded.py', '--cfg-path', '/tmp/tmpmftjr19_']
+[2026-04-22T18:23:59.377+0000] {standard_task_runner.py:91} INFO - Job 474: Subtask process_file
+[2026-04-22T18:23:59.513+0000] {task_command.py:426} INFO - Running <TaskInstance: carta_porte_merch_v1.process_file manual__2026-04-22T18:23:58.249634+00:00 [running]> on host e9f420fbd611
+[2026-04-22T18:23:59.737+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='axo' AIRFLOW_CTX_DAG_ID='carta_porte_merch_v1' AIRFLOW_CTX_TASK_ID='process_file' AIRFLOW_CTX_EXECUTION_DATE='2026-04-22T18:23:58.249634+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-22T18:23:58.249634+00:00'
+[2026-04-22T18:23:59.738+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-22T18:24:01.475+0000] {logging_mixin.py:188} INFO - TOKEN STATUS: 200
+[2026-04-22T18:24:01.476+0000] {logging_mixin.py:188} INFO - TOKEN RESPONSE: {"access_token":"eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJ6cjl6MGRySDJaQmUwZjdXVWhxNkhzekVMR1U3NVNvNzc4b09wVXB2WFNFIn0.eyJleHAiOjE3NzY4ODI1NDEsImlhdCI6MTc3Njg4MjI0MSwianRpIjoiYTQwNTNlN2EtYTJlNi00OWQwLThhZjMtNjE4MWE2MmY1YzRlIiwiaXNzIjoiaHR0cDovL2tleWNsb2FrLXN2LWhzOjgwODAvcmVhbG1zL2F4by9yZWFsbXMvYXhvIiwiYXVkIjoiYWNjb3VudCIsInN1YiI6ImM1ZGE4NGY0LWU5YTMtNGNjMS1iODBlLTNiYjJjZTIwZTZhMiIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhcC1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiOGNjODA2NDEtOGQxNS00YTUzLWE5NmItZWRhZmY5MjY4N2UxIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyIvKiJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsiZGVmYXVsdC1yb2xlcy1heG8iLCJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIl19LCJyZXNvdXJjZV9hY2Nlc3MiOnsiYWNjb3VudCI6eyJyb2xlcyI6WyJtYW5hZ2UtYWNjb3VudCIsIm1hbmFnZS1hY2NvdW50LWxpbmtzIiwidmlldy1wcm9maWxlIl19fSwic2NvcGUiOiJlbWFpbCBwcm9maWxlIiwic2lkIjoiOGNjODA2NDEtOGQxNS00YTUzLWE5NmItZWRhZmY5MjY4N2UxIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsIm5hbWUiOiJsb2dpcyBsb2dpcyIsInByZWZlcnJlZF91c2VybmFtZSI6ImxvZ2lzdGljcyIsImdpdmVuX25hbWUiOiJsb2dpcyIsImZhbWlseV9uYW1lIjoibG9naXMiLCJlbWFpbCI6ImxvZ2lzdGljc0BnbWFpbC5jb20ifQ.N7yNWRj0ccMJVzzWTFIUx9XVTvCRpCO33IiM1DYoPkYAqRgYtofZMhJbLFfYY2zHZRfdWtorxlvYrOCaL05juAxSGPeQDGgV_7SDV198NNi98JTiVuAUfWA7XTk38uJlf43ykfYt_AoYaOAvD8g4pfa2wqJLIZmkIxUvjys00XTm6FZp8KrXmOgrQBFdKvz-vPG_Pk7vkQ6_vVEsqcTwVvYWRVZwikOIxTQo5vP3A1MfSIyJifKO2d728OREgGe6tu1_GThbCL6Z6dcWvSrsHiVujxjSCuO2RtxpNaoBt7BS4JWhM00CNs1RerrimA4zoAa_jKwiIZctk2WuwthVXg","expires_in":300,"refresh_expires_in":1800,"refresh_token":"eyJhbGciOiJIUzUxMiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICI3OGEzNzA5ZS1hZTEzLTQ5NDYtYWM3Mi1iNGZkMjM2NTJlMDYifQ.eyJleHAiOjE3NzY4ODQwNDEsImlhdCI6MTc3Njg4MjI0MSwianRpIjoiZDE4NzY0MGQtOWI1NC00ZTg0LThkYTEtYzkxMjZhMGE1NjZhIiwiaXNzIjoiaHR0cDovL2tleWNsb2FrLXN2LWhzOjgwODAvcmVhbG1zL2F4by9yZWFsbXMvYXhvIiwiYXVkIjoiaHR0cDovL2tleWNsb2FrLXN2LWhzOjgwODAvcmVhbG1zL2F4by9yZWFsbXMvYXhvIiwic3ViIjoiYzVkYTg0ZjQtZTlhMy00Y2MxLWI4MGUtM2JiMmNlMjBlNmEyIiwidHlwIjoiUmVmcmVzaCIsImF6cCI6InNhcC1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiOGNjODA2NDEtOGQxNS00YTUzLWE5NmItZWRhZmY5MjY4N2UxIiwic2NvcGUiOiJlbWFpbCBwcm9maWxlIiwic2lkIjoiOGNjODA2NDEtOGQxNS00YTUzLWE5NmItZWRhZmY5MjY4N2UxIn0.TXpaiZqRw28zxfLF7MSdZqb4VlgJZ2BMI1XF06TL9rLXahOopupEgZ8ubptO08gGj-a5sv7JUUmyIb-9Hq5mPQ","token_type":"Bearer","not-before-policy":0,"session_state":"8cc80641-8d15-4a53-a96b-edaff92687e1","scope":"email profile"}
+[2026-04-22T18:24:02.792+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-22T18:24:02.793+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/carta_porte_merch_v1_hardcoded.py", line 138, in process_file
+    bp = sap_query(
+  File "/opt/airflow/dags/carta_porte_merch_v1_hardcoded.py", line 78, in sap_query
+    raise ValueError(f"GraphQL error en {table_name}: {payload['errors']}")
+ValueError: GraphQL error en I_BUSINESSPARTNERTAXNUMBER: [{'message': 'System error', 'locations': [{'line': 3, 'column': 7}], 'path': ['sapQuery'], 'extensions': {'classification': 'DataFetchingException'}}]
+[2026-04-22T18:24:02.828+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=carta_porte_merch_v1, task_id=process_file, run_id=manual__2026-04-22T18:23:58.249634+00:00, execution_date=20260422T182358, start_date=20260422T182359, end_date=20260422T182402
+[2026-04-22T18:24:02.861+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 474 for task process_file (GraphQL error en I_BUSINESSPARTNERTAXNUMBER: [{'message': 'System error', 'locations': [{'line': 3, 'column': 7}], 'path': ['sapQuery'], 'extensions': {'classification': 'DataFetchingException'}}]; 3262)
+[2026-04-22T18:24:02.886+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-04-22T18:24:02.929+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-22T18:24:02.937+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

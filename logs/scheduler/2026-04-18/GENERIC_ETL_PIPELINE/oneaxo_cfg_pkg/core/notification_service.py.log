@@ -1,0 +1,10 @@
+[2026-04-18T05:08:05.381+0000] {processor.py:161} INFO - Started process (PID=24427) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/notification_service.py
+[2026-04-18T05:08:05.387+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/notification_service.py for tasks to queue
+[2026-04-18T05:08:05.390+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:05.389+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/notification_service.py
+[2026-04-18T05:08:05.653+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/notification_service.py
+[2026-04-18T05:08:05.781+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/notification_service.py took 0.420 seconds
+[2026-04-18T05:08:40.551+0000] {processor.py:161} INFO - Started process (PID=24492) to work on /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/notification_service.py
+[2026-04-18T05:08:40.554+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/notification_service.py for tasks to queue
+[2026-04-18T05:08:40.560+0000] {logging_mixin.py:188} INFO - [2026-04-18T05:08:40.559+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/notification_service.py
+[2026-04-18T05:08:41.642+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/notification_service.py
+[2026-04-18T05:08:41.974+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/GENERIC_ETL_PIPELINE/oneaxo_cfg_pkg/core/notification_service.py took 1.452 seconds

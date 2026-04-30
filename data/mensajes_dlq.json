@@ -1,0 +1,20 @@
+{"timestamp_consumo": "2026-03-31T00:31:07.145738", "topic": "TP_INT_DISP_ZARMAS10", "partition": 2, "offset": 10624, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:31:07.158535", "topic": "TP_INT_DISP_ZARMAS10", "partition": 2, "offset": 10625, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:31:07.168665", "topic": "TP_INT_DISP_ZARMAS10", "partition": 2, "offset": 10626, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:31:07.175504", "topic": "TP_INT_DISP_ZARMAS10", "partition": 2, "offset": 10627, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:31:07.182916", "topic": "TP_INT_DISP_ZARMAS10", "partition": 2, "offset": 10628, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:31:07.188127", "topic": "TP_INT_DISP_ZARMAS10", "partition": 2, "offset": 10629, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:31:07.192592", "topic": "TP_INT_DISP_ZARMAS10", "partition": 2, "offset": 10630, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:31:07.201268", "topic": "TP_INT_DISP_ZARMAS10", "partition": 2, "offset": 10631, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:31:07.207119", "topic": "TP_INT_DISP_ZARMAS10", "partition": 2, "offset": 10632, "data": {"hola": "esto es una prueba 628"}}
+{"timestamp_consumo": "2026-03-31T00:32:16.291465", "topic": "TP_INT_DISP_ZARMAS10", "partition": 2, "offset": 10633, "data": {"hola": "esto es una prueba1"}}
+{"timestamp_consumo": "2026-03-31T00:33:03.178710", "topic": "TP_INT_DISP_ZARMAS10", "partition": 1, "offset": 10508, "data": {"hola": "hola1"}}
+{"timestamp_consumo": "2026-03-31T00:33:03.187920", "topic": "TP_INT_DISP_ZARMAS10", "partition": 1, "offset": 10509, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:33:03.197804", "topic": "TP_INT_DISP_ZARMAS10", "partition": 1, "offset": 10510, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:33:03.205048", "topic": "TP_INT_DISP_ZARMAS10", "partition": 1, "offset": 10511, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:33:03.213130", "topic": "TP_INT_DISP_ZARMAS10", "partition": 1, "offset": 10512, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:34:02.252202", "topic": "TP_INT_DISP_ZARMAS10", "partition": 0, "offset": 10813, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:34:02.256780", "topic": "TP_INT_DISP_ZARMAS10", "partition": 0, "offset": 10814, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:34:02.262264", "topic": "TP_INT_DISP_ZARMAS10", "partition": 0, "offset": 10815, "data": {"hola": "esto es una prueba"}}
+{"timestamp_consumo": "2026-03-31T00:34:02.266949", "topic": "TP_INT_DISP_ZARMAS10", "partition": 0, "offset": 10816, "data": {"hola": "esto es una prueba2"}}
+{"timestamp_consumo": "2026-03-31T00:34:02.271486", "topic": "TP_INT_DISP_ZARMAS10", "partition": 0, "offset": 10817, "data": {"hola": "esto es una prueba3"}}
