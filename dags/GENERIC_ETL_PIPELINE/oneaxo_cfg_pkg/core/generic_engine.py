@@ -12,41 +12,39 @@ from airflow.models import Variable
 
 POSTGRES_CONN_ID = "gobierno_central_postgres"
 
+
 def build_record_from_mapping(source_context: dict, mappings: list[dict]) -> dict:
     record = {}
+
     for mapping in mappings:
-        # Extraer la nueva configuración de búsqueda
         find_config = mapping.get("find_in_list")
 
         if find_config:
-            # --- LÓGICA NUEVA PARA BÚSQUEDA CONDICIONAL ---
             source_list_path = mapping.get("source_path")
             source_list = get_path_value(source_context, source_list_path) or []
-            # Extraer detalles de la configuración 'find_in_list'
+
             filter_condition = find_config.get("where", {})
             filter_field = filter_condition.get("field")
             filter_value = filter_condition.get("equals")
             extract_field = find_config.get("extract")
 
             found_value = None
+
             if filter_field and extract_field:
-                # Iterar sobre la lista para encontrar la primera coincidencia
                 for item in source_list:
                     if isinstance(item, dict) and item.get(filter_field) == filter_value:
                         found_value = item.get(extract_field)
-                        break # Encontramos el primero, salimos del bucle
-            
+                        break
+
             raw_value = found_value
-            
+
         else:
-            # --- LÓGICA EXISTENTE PARA MAPE O DIRECTO ---
             if "source_paths" in mapping and mapping["source_paths"]:
                 raw_value = [get_path_value(source_context, p) for p in mapping["source_paths"]]
             else:
                 source_path = mapping.get("source_path")
                 raw_value = get_path_value(source_context, source_path) if source_path else None
 
-        # La lógica de transformación y validación sigue siendo la misma
         value = apply_transform_rule(
             value=raw_value,
             rule=mapping.get("transform_rule"),
@@ -57,9 +55,9 @@ def build_record_from_mapping(source_context: dict, mappings: list[dict]) -> dic
 
         if mapping.get("required", False) and value is None:
             raise ValueError(f"Campo requerido sin valor: {mapping['target_field']}")
-        
+
         record[mapping["target_field"]] = value
-        
+
     return record
 
 
@@ -84,27 +82,17 @@ def build_canonical_payloads_from_bytes(file_bytes: bytes, integration_config: d
 
 
 def build_final_payloads_from_canonical(canonical_payloads, integration_config: dict):
-    # Verificamos si la configuración especifica un handler de salida.
     outputs_config = integration_config.get("outputs_config", {})
-    final_outputs_config = outputs_config.get("final_outputs", [{}])[0] 
-    
+    final_outputs_config = outputs_config.get("final_outputs", [{}])[0]
+
     output_handler_module = final_outputs_config.get("output_handler_module")
     output_handler_class = final_outputs_config.get("output_handler_class")
 
     if output_handler_module and output_handler_class:
-        # Si se especifica un handler, lo cargamos y lo usamos.
         print(f"Usando handler de salida personalizado: {output_handler_class}")
         handler = load_handler_instance(output_handler_module, output_handler_class)
-        
-        # La lógica de transformación ahora está encapsulada en el método 'build' del handler.
-        # Suponemos que el payload canónico es una lista bajo la primera clave.
-        #print(canonical_payloads)
-        #source_key = list(canonical_payloads.keys())[0]
-        #records_list = canonical_payloads[source_key]
-        
         return handler.build(canonical_payloads, integration_config)
 
-    # Si no se especifica un handler, se ejecuta la lógica de mapeo 1-a-1 existente.
     print("Usando motor de mapeo 1-a-1 por defecto.")
     return _process_canonical_to_final(canonical_payloads, integration_config)
 
@@ -137,6 +125,7 @@ def _process_source_to_canonical(payload, integration_config: dict):
         )
 
     root_entity = root_entities[0]
+
     child_entities = [
         e for e in entities
         if e.get("relative_to_entity_key") == root_entity["entity_key"]
@@ -160,8 +149,9 @@ def _process_source_to_canonical(payload, integration_config: dict):
                 model_key=model_key,
                 models_config=models_config,
             )
+
         return model_cache[model_key]
-    
+
     root_source = get_path_value(payload, root_entity.get("source_path", "."))
     root_rows = ensure_list(root_source)
 
@@ -169,6 +159,7 @@ def _process_source_to_canonical(payload, integration_config: dict):
 
     for root_idx, root_raw in enumerate(root_rows, start=1):
         root_obj = get_model(root_entity["model_key"])(**root_raw)
+
         base_context = {
             root_entity["entity_key"]: root_obj.model_dump(),
         }
@@ -185,14 +176,16 @@ def _process_source_to_canonical(payload, integration_config: dict):
 
             elif entity["entity_kind"] == "repeat":
                 rows = []
+
                 for child_raw in ensure_list(raw_value):
                     child_obj = get_model(entity["model_key"])(**child_raw)
                     rows.append(child_obj.model_dump())
+
                 repeat_children[entity["entity_key"]] = rows
 
             else:
                 raise ValueError(f"entity_kind no soportado: {entity['entity_kind']}")
-        
+
         for output in canonical_outputs:
             output_key = output["output_key"]
             output_model = get_model(output["output_model_key"])
@@ -201,17 +194,22 @@ def _process_source_to_canonical(payload, integration_config: dict):
 
             if iteration_entity_key == root_entity["entity_key"]:
                 iteration_rows = [base_context[root_entity["entity_key"]]]
+
             elif iteration_entity_key in repeat_children:
                 iteration_rows = repeat_children[iteration_entity_key]
+
                 for key in repeat_children:
                     if key == iteration_entity_key:
                         iteration_rows = repeat_children[key]
                     else:
                         base_context[key] = repeat_children[key]
+
             elif iteration_entity_key in base_context:
                 iteration_rows = [base_context[iteration_entity_key]]
+
             else:
                 iteration_rows = []
+
             for idx, iteration_row in enumerate(iteration_rows, start=1):
                 current_context = {
                     **base_context,
@@ -220,6 +218,7 @@ def _process_source_to_canonical(payload, integration_config: dict):
                         "root_idx": root_idx,
                     },
                 }
+
                 current_context[iteration_entity_key] = iteration_row
 
                 record = build_record_from_mapping(current_context, mappings)
@@ -227,12 +226,9 @@ def _process_source_to_canonical(payload, integration_config: dict):
                 record = apply_validations(record, validations)
 
                 notif_issues = record.get("_meta", {}).get("notification_issues", [])
-                record_identifier = (
-                    record.get("Pedido")
-                    or record.get("Material")
-                    or record.get("Proveedor")
-                    or None
-                )
+
+                # Excel tiene header en fila 1, por eso el primer registro real es linea2.
+                record_identifier = f"linea{root_idx + 1}"
 
                 for issue in notif_issues:
                     collected_issues.append(
@@ -248,11 +244,11 @@ def _process_source_to_canonical(payload, integration_config: dict):
                 if record_has_errors(record):
                     on_error = validation_behavior.get("on_error", "reject_record")
 
+                    # IMPORTANTE:
+                    # Si on_error = reject_file, NO rechazamos inmediatamente.
+                    # Seguimos leyendo todo el Excel para recolectar todos los errores.
                     if on_error == "reject_file":
-                        raise ValidationRejectFileError(
-                            "Archivo rechazado por validacion de negocio:",
-                            issues=collected_issues,
-                        )
+                        continue
 
                     if on_error == "reject_record":
                         continue
@@ -262,10 +258,20 @@ def _process_source_to_canonical(payload, integration_config: dict):
                 })
 
                 final_record = output_obj.model_dump()
+
                 if "_meta" in record:
                     final_record["_meta"] = record["_meta"]
 
                 results[output_key].append(final_record)
+
+    # IMPORTANTE:
+    # Rechazar hasta el final para enviar todos los errores encontrados,
+    # no solo el primer pedimento inválido.
+    if collected_issues and validation_behavior.get("on_error") == "reject_file":
+        raise ValidationRejectFileError(
+            "Archivo rechazado por validacion de negocio:",
+            issues=collected_issues,
+        )
 
     if len(results) == 1:
         return next(iter(results.values()))
@@ -292,14 +298,14 @@ def _process_canonical_to_final(canonical_results: dict, integration_config: dic
                 model_key=model_key,
                 models_config=models_config,
             )
+
         return model_cache[model_key]
-    
+
     results = {output["output_key"]: [] for output in final_outputs}
 
     for output in final_outputs:
         output_key = output["output_key"]
         output_model = get_model(output["output_model_key"])
-        source_output_key = output["source_output_key"]
         mappings = output.get("mappings", [])
 
         source_rows = canonical_results

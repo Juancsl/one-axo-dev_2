@@ -12,8 +12,14 @@ from airflow.operators.python import get_current_context
 from airflow.providers.amazon.aws.hooks.s3 import S3Hook
 from airflow.utils.trigger_rule import TriggerRule
 
-from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.db_logger import (safe_log_integration_event, safe_log_processed_order_event)
-from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.exceptions import (ValidationRejectFileError,HttpSenderError)
+from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.db_logger import (
+    safe_log_integration_event,
+    safe_log_processed_order_event,
+)
+from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.exceptions import (
+    ValidationRejectFileError,
+    HttpSenderError,
+)
 from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.dynamic_loader import load_handler_instance
 from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.generic_engine import (
     build_canonical_payloads_from_bytes,
@@ -37,7 +43,7 @@ RAW_BUCKET_NAME = "one-axo-raw"
 CANONICAL_BUCKET_NAME = "one-axo-canonical"
 OUT_BUCKET_NAME = "one-axo-out"
 
-_val = Variable.get("schedule_generic_pipeline", default_var="*/5 * * * *").strip().lower()
+_val = Variable.get("schedule_generic_pipeline", default_var="*/4 * * * *").strip().lower()
 SCHEDULE_UI = None if _val in ("none", "manual", "") else _val
 CATCHUP_UI = str(
     Variable.get("catchup_generic_pipeline", default_var="false")
@@ -59,9 +65,20 @@ def _safe_stem(filename: str) -> str:
     return stem.replace(" ", "_").replace("/", "_").replace("\\", "_")
 
 
-def _s3_put_bytes(s3_hook: S3Hook, bucket_name: str, key: str, payload: bytes, content_type: str | None = None):
+def _s3_put_bytes(
+    s3_hook: S3Hook,
+    bucket_name: str,
+    key: str,
+    payload: bytes,
+    content_type: str | None = None,
+):
     extra = {"ContentType": content_type} if content_type else {}
-    s3_hook.get_conn().put_object(Bucket=bucket_name, Key=key, Body=payload, **extra)
+    s3_hook.get_conn().put_object(
+        Bucket=bucket_name,
+        Key=key,
+        Body=payload,
+        **extra,
+    )
 
 
 def _s3_get_bytes(s3_hook: S3Hook, bucket_name: str, key: str) -> bytes:
@@ -79,56 +96,128 @@ with DAG(
 
     @task
     def discover_and_stage_files() -> list[dict]:
-        """
-        Tarea orquestadora. Llama a los Handlers de Origen configurados, quienes
-        se encargan de descubrir, poner en escena y generar los jobs.
-        """
         meta = _ctx()
-        source_endpoints = load_active_source_endpoints(POSTGRES_CONN_ID,INTEGRATIONS_TO_RUN)
+        source_endpoints = load_active_source_endpoints(
+            POSTGRES_CONN_ID,
+            INTEGRATIONS_TO_RUN,
+        )
         all_jobs = []
 
         for endpoint in source_endpoints:
-            source_config = endpoint['source_config']
-            handler_module = source_config.get('handler_module')
-            handler_class = source_config.get('handler_class')
+            source_config = endpoint["source_config"]
+            handler_module = source_config.get("handler_module")
+            handler_class = source_config.get("handler_class")
 
             if not handler_module or not handler_class:
-                logging.warning(f"Endpoint {endpoint['endpoint_id']} no tiene un handler de origen definido. Saltando.")
+                logging.warning(
+                    "Endpoint %s no tiene handler de origen definido. Saltando.",
+                    endpoint["endpoint_id"],
+                )
                 continue
-            
+
             try:
                 global_context = {
                     "aws_conn_id": AWS_CONN_ID,
                     "postgres_conn_id": POSTGRES_CONN_ID,
                     "raw_bucket_name": RAW_BUCKET_NAME,
                     "integrations_to_run": INTEGRATIONS_TO_RUN,
-                    "endpoint_id": endpoint['endpoint_id'],
-                    "endpoint_name": endpoint['endpoint_name'],
+                    "endpoint_id": endpoint["endpoint_id"],
+                    "endpoint_name": endpoint["endpoint_name"],
+                    "dag_run_id": meta["run_id"],
                     "_s3_put_bytes": _s3_put_bytes,
                     "_safe_stem": _safe_stem,
                 }
 
-                handler_instance = load_handler_instance(handler_module, handler_class, config=source_config, global_context=global_context) # Usa el cargador dinámico [12]
+                handler_instance = load_handler_instance(
+                    handler_module,
+                    handler_class,
+                    config=source_config,
+                    global_context=global_context,
+                )
 
                 discovered_jobs = handler_instance.discover()
 
                 if discovered_jobs:
-                    all_jobs.extend(discovered_jobs)
+
                     for job in discovered_jobs:
-                        safe_log_integration_event(postgres_conn_id=POSTGRES_CONN_ID, dag_id=meta["dag_id"], run_id=meta["run_id"], task_id=meta["task_id"], integration_id=job["integration_id"], phase="DISCOVER", status="SUCCESS", source_file=job["source_file"], raw_s3_key=job["raw_s3_key"], message="Job creado a partir de archivo en staging.")
+
+                        # ==========================================================
+                        # NOTIFICACIONES SIN ARCHIVO ADJUNTO
+                        # ==========================================================
+                        if job.get("notification_only"):
+
+                            persist_validation_issues(
+                                postgres_conn_id=POSTGRES_CONN_ID,
+                                dag_id=meta["dag_id"],
+                                run_id=meta["run_id"],
+                                task_id=meta["task_id"],
+                                issues=[job["notification_issue"]],
+                            )
+
+                            safe_log_integration_event(
+                                postgres_conn_id=POSTGRES_CONN_ID,
+                                dag_id=meta["dag_id"],
+                                run_id=meta["run_id"],
+                                task_id=meta["task_id"],
+                                integration_id=job["integration_id"],
+                                phase="DISCOVER",
+                                status="FAILED",
+                                source_file=job["source_file"],
+                                raw_s3_key=None,
+                                message="Correo recibido sin archivo adjunto.",
+                                error_message=job["notification_issue"]["message"],
+                            )
+
+                            logging.warning(
+                                "Se registró issue missing_attachment para correo %s",
+                                job["source_file"],
+                            )
+
+                            continue
+
+                        # ==========================================================
+                        # JOB NORMAL
+                        # ==========================================================
+                        all_jobs.append(job)
+
+                        safe_log_integration_event(
+                            postgres_conn_id=POSTGRES_CONN_ID,
+                            dag_id=meta["dag_id"],
+                            run_id=meta["run_id"],
+                            task_id=meta["task_id"],
+                            integration_id=job["integration_id"],
+                            phase="DISCOVER",
+                            status="SUCCESS",
+                            source_file=job["source_file"],
+                            raw_s3_key=job["raw_s3_key"],
+                            message="Job creado a partir de archivo en staging.",
+                        )
 
             except Exception as handler_exc:
-                logging.error(f"Fallo el handler {handler_class} para el endpoint {endpoint['endpoint_id']}: {handler_exc}")
-                safe_log_integration_event(postgres_conn_id=POSTGRES_CONN_ID, dag_id=meta["dag_id"], run_id=meta["run_id"], task_id=meta["task_id"], integration_id=None, phase="DISCOVER", status="FAILED", message=f"Handler {handler_class} falló.", error_message=str(handler_exc))
+                logging.error(
+                    "Fallo el handler %s para endpoint %s: %s",
+                    handler_class,
+                    endpoint["endpoint_id"],
+                    handler_exc,
+                )
+                safe_log_integration_event(
+                    postgres_conn_id=POSTGRES_CONN_ID,
+                    dag_id=meta["dag_id"],
+                    run_id=meta["run_id"],
+                    task_id=meta["task_id"],
+                    integration_id=None,
+                    phase="DISCOVER",
+                    status="FAILED",
+                    message=f"Handler {handler_class} falló.",
+                    error_message=str(handler_exc),
+                )
 
         return all_jobs
-
 
     @task
     def build_and_store_canonical(raw_job: dict) -> dict:
         meta = _ctx()
 
-        endpoint_id = raw_job["endpoint_id"]
         integration_id = raw_job["integration_id"]
         source_file = raw_job["source_file"]
         raw_s3_key = raw_job["raw_s3_key"]
@@ -136,8 +225,12 @@ with DAG(
         safe_filename = raw_job["safe_filename"]
 
         try:
-            runtime_config = load_runtime_config_by_integration_id(POSTGRES_CONN_ID, raw_job["integration_id"])
+            runtime_config = load_runtime_config_by_integration_id(
+                POSTGRES_CONN_ID,
+                integration_id,
+            )
             raw_job["runtime_config"] = runtime_config
+
             s3_hook = S3Hook(aws_conn_id=AWS_CONN_ID)
             raw_bytes = _s3_get_bytes(s3_hook, RAW_BUCKET_NAME, raw_s3_key)
 
@@ -153,7 +246,7 @@ with DAG(
             canonical_bytes = json.dumps(
                 canonical_payload,
                 indent=4,
-                ensure_ascii=False
+                ensure_ascii=False,
             ).encode("utf-8")
 
             _s3_put_bytes(
@@ -205,6 +298,35 @@ with DAG(
                 issues=issues,
             )
 
+            try:
+                sent = send_pending_validation_notifications(
+                    postgres_conn_id=POSTGRES_CONN_ID,
+                    dag_id=meta["dag_id"],
+                    run_id=meta["run_id"],
+                )
+                logging.info(
+                    "Notificaciones de validación enviadas desde CANONICAL: %s",
+                    sent,
+                )
+            except Exception as notify_exc:
+                logging.exception(
+                    "Falló envío de notificaciones de validación: %s",
+                    notify_exc,
+                )
+                safe_log_integration_event(
+                    postgres_conn_id=POSTGRES_CONN_ID,
+                    dag_id=meta["dag_id"],
+                    run_id=meta["run_id"],
+                    task_id=meta["task_id"],
+                    integration_id=integration_id,
+                    phase="NOTIFY",
+                    status="FAILED",
+                    source_file=source_file,
+                    raw_s3_key=raw_s3_key,
+                    message="Error enviando notificación de validación desde CANONICAL",
+                    error_message=str(notify_exc),
+                )
+
             safe_log_integration_event(
                 postgres_conn_id=POSTGRES_CONN_ID,
                 dag_id=meta["dag_id"],
@@ -240,7 +362,6 @@ with DAG(
     def build_and_store_out(canonical_job: dict) -> dict:
         meta = _ctx()
 
-        endpoint_id = canonical_job["endpoint_id"]
         integration_id = canonical_job["integration_id"]
         source_file = canonical_job["source_file"]
         canonical_s3_key = canonical_job["canonical_s3_key"]
@@ -252,7 +373,11 @@ with DAG(
             target_format = runtime_config["target_format"]
 
             s3_hook = S3Hook(aws_conn_id=AWS_CONN_ID)
-            canonical_bytes = _s3_get_bytes(s3_hook, CANONICAL_BUCKET_NAME, canonical_s3_key)
+            canonical_bytes = _s3_get_bytes(
+                s3_hook,
+                CANONICAL_BUCKET_NAME,
+                canonical_s3_key,
+            )
             canonical_payload = json.loads(canonical_bytes.decode("utf-8"))
 
             final_payload = build_final_payloads_from_canonical(
@@ -264,7 +389,6 @@ with DAG(
                 f"{runtime_config['output_filename_prefix']}_{safe_filename}_{timestamp}.{target_format}"
             )
             out_s3_key = f"{integration_id}/out/{output_filename}"
-            
             out_bytes = final_payload
 
             _s3_put_bytes(
@@ -315,25 +439,35 @@ with DAG(
         meta = _ctx()
         runtime_config = out_job["runtime_config"]
         destination_config = runtime_config["target_config"]
-        
+
         handler_module = destination_config.get("handler_module")
         handler_class = destination_config.get("handler_class")
 
         if not handler_module or not handler_class:
-            raise ValueError("La 'target_config' debe contener 'handler_module' y 'handler_class'.")
+            raise ValueError(
+                "La 'target_config' debe contener 'handler_module' y 'handler_class'."
+            )
 
         try:
             sender_instance = load_handler_instance(handler_module, handler_class)
 
             s3_hook = S3Hook(aws_conn_id=AWS_CONN_ID)
-            out_bytes = _s3_get_bytes(s3_hook, OUT_BUCKET_NAME, out_job["out_s3_key"])
-    
+            out_bytes = _s3_get_bytes(
+                s3_hook,
+                OUT_BUCKET_NAME,
+                out_job["out_s3_key"],
+            )
+
             send_kwargs = {
-                "output_filename": out_job["out_s3_key"].split("/")[-1]
+                "output_filename": out_job["out_s3_key"].split("/")[-1],
             }
 
-            result_info = sender_instance.send(out_bytes, destination_config, **send_kwargs)
-            
+            result_info = sender_instance.send(
+                out_bytes,
+                destination_config,
+                **send_kwargs,
+            )
+
             safe_log_integration_event(
                 postgres_conn_id=POSTGRES_CONN_ID,
                 dag_id=meta["dag_id"],
@@ -345,18 +479,20 @@ with DAG(
                 source_file=out_job["source_file"],
                 out_s3_key=out_job["out_s3_key"],
                 message=f"Archivo enviado con éxito usando handler: {handler_class}",
-                send_details = json.dumps(result_info),
+                send_details=json.dumps(result_info),
             )
             return {**out_job, **result_info}
-        
-        except HttpSenderError as sender_err:
-            logging.error(f"Error de envío capturado por el handler: HttpSenderError")
 
-            error_response_json = json.dumps({
-                "url": sender_err.target,
-                "status_code": sender_err.status_code,
-                "response": str(sender_err.response_text)
-            })
+        except HttpSenderError as sender_err:
+            logging.error("Error de envío capturado por el handler: HttpSenderError")
+
+            error_response_json = json.dumps(
+                {
+                    "url": sender_err.target,
+                    "status_code": sender_err.status_code,
+                    "response": str(sender_err.response_text),
+                }
+            )
 
             safe_log_integration_event(
                 postgres_conn_id=POSTGRES_CONN_ID,
@@ -370,7 +506,7 @@ with DAG(
                 out_s3_key=out_job["out_s3_key"],
                 message="Error en fase SEND reportado por el handler",
                 error_message=str(sender_err),
-                send_details=error_response_json
+                send_details=error_response_json,
             )
             raise
 
@@ -387,7 +523,7 @@ with DAG(
                 out_s3_key=out_job["out_s3_key"],
                 message=f"Error inesperado en fase SEND usando handler: {handler_class}",
                 error_message=str(exc),
-                send_details=None
+                send_details=None,
             )
             raise
 
@@ -431,30 +567,30 @@ with DAG(
 
     @task
     def mark_as_processed(sent_job: dict):
-        """Inserta el número de pedido en la tabla de seguimiento."""
         order_number = sent_job.get("order_number")
         if not order_number:
             return
+
         meta = _ctx()
         safe_log_processed_order_event(
             postgres_conn_id=POSTGRES_CONN_ID,
             order_number=order_number,
-            integration_id=sent_job['integration_id'],
-            source_file=sent_job['source_file'],
-            target_file=sent_job['out_s3_key'],
-            run_id=meta['run_id'],
+            integration_id=sent_job["integration_id"],
+            source_file=sent_job["source_file"],
+            target_file=sent_job["out_s3_key"],
+            run_id=meta["run_id"],
         )
-
 
     @task_group(group_id="process_one_integration")
     def process_one_integration(job: dict):
         canonical_job = build_and_store_canonical(job)
         out_job = build_and_store_out(canonical_job)
         sent_job = send_to_destination(out_job)
-        mark_as_processed(sent_job) 
+        mark_as_processed(sent_job)
 
     staged_jobs = discover_and_stage_files()
     mapped = process_one_integration.expand(job=staged_jobs)
     notify = notify_validation_issues()
 
+    staged_jobs >> notify
     mapped >> notify

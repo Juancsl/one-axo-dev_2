@@ -1,5 +1,6 @@
 import re
 
+
 def _ensure_meta(record: dict):
     if "_meta" not in record:
         record["_meta"] = {
@@ -37,6 +38,7 @@ def add_notification_issue(
         }
     )
 
+
 def rule_non_positive_number_notify(record: dict, params: dict, severity: str = "error"):
     field = params.get("field")
     issue_code = params.get("issue_code", "non_positive_number")
@@ -68,33 +70,23 @@ def rule_non_positive_number_notify(record: dict, params: dict, severity: str = 
 
     return record
 
+
 def rule_required_fields(record: dict, params: dict, severity: str = "error"):
     fields = params.get("fields", [])
-    issue_code = params.get("issue_code", "regex_match")
-    
-    try:
-        for field in fields:
-            value = record.get(field)
-            if value in (None, "", []):
-                message = params.get("message", f"Los campos '{field}' son requerido")
-                add_validation_message(record, severity, message)
-                add_notification_issue(
-                    record=record,
-                    issue_code=issue_code,
-                    severity=severity,
-                    field_name=field,
-                    message=message,
-                )
-    except Exception:
-        message = params.get("message", f"Los campos '{field}' son requerido")
-        add_validation_message(record, severity, f"El campo '{field}' no cumple el formato esperado")
-        add_notification_issue(
-            record=record,
-            issue_code=issue_code,
-            severity=severity,
-            field_name=field,
-            message=f"El campo '{field}' no se encontro",
-        )
+    issue_code = params.get("issue_code", "required_fields")
+
+    for field in fields:
+        value = record.get(field)
+        if value in (None, "", []):
+            message = params.get("message", f"El campo '{field}' es requerido")
+            add_validation_message(record, severity, message)
+            add_notification_issue(
+                record=record,
+                issue_code=issue_code,
+                severity=severity,
+                field_name=field,
+                message=message,
+            )
 
     return record
 
@@ -127,29 +119,41 @@ def rule_allowed_values(record: dict, params: dict, severity: str = "error"):
         add_validation_message(
             record,
             severity,
-            f"El campo '{field}' tiene un valor no permitido: {value}"
+            f"El campo '{field}' tiene un valor no permitido: {value}",
         )
 
     return record
+
 
 def validate_regex_match(record: dict, params: dict, severity: str = "error"):
     field = params.get("field")
     pattern = params.get("pattern")
     issue_code = params.get("issue_code", "regex_match")
+    skip_empty = params.get("skip_empty", False)
     message = params.get("message", f"El campo '{field}' no cumple el formato esperado.")
-    
+
     value = record.get(field)
+
+    if skip_empty and (value is None or str(value).strip() == ""):
+        return record
+
     if value is None:
         return record
+
+    value_str = str(value).strip()
+
     try:
-        if re.match(pattern,value) is None:
+        if re.fullmatch(pattern, value_str) is None:
             add_validation_message(record, severity, message)
+
+            # Para notificación guardamos el valor real inválido,
+            # no el mensaje genérico.
             add_notification_issue(
                 record=record,
                 issue_code=issue_code,
                 severity=severity,
                 field_name=field,
-                message=message,
+                message=value_str,
             )
     except Exception:
         add_validation_message(record, severity, f"El campo '{field}' no cumple el formato esperado")
@@ -158,17 +162,18 @@ def validate_regex_match(record: dict, params: dict, severity: str = "error"):
             issue_code=issue_code,
             severity=severity,
             field_name=field,
-            message=f"El campo '{field}' no se encontro",
+            message=value_str,
         )
 
     return record
+
 
 VALIDATION_REGISTRY = {
     "required_fields": rule_required_fields,
     "positive_number": rule_positive_number,
     "allowed_values": rule_allowed_values,
     "non_positive_number": rule_non_positive_number_notify,
-    "regex_match_notify":validate_regex_match,
+    "regex_match_notify": validate_regex_match,
 }
 
 
@@ -193,3 +198,8 @@ def apply_validations(record: dict, validations: list[dict]) -> dict:
 def record_has_errors(record: dict) -> bool:
     meta = record.get("_meta", {})
     return len(meta.get("validation_errors", [])) > 0
+
+
+def record_has_warnings(record: dict) -> bool:
+    meta = record.get("_meta", {})
+    return len(meta.get("validation_warnings", [])) > 0

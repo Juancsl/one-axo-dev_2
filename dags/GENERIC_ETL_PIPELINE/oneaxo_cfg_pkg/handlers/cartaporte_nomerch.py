@@ -250,6 +250,17 @@ def resolve_bukrs_and_adrnr_from_werks(werks, token):
     return bukrs, adrnr
 
 
+def resolve_ekorg_from_werks(werks, token):
+    t001w = sap_query(
+        "T001W",
+        [{"key": "WERKS", "value": safe_str(werks)}],
+        token,
+        ["EKORG"],
+    )
+
+    return get_value(t001w, "EKORG")
+
+
 def resolve_rfc_from_bukrs(bukrs, token):
     if not bukrs:
         return ""
@@ -281,7 +292,7 @@ def resolve_nombre_remitente_from_bukrs(bukrs, token):
 def resolve_rfc_destinatario(id_destino, token):
     id_destino_clean = safe_str(id_destino)
 
-    if len(id_destino_clean) == 4 and id_destino_clean.isdigit():
+    if len(id_destino_clean) == 4 :
         bukrs_dest, _ = resolve_bukrs_and_adrnr_from_werks(id_destino_clean, token)
         return resolve_rfc_from_bukrs(bukrs_dest, token)
 
@@ -364,7 +375,7 @@ def resolve_address_from_adrnr(adrnr, token):
 def resolve_destino_adrnr(id_destino, token):
     id_destino_clean = safe_str(id_destino)
 
-    if len(id_destino_clean) == 4 and id_destino_clean.isdigit():
+    if len(id_destino_clean) == 4 :
         _, adrnr_destino = resolve_bukrs_and_adrnr_from_werks(id_destino_clean, token)
         return adrnr_destino
 
@@ -560,6 +571,7 @@ class CartaPorteNoMerchPayloadBuilder:
             id_destino = safe_str(rows[0].get("IDDestino", ""))
 
             bukrs_origen, adrnr_origen = resolve_bukrs_and_adrnr_from_werks(id_origen, token)
+            ekorg_origen = resolve_ekorg_from_werks(id_origen, token)
             rfc_rem = resolve_rfc_from_bukrs(bukrs_origen, token)
             nombre_rem = resolve_nombre_remitente_from_bukrs(bukrs_origen, token)
             direccion_origen = resolve_address_from_adrnr(adrnr_origen, token)
@@ -612,10 +624,11 @@ class CartaPorteNoMerchPayloadBuilder:
 
             numero_transporte = transportista
             numero_transporte_gd = safe_str(rows[0].get("NumeroTransporte_GD", ""))
-            org = burks or bukrs_origen
+            # El prefijo del archivo debe venir de T001W.EKORG, no de BUKRS/BURKS.
+            org = ekorg_origen
 
             if not org:
-                raise ValueError("BURKS vacío. No se puede construir el nombre del archivo.")
+                raise ValueError("EKORG vacío. No se puede construir el nombre del archivo.")
 
             group_data = {
                 "NumeroTransporte": numero_transporte,
