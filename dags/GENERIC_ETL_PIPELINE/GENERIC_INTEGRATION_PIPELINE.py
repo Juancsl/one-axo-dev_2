@@ -34,7 +34,7 @@ from GENERIC_ETL_PIPELINE.oneaxo_cfg_pkg.core.notification_service import (
     send_pending_validation_notifications,
 )
 
-INTEGRATIONS_TO_RUN = ["R092B_NOMERCH"]
+INTEGRATIONS_TO_RUN = ["R011A_POLIZA_NOMINA_212"]
 
 AWS_CONN_ID = "one_axo_s3"
 POSTGRES_CONN_ID = "gobierno_central_postgres"
@@ -84,6 +84,26 @@ def _s3_put_bytes(
 def _s3_get_bytes(s3_hook: S3Hook, bucket_name: str, key: str) -> bytes:
     response = s3_hook.get_conn().get_object(Bucket=bucket_name, Key=key)
     return response["Body"].read()
+
+
+def _payload_to_bytes(payload) -> bytes:
+    """
+    Normaliza cualquier salida custom/generic para guardarla en S3.
+    - bytes: se guarda directo.
+    - str: se codifica UTF-8.
+    - dict/list: se convierte a JSON.
+    """
+    if isinstance(payload, bytes):
+        return payload
+
+    if isinstance(payload, str):
+        return payload.encode("utf-8")
+
+    return json.dumps(
+        payload,
+        indent=4,
+        ensure_ascii=False,
+    ).encode("utf-8")
 
 
 with DAG(
@@ -234,10 +254,45 @@ with DAG(
             s3_hook = S3Hook(aws_conn_id=AWS_CONN_ID)
             raw_bytes = _s3_get_bytes(s3_hook, RAW_BUCKET_NAME, raw_s3_key)
 
-            canonical_payload = build_canonical_payloads_from_bytes(
-                file_bytes=raw_bytes,
-                integration_config=runtime_config,
-            )
+            engine_mode = str(runtime_config.get("engine_mode", "generic")).lower()
+
+            if engine_mode == "custom":
+                handler_module_path = runtime_config.get("handler_module_path")
+                handler_class = runtime_config.get("handler_class")
+
+                if not handler_module_path or not handler_class:
+                    raise ValueError(
+                        "Integración custom requiere handler_module_path y handler_class."
+                    )
+
+                handler_instance = load_handler_instance(
+                    handler_module_path,
+                    handler_class,
+                )
+
+                if not hasattr(handler_instance, "build_canonical"):
+                    raise ValueError(
+                        f"El handler custom {handler_class} no implementa build_canonical."
+                    )
+
+                canonical_payload = handler_instance.build_canonical(
+                    file_bytes=raw_bytes,
+                    integration_config=runtime_config,
+                    raw_job=raw_job,
+                    global_context={
+                        "postgres_conn_id": POSTGRES_CONN_ID,
+                        "aws_conn_id": AWS_CONN_ID,
+                        "raw_bucket_name": RAW_BUCKET_NAME,
+                        "canonical_bucket_name": CANONICAL_BUCKET_NAME,
+                        "out_bucket_name": OUT_BUCKET_NAME,
+                    },
+                )
+
+            else:
+                canonical_payload = build_canonical_payloads_from_bytes(
+                    file_bytes=raw_bytes,
+                    integration_config=runtime_config,
+                )
 
             canonical_filename = (
                 f"{runtime_config['canonical_filename_prefix']}_{safe_filename}_{timestamp}.json"
@@ -380,16 +435,51 @@ with DAG(
             )
             canonical_payload = json.loads(canonical_bytes.decode("utf-8"))
 
-            final_payload = build_final_payloads_from_canonical(
-                canonical_payloads=canonical_payload,
-                integration_config=runtime_config,
-            )
+            engine_mode = str(runtime_config.get("engine_mode", "generic")).lower()
+
+            if engine_mode == "custom":
+                handler_module_path = runtime_config.get("handler_module_path")
+                handler_class = runtime_config.get("handler_class")
+
+                if not handler_module_path or not handler_class:
+                    raise ValueError(
+                        "Integración custom requiere handler_module_path y handler_class."
+                    )
+
+                handler_instance = load_handler_instance(
+                    handler_module_path,
+                    handler_class,
+                )
+
+                if not hasattr(handler_instance, "build_out"):
+                    raise ValueError(
+                        f"El handler custom {handler_class} no implementa build_out."
+                    )
+
+                final_payload = handler_instance.build_out(
+                    canonical_payload=canonical_payload,
+                    integration_config=runtime_config,
+                    canonical_job=canonical_job,
+                    global_context={
+                        "postgres_conn_id": POSTGRES_CONN_ID,
+                        "aws_conn_id": AWS_CONN_ID,
+                        "raw_bucket_name": RAW_BUCKET_NAME,
+                        "canonical_bucket_name": CANONICAL_BUCKET_NAME,
+                        "out_bucket_name": OUT_BUCKET_NAME,
+                    },
+                )
+
+            else:
+                final_payload = build_final_payloads_from_canonical(
+                    canonical_payloads=canonical_payload,
+                    integration_config=runtime_config,
+                )
 
             output_filename = (
                 f"{runtime_config['output_filename_prefix']}_{safe_filename}_{timestamp}.{target_format}"
             )
             out_s3_key = f"{integration_id}/out/{output_filename}"
-            out_bytes = final_payload
+            out_bytes = _payload_to_bytes(final_payload)
 
             _s3_put_bytes(
                 s3_hook=s3_hook,
